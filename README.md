@@ -1,5 +1,7 @@
 # Private Server Management System
 
+> **Canonical repository status (2026-12-08):** This branch currently contains documentation only. The original dashboard described below is historical project work; its source and validation evidence are not tracked here.
+
 Private Server Management System is an extensible, self-hosted platform for deploying, configuring, operating, monitoring, updating, and protecting private game servers through a unified management interface.
 
 The project began as a control platform for a local AzerothCore environment containing multiple World of Warcraft realms, supporting services, databases, containers, ports, client configurations, and launch workflows.
