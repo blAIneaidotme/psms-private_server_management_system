@@ -2,6 +2,12 @@
 
 Reviewed: 2026-12-16.
 
+## Current design direction — requirements discovery
+
+Owner direction: PSMS is a multi-game server-management hub; the historical Realm Control implementation is evidence, not the accepted architecture. First discovery pass completed: [AzerothCore capability inventory](docs/requirements/AZEROTHCORE-CAPABILITY-INVENTORY.md), consisting of 34 **proposed** grouped capabilities (18 common candidates, 7 optional reusable candidates, 9 AzerothCore-specific candidates). These classifications are tentative until independent ARK, Killing Floor 2 and other selected platform discovery and owner review. No architecture, adapter contract, data model, implementation, deployment or legacy promotion approved.
+
+The new repository preserves the old Git history. Local user-supplied dashboard hash inventory identified five distinct versions, four not yet in the repository; source bundle contents remain pending transfer, inspection and reconciliation. Neither source discovery nor requirements discovery certifies the current runtime.
+
 ## Realm Control recovery — historical ingestion
 
 PSMS now owns the blAIne Realm Control AzerothCore management hub; ExosWoW owns gameplay modules, addons, and mechanics. See [integration boundary](docs/integrations/PSMS-EXOSWOW-BOUNDARY.md).
@@ -18,7 +24,7 @@ PSMS now owns the blAIne Realm Control AzerothCore management hub; ExosWoW owns 
 
 1. Ensure the PSMS clone and private original recovery archive are on WD5T as authoritative development; retain the Samsung originals and do not touch the independent internal stable deployment.
 2. Recover WD/uncommitted August shared-auth dashboard changes and current internal originals, including full later realm_web.py, controller, service definitions, launchers, tests and backup/validation evidence. Reconcile against recovered versions and record source hashes. No claim that latest local code was captured.
-3. Define generic host/server/instance models and adapter contract; promote selected recovered source only after offline tests and explicit review. Preserve selective lifecycle, shared auth isolation and stable deployment constraints. Add structured health and backup/restore validation before additional server adapters.
+3. Complete independent cross-game requirements discovery and comparative capability classification before defining any generic models, adapter contracts or architecture. Preserve legacy source as evidence; treat reuse, replacement, or rejection as a later explicitly reviewed decision. Preserve selective lifecycle, shared auth isolation and stable deployment constraints.
 4. ExosWoW independently owns gameplay defects and feature development. Do not execute archived scripts, force a current release or startup, expose management publicly or migrate databases as part of historical ingestion.
 
 ## Verification scope

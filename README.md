@@ -1,5 +1,7 @@
 # Private Server Management System
 
+> **Current design direction:** PSMS is a game-independent management hub. Historical blAIne Realm Control is recovered evidence, not the accepted design for either the AzerothCore integration or PSMS. Requirements discovery starts with AzerothCore and will be compared against ARK, Killing Floor 2 and additional server types before architecture or a common contract is selected. See the [proposed AzerothCore capability inventory](docs/requirements/AZEROTHCORE-CAPABILITY-INVENTORY.md). The control-plane/adapter/host-agent descriptions and earlier implementation priorities below remain conceptual proposals, not approved architecture.
+
 > **Canonical repository status (2026-12-16):** Realm Control historical recovery is ingested as the AzerothCore management hub, including actual recovered Samsung controller/dashboard and RUN-0006 staging artifacts. Historical variants remain archived, not selected or validated as a deployable release. Generalized implementation and current-runtime reconciliation remain pending.
 
 Private Server Management System is an extensible, self-hosted platform for deploying, configuring, operating, monitoring, updating, and protecting private game servers through a unified management interface.
@@ -8,7 +10,7 @@ The project began as a control platform for a local AzerothCore environment cont
 
 As that environment became more capable, it exposed a broader problem: most private servers require the same fundamental operational functions, but each server implements them through different commands, files, runtimes, tools, and administrative interfaces.
 
-Private Server Management System expands the original AzerothCore control platform into a generalized server-management architecture capable of supporting many types of private servers.
+Private Server Management System uses the original AzerothCore experience as evidence for discovering requirements of a game-independent management platform, capable of supporting many types of private servers. The historical control platform is not the selected implementation or architecture.
 
 Initial target platforms include:
 
@@ -551,15 +553,15 @@ Routine operations should be simplified without hiding advanced configuration, l
 
 A network connection may be required to install or update server software, but normal local management should not depend on an external hosted service.
 
-### Incremental Generalization
+### Evidence-led generalization
 
-Existing AzerothCore functionality should be migrated into generic abstractions without breaking the currently working environment.
+Historical AzerothCore functionality informs requirements discovery. Compare the needs of independent server families before selecting abstractions or deciding what to reuse, replace, or reject; preserve the separate stable environment.
 
 ---
 
 ## Current Project Status
 
-Private Server Management System is currently in the architectural transition from a specialized AzerothCore control platform to a generalized private server management system.
+Private Server Management System is currently in cross-game requirements discovery, informed by a specialized historical AzerothCore control platform. Its multi-game architecture remains unselected.
 
 The project is beyond the initial concept stage because a real AzerothCore environment and working control dashboard already exist.
 
@@ -585,19 +587,19 @@ The current engineering focus is to separate:
 
 The project should currently be considered:
 
-* Functionally proven within its original AzerothCore domain
-* Architecturally defined for broader use
-* Early in generalized implementation
+* Informed by historically demonstrated AzerothCore prototypes, not independently revalidated in this recovery
+* In requirements discovery for broader use; architecture still unselected
+* Awaiting approved generalized implementation
 * Not yet a complete multi-platform server panel
 * Not yet production-ready for untrusted or internet-facing administration
 
 ---
 
-## Initial Development Priorities
+## Initial Development Priorities — historical draft
 
-The first generalized milestone should preserve all existing AzerothCore functionality while introducing a reusable management model.
+The active stage is requirements discovery across server families, not migration of the legacy architecture. The existing implementation and its prior priority sequence remain historical evidence for comparison. No earlier functionality is automatically accepted as a requirement; no implementation order is approved by this list.
 
-Initial priorities include:
+Earlier proposed priorities:
 
 1. Define the host data model.
 2. Define the server-type data model.
