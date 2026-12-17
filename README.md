@@ -1,6 +1,6 @@
 # Private Server Management System
 
-> **Current design direction:** PSMS is a game-independent management hub. Historical blAIne Realm Control is recovered evidence, not the accepted design for either the AzerothCore integration or PSMS. Requirements discovery starts with AzerothCore and will be compared against ARK, Killing Floor 2 and additional server types before architecture or a common contract is selected. See the [proposed AzerothCore capability inventory](docs/requirements/AZEROTHCORE-CAPABILITY-INVENTORY.md). The control-plane/adapter/host-agent descriptions and earlier implementation priorities below remain conceptual proposals, not approved architecture.
+> **Current design direction:** PSMS is a game-independent management hub. Historical blAIne Realm Control is recovered evidence, not the accepted design for either the AzerothCore integration or PSMS. Independent requirements discovery now covers AzerothCore and ARK (separate Survival Evolved and Survival Ascended profiles); Killing Floor 2 and additional selected server types remain to be considered before architecture or a common contract is selected. See the [proposed AzerothCore capability inventory](docs/requirements/AZEROTHCORE-CAPABILITY-INVENTORY.md) and [proposed ARK capability inventory](docs/requirements/ARK-CAPABILITY-INVENTORY.md). The control-plane/adapter/host-agent descriptions and earlier implementation priorities below remain conceptual proposals, not approved architecture.
 
 > **Canonical repository status (2026-12-16):** Realm Control historical recovery is ingested as the AzerothCore management hub, including actual recovered Samsung controller/dashboard and RUN-0006 staging artifacts. Historical variants remain archived, not selected or validated as a deployable release. Generalized implementation and current-runtime reconciliation remain pending.
 
@@ -449,7 +449,7 @@ Potential integration capabilities include:
 
 ### ARK
 
-ARK is an initial target for validating large, resource-intensive, modded server workloads.
+ARK is an initial target for examining resource-intensive, modded, persistent-world workloads. The [ARK capability discovery](docs/requirements/ARK-CAPABILITY-INVENTORY.md) separately examines Survival Evolved and Survival Ascended; neither edition nor runtime is selected. Distinct mod sources, save boundaries, cross-map transfer storage, and cluster recovery require edition-aware analysis rather than reuse of AzerothCore realm architecture.
 
 Potential integration capabilities include:
 
