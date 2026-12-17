@@ -1,6 +1,6 @@
 # PSMS — selected platform discovery register
 
-**Date:** 2026-12-16  
+**Date:** 2026-12-17  
 **Status:** Owner-selected scope register; requirements discovery ongoing. No integration, deployment, architecture, test certification, priority order, commercial distribution or game-content redistribution approved.
 
 ## Purpose
@@ -18,7 +18,7 @@ PSMS is a way for operators to host and manage private servers on infrastructure
 - The comparative analysis must explicitly identify equivalences, conflicts, incompatible lifecycle and state boundaries, safety/authority differences, conditional support, unclassified or unknown features and evidence gaps. A cross-game coverage review against every original inventory is required before any design is proposed; owner review remains necessary before design selection.
 - Continue to distinguish supported operational results from game gameplay, proprietary assets, external player accounts and vendor-specific restrictions. The scope is private-server infrastructure management, not a promise of universal game compatibility or gameplay support.
 
-**Design gate:** All twenty owner-selected game-family discovery targets (twenty-one edition profiles when ARK: Survival Evolved and Survival Ascended are counted separately) must be considered in the requirements comparison. No architecture, runtime, adapter contract, configuration/data model, interface layout, distribution implementation or generalized operational policy is approved by selecting research games or documenting their capabilities. Additional targets can be added to this register for discovery and comparison. Dark Age of Camelot is now owner-selected, expanding the design gate to twenty platform-level targets.
+**Design gate:** All twenty owner-selected game-family discovery targets (twenty-two identified edition profiles when ARK: Survival Evolved and Survival Ascended, and Conan Exiles Legacy and Enhanced, are counted separately) must be considered in the requirements comparison. No architecture, runtime, adapter contract, configuration/data model, interface layout, distribution implementation or generalized operational policy is approved by selecting research games or documenting their capabilities. Additional targets can be added to this register for discovery and comparison. Dark Age of Camelot is now owner-selected, expanding the design gate to twenty platform-level targets.
 
 ## Owner's intended deployment scope
 
@@ -43,9 +43,10 @@ The owner also wants PSMS to **consider private multiplayer services that genuin
 | Ultima Online / ModernUO | [ModernUO](ULTIMA-ONLINE-MODERNUO-CAPABILITY-INVENTORY.md) | 50 |
 | Asheron's Call / ACEmulator | [ACE](ASHERONS-CALL-ACE-CAPABILITY-INVENTORY.md) | 50 |
 | Neverwinter Nights: Enhanced Edition | [NWN:EE](NEVERWINTER-NIGHTS-EE-CAPABILITY-INVENTORY.md) | 83 |
-| **Total prior to cross-game consolidation** | | **433** |
+| Conan Exiles / Legacy and Enhanced | [Conan Exiles](CONAN-EXILES-CAPABILITY-INVENTORY.md) | 83 |
+| **Total prior to cross-game consolidation** | | **516** |
 
-ACE and NWN:EE grouped documentary discovery passes are complete; release-specific validation gaps remain recorded. NWN:EE additionally records isolated official package/help/schema inspection ([91-key native schema and command evidence](NWN-EE-NATIVE-SERVER-EVIDENCE.md)) and pinned [NWNX plugin and script catalogue](NWNX-EE-PLUGIN-CATALOGUE.md) (49 plugin directories, 889 matched declaration names). These are separate evidence counts, not additional capability groups. Completed means the documentary requirements discovery pass was recorded. It does not mean implementation, deployment, compatibility or runtime verification is complete. ARK is one inventory covering two distinct editions; do not read the inventory count as a claim of nineteen identical game products or builds.
+ACE, NWN:EE and Conan Exiles grouped documentary discovery passes are complete; release-specific validation gaps remain recorded. NWN:EE additionally records isolated official package/help/schema inspection ([91-key native schema and command evidence](NWN-EE-NATIVE-SERVER-EVIDENCE.md)) and pinned [NWNX plugin and script catalogue](NWNX-EE-PLUGIN-CATALOGUE.md) (49 plugin directories, 889 matched declaration names). Conan Exiles additionally records [219 documented Enhanced setting entries and 25 community-reported RCON command names](CONAN-EXILES-CONFIGURATION-CATALOGUE.md). These are separate evidence counts, not additional capability groups. Completed means the documentary requirements discovery pass was recorded. It does not mean implementation, deployment, compatibility or runtime verification is complete. ARK and Conan Exiles each have one inventory covering two distinct editions; do not confuse families, editions, builds or evidence completeness.
 
 ## Owner-selected additional discovery targets
 
@@ -70,7 +71,7 @@ Entries remain pending independent requirements discovery unless marked complete
 | SAT | Satisfactory | Dedicated server | Factory automation / exploration | Factory/persistent save state, multiplayer session control, large-world resource requirements, migration and operations interfaces. | [Dedicated servers — Satisfactory Official Wiki](https://satisfactory.wiki.gg/wiki/Dedicated_servers) |
 | DAOC | Dark Age of Camelot | Community emulator candidate: Dawn of Light | Classic MMORPG | Investigate independent hosting, client compatibility, realm and persistence boundaries, administration and licensing. | [Dawn of Light](https://github.com/Dawn-of-Light/DOLSharp) (research lead; unverified) |
 
-The original fifteen entries are explicitly selected for requirements discovery. EQ (EverQuest / EQEmu), SWG (Star Wars Galaxies / SWGEmu), UO (Ultima Online / ModernUO), AC (Asheron's Call / ACE) and NWN (Neverwinter Nights: Enhanced Edition) have completed documentary inventories linked above; ten original entries remain pending, plus the newly selected DAOC. This includes Project Zomboid, Left 4 Dead 2, Minecraft Java Edition and Satisfactory, previously listed as additional considerations. No owner play history, ownership, entitlements, client installation or host suitability is assumed.
+The original fifteen entries are explicitly selected for requirements discovery. EQ (EverQuest / EQEmu), SWG (Star Wars Galaxies / SWGEmu), UO (Ultima Online / ModernUO), AC (Asheron's Call / ACE), NWN (Neverwinter Nights: Enhanced Edition) and CE (Conan Exiles Legacy and Enhanced) have completed documentary inventories linked above; nine original entries remain pending, plus the newly selected DAOC. This includes Project Zomboid, Left 4 Dead 2, Minecraft Java Edition and Satisfactory, previously listed as additional considerations. No owner play history, ownership, entitlements, client installation or host suitability is assumed.
 
 ## Discovery requirements and acceptance boundaries
 
@@ -85,9 +86,9 @@ For each newly selected game, independently study the intended server software a
 
 ## Current checkpoint and next activity
 
-- **20 game-family discovery targets (21 edition profiles):** nine completed documentary inventories covering ten edition profiles (ARK separately considers ASE and ASA), and eleven pending game entries including DAOC.
-- **433 candidate capability groups** recorded, including 50 ACE and 83 NWN:EE groups.
+- **20 game-family discovery targets (22 identified edition profiles):** ten completed documentary inventories covering twelve edition profiles (ARK separately considers ASE and ASA; Conan Exiles separately considers Legacy and Enhanced), and ten pending game entries including DAOC.
+- **516 candidate capability groups** recorded, including 50 ACE, 83 NWN:EE and 83 Conan Exiles groups.
 - The comparative analysis across all selected games is deferred until all pending independent discovery passes are completed and their coverage gaps explicitly documented; no deduplication or architecture selection has been performed.
-- Next in existing discovery sequence: Conan Exiles. DAOC is appended without changing the existing sequence. Owner may choose a different order without changing the selected scope.
+- Next in existing discovery sequence: 7 Days to Die. DAOC is appended without changing the existing sequence. Owner may choose a different order without changing the selected scope.
 
 The register is an additive requirements artifact; earlier README/status statements may lag this scope. It does not replace historical evidence or approve previously proposed architectures.
