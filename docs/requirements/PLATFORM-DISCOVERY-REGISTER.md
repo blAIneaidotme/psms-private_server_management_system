@@ -20,6 +20,10 @@ PSMS is a way for operators to host and manage private servers on infrastructure
 
 **Design gate:** All nineteen owner-selected platform-level discovery targets (including separate ARK edition profiles) must be considered in the requirements comparison. No architecture, runtime, adapter contract, configuration/data model, interface layout, distribution implementation or generalized operational policy is approved by selecting research games or documenting their capabilities. Additional targets can be added to this register for discovery and comparison.
 
+## Owner's intended deployment scope
+
+In addition to making PSMS independently usable by other operators, the owner now intends to manage all nineteen selected platform-level targets on their own infrastructure. The owner explicitly intends to run only one game-server deployment at a time personally; other operators may choose to run several concurrently. This is an eventual deployment goal, not confirmation of current installations or resource availability. A logical deployment may require multiple cooperating processes or services. Preserve research into multi-deployment concurrency alongside the owner's single-active-deployment scenario: assess aggregate storage and backups, per-deployment and peak/concurrent CPU/RAM loads, network/interface capacity, endpoint allocation and conflicts, shared dependencies and isolation, host availability and maintenance scheduling before proposing a deployment plan. Measure requirements against actual hardware later; other operators' concurrency, host assignment and hosting profiles remain unselected. This private deployment goal does not make the public system dependent on the owner's personal infrastructure.
+
 ## Completed documentary discovery
 
 | Platform/profile | Inventory | Candidate groups |
@@ -28,13 +32,14 @@ PSMS is a way for operators to host and manage private servers on infrastructure
 | ARK: Survival Evolved and Survival Ascended | [ARK](ARK-CAPABILITY-INVENTORY.md) | 38 |
 | Killing Floor 2 | [KF2](KILLING-FLOOR-2-CAPABILITY-INVENTORY.md) | 36 |
 | Final Fantasy XI / LandSandBoat | [FFXI](FFXI-LANDSANDBOAT-CAPABILITY-INVENTORY.md) | 42 |
-| **Total prior to cross-game consolidation** | | **150** |
+| EverQuest / EQEmu | [EQEmu](EVERQUEST-EQEMU-CAPABILITY-INVENTORY.md) | 52 |
+| **Total prior to cross-game consolidation** | | **202** |
 
 Completed means the documentary requirements discovery pass was recorded. It does not mean implementation, deployment, compatibility or runtime verification is complete. ARK is one inventory covering two distinct editions; do not read the inventory count as a claim of nineteen identical game products or builds.
 
-## Owner-selected additional discovery queue
+## Owner-selected additional discovery targets
 
-Each entry is pending independent requirements discovery. Reference URLs are starting points already identified during game recommendations; hypotheses in the discovery focus column are questions to investigate, not verified features or selected architecture. The order below preserves the recommendation grouping, not an owner-approved implementation priority.
+Entries remain pending independent requirements discovery unless marked complete in the completed-inventory table above. Reference URLs are starting points already identified during game recommendations; hypotheses in the discovery focus column are questions to investigate, not verified features or selected architecture. The order below preserves the recommendation grouping, not an owner-approved implementation priority.
 
 | ID | Game | Candidate source / server type | Genre/operational focus | Discovery focus — hypothesis to investigate | Starting evidence |
 |---|---|---|---|---|---|
@@ -54,7 +59,7 @@ Each entry is pending independent requirements discovery. Reference URLs are sta
 | MC | Minecraft: Java Edition | Official dedicated server | Sandbox / modded survival RPG | Java/version and mod-loader profiles, per-world state, permissions and extension governance. Java Edition only at this stage. | [Minecraft Java Edition dedicated server](https://www.minecraft.net/en-us/download/server) |
 | SAT | Satisfactory | Dedicated server | Factory automation / exploration | Factory/persistent save state, multiplayer session control, large-world resource requirements, migration and operations interfaces. | [Dedicated servers — Satisfactory Official Wiki](https://satisfactory.wiki.gg/wiki/Dedicated_servers) |
 
-All fifteen entries are explicitly selected for requirements discovery. This includes Project Zomboid, Left 4 Dead 2, Minecraft Java Edition and Satisfactory, previously listed as additional considerations. No owner play history, ownership, entitlements, client installation or host suitability is assumed.
+All fifteen entries are explicitly selected for requirements discovery. EQ (EverQuest / EQEmu) now has its completed documentary inventory linked above; the other fourteen entries remain pending. This includes Project Zomboid, Left 4 Dead 2, Minecraft Java Edition and Satisfactory, previously listed as additional considerations. No owner play history, ownership, entitlements, client installation or host suitability is assumed.
 
 ## Discovery requirements and acceptance boundaries
 
@@ -69,9 +74,9 @@ For each newly selected game, independently study the intended server software a
 
 ## Current checkpoint and next activity
 
-- **19 platform-level discovery targets:** four documented inventories (ARK separately considers ASE and ASA), fifteen pending.
-- **150 candidate capability groups** already documented; pending games do not contribute to this total until their independent inventories are completed.
+- **19 platform-level discovery targets:** five documented inventories (ARK separately considers ASE and ASA), fourteen pending.
+- **202 candidate capability groups** already documented; pending games do not contribute to this total until their independent inventories are completed.
 - The comparative analysis across all selected games is deferred until all pending independent discovery passes are completed and their coverage gaps explicitly documented; no deduplication or architecture selection has been performed.
-- Recommended next single discovery target: EverQuest / EQEmu, following the recommendation order. Owner may choose a different order without changing the selected scope.
+- Recommended next single discovery target: Star Wars Galaxies / SWGEmu, following the recommendation order. Owner may choose a different order without changing the selected scope.
 
 The register is an additive requirements artifact; earlier README/status statements may lag this scope. It does not replace historical evidence or approve previously proposed architectures.
