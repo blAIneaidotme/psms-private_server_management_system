@@ -110,3 +110,13 @@ References: https://github.com/ACEmulator/ACE/wiki/ACE-Hosting ; https://github.
 ## Closure and remaining validation
 
 Documentary requirements discovery complete for comparison at grouped capability level: 50 groups (18 C, 14 O, 18 A). No exhaustive per-handler semantic audit, live command enumeration, full class-default comparison beyond Offline, runtime installation, exact client asset hashes, performance benchmark, mod compatibility or restore test. These are explicit later implementation/validation gates, not claims of support. No architecture selected. Next independent discovery: Neverwinter Nights Enhanced Edition.
+
+## Source-evidence supplement — database update ledger false-positive risk (2026-12-17)
+
+A narrowly scoped code review identified a recovery/verification risk relevant to the existing database-update, offline maintenance and recovery capability groups. It does not add a new platform or capability count, select an architecture, or certify a tested defect.
+
+- In [ACE v1.76.4751 Program_DbUpdates.cs](https://github.com/ACEmulator/ACE/blob/v1.76.4751/Source/ACE.Server/Program_DbUpdates.cs#L237-L320) (blob `2ba2212928210e878ce088a26d44ac67aaf88bbd`), previously logged patch filenames are skipped. The SQL-execution attempt catches a MySQL exception and reports failure, but the filename is appended to the applied-update ledger after the catch. The container path also persists the ledger outside the executable distribution. A failed or partially applied patch can consequently appear recorded as applied and be skipped by a later run; actual partial effects depend on the script and database transaction semantics.
+- The same sequence is present at [inspected master revision b9bdd523](https://github.com/ACEmulator/ACE/blob/b9bdd523da15f4aeb0259820becb334721c58ab2/Source/ACE.Server/Program_DbUpdates.cs#L240-L319) (blob `634c3f0d2de3442cc07a87d7f9d682964b5526ef`). This is a source observation, not a executed reproduction or a statement about all releases.
+- **Management requirement:** Treat the native ledger as an input, not sufficient evidence of success. Preserve it with the corresponding database recovery point. Record script identity and attempted outcome, reconcile any reported error with the expected database version/schema/data postconditions, and classify uncertain or partial changes as unresolved. Do not automatically retry, delete ledger entries, declare success, or reopen the world based only on a recorded filename. Verify behavior with a deliberately failing harmless test migration against disposable test databases in the later implementation phase.
+
+The current platform register and later discovery documents remain unchanged.
