@@ -18,7 +18,7 @@ PSMS is a way for operators to host and manage private servers on infrastructure
 - The comparative analysis must explicitly identify equivalences, conflicts, incompatible lifecycle and state boundaries, safety/authority differences, conditional support, unclassified or unknown features and evidence gaps. A cross-game coverage review against every original inventory is required before any design is proposed; owner review remains necessary before design selection.
 - Continue to distinguish supported operational results from game gameplay, proprietary assets, external player accounts and vendor-specific restrictions. The scope is private-server infrastructure management, not a promise of universal game compatibility or gameplay support.
 
-**Design gate:** All nineteen owner-selected platform-level discovery targets (including separate ARK edition profiles) must be considered in the requirements comparison. No architecture, runtime, adapter contract, configuration/data model, interface layout, distribution implementation or generalized operational policy is approved by selecting research games or documenting their capabilities. Additional targets can be added to this register for discovery and comparison.
+**Design gate:** All nineteen owner-selected platform-level discovery targets (including separate ARK edition profiles) must be considered in the requirements comparison. No architecture, runtime, adapter contract, configuration/data model, interface layout, distribution implementation or generalized operational policy is approved by selecting research games or documenting their capabilities. Additional targets can be added to this register for discovery and comparison. Dark Age of Camelot is now owner-selected, expanding the design gate to twenty platform-level targets.
 
 ## Owner's intended deployment scope
 
@@ -41,9 +41,10 @@ The owner also wants PSMS to **consider private multiplayer services that genuin
 | EverQuest / EQEmu | [EQEmu](EVERQUEST-EQEMU-CAPABILITY-INVENTORY.md) | 52 |
 | Star Wars Galaxies / SWGEmu | [SWGEmu](SWGEMU-CORE3-CAPABILITY-INVENTORY.md) | 48 |
 | Ultima Online / ModernUO | [ModernUO](ULTIMA-ONLINE-MODERNUO-CAPABILITY-INVENTORY.md) | 50 |
-| **Total prior to cross-game consolidation** | | **300** |
+| Asheron's Call / ACEmulator | [ACE draft](ASHERONS-CALL-ACE-CAPABILITY-INVENTORY.md) | 36 (provisional) |
+| **Total including provisional ACE draft** | | **336** |
 
-Completed means the documentary requirements discovery pass was recorded. It does not mean implementation, deployment, compatibility or runtime verification is complete. ARK is one inventory covering two distinct editions; do not read the inventory count as a claim of nineteen identical game products or builds.
+ACE is a recorded preliminary inventory with source-pinning and coverage gaps outstanding; it is not certified complete. Completed means the documentary requirements discovery pass was recorded. It does not mean implementation, deployment, compatibility or runtime verification is complete. ARK is one inventory covering two distinct editions; do not read the inventory count as a claim of nineteen identical game products or builds.
 
 ## Owner-selected additional discovery targets
 
@@ -67,7 +68,9 @@ Entries remain pending independent requirements discovery unless marked complete
 | MC | Minecraft: Java Edition | Official dedicated server | Sandbox / modded survival RPG | Java/version and mod-loader profiles, per-world state, permissions and extension governance. Java Edition only at this stage. | [Minecraft Java Edition dedicated server](https://www.minecraft.net/en-us/download/server) |
 | SAT | Satisfactory | Dedicated server | Factory automation / exploration | Factory/persistent save state, multiplayer session control, large-world resource requirements, migration and operations interfaces. | [Dedicated servers — Satisfactory Official Wiki](https://satisfactory.wiki.gg/wiki/Dedicated_servers) |
 
-All fifteen entries are explicitly selected for requirements discovery. EQ (EverQuest / EQEmu), SWG (Star Wars Galaxies / SWGEmu) and UO (Ultima Online / ModernUO) have completed documentary inventories linked above; the other twelve entries remain pending. This includes Project Zomboid, Left 4 Dead 2, Minecraft Java Edition and Satisfactory, previously listed as additional considerations. No owner play history, ownership, entitlements, client installation or host suitability is assumed.
+| DAOC | Dark Age of Camelot | Community emulator candidate: Dawn of Light | Classic MMORPG | Investigate independent hosting, client compatibility, realm and persistence boundaries, administration and licensing. | [Dawn of Light](https://github.com/Dawn-of-Light/DOLSharp) (research lead; unverified) |
+
+The original fifteen entries are explicitly selected for requirements discovery. EQ (EverQuest / EQEmu), SWG (Star Wars Galaxies / SWGEmu) and UO (Ultima Online / ModernUO) have completed documentary inventories linked above; ACE has a provisional inventory; eleven original entries remain pending, plus the newly selected DAOC. This includes Project Zomboid, Left 4 Dead 2, Minecraft Java Edition and Satisfactory, previously listed as additional considerations. No owner play history, ownership, entitlements, client installation or host suitability is assumed.
 
 ## Discovery requirements and acceptance boundaries
 
@@ -82,9 +85,9 @@ For each newly selected game, independently study the intended server software a
 
 ## Current checkpoint and next activity
 
-- **19 platform-level discovery targets:** seven documented inventories (ARK separately considers ASE and ASA), twelve pending.
-- **300 candidate capability groups** already documented; pending games do not contribute to this total until their independent inventories are completed.
+- **20 platform-level discovery targets:** seven completed documentary inventories (ARK separately considers ASE and ASA), one provisional ACE inventory, and twelve other pending targets including DAOC.
+- **336 candidate capability groups** recorded, including 36 provisional ACE groups; 300 remain in previously completed inventories.
 - The comparative analysis across all selected games is deferred until all pending independent discovery passes are completed and their coverage gaps explicitly documented; no deduplication or architecture selection has been performed.
-- Recommended next single discovery target: Asheron's Call / ACEmulator, following the recommendation order. Owner may choose a different order without changing the selected scope.
+- Recommended next activity: finish ACE evidence pinning and coverage review, then Neverwinter Nights: Enhanced Edition. DAOC is appended without changing the existing sequence. Owner may choose a different order without changing the selected scope.
 
 The register is an additive requirements artifact; earlier README/status statements may lag this scope. It does not replace historical evidence or approve previously proposed architectures.
