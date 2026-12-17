@@ -1,0 +1,667 @@
+{
+  "archive_sha256": "71a25f28bec4f1df1867a7087a1b86081105d875f893eee818b0abd8088e5269",
+  "archive_file_count": 104,
+  "unique_payloads": 40,
+  "records": [
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/README.md"
+      ],
+      "source_sha256": "ff09d3ac3ebf8a7bfb3bc5bb231467d32cc0b56a9cd2ac829462f7c6645d10f8",
+      "source_git_blob": "c3d200ee90980631f22a282f1f03ca93615753c7",
+      "source_bytes": 408,
+      "destination": "history/samsung/run-0006/control-plane/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "ff09d3ac3ebf8a7bfb3bc5bb231467d32cc0b56a9cd2ac829462f7c6645d10f8",
+      "destination_git_blob": "c3d200ee90980631f22a282f1f03ca93615753c7"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/backend/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/backend/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/backend/README.md"
+      ],
+      "source_sha256": "128568401046636846190f47e36f9b076cc1391b70d145d690cf8ac728d4888c",
+      "source_git_blob": "e7a13d7007f84f1369f259826cb62218fc6d7f49",
+      "source_bytes": 307,
+      "destination": "history/samsung/run-0006/control-plane/backend/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "128568401046636846190f47e36f9b076cc1391b70d145d690cf8ac728d4888c",
+      "destination_git_blob": "e7a13d7007f84f1369f259826cb62218fc6d7f49"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/backend/adapters/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/backend/adapters/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/backend/adapters/README.md"
+      ],
+      "source_sha256": "6b447c8f242e4948d8ea4555f46e172a9b953e7714e928a6093e810898f6ed37",
+      "source_git_blob": "5d805fec1cd6e7d1589c61007e713b7bff50ff48",
+      "source_bytes": 317,
+      "destination": "history/samsung/run-0006/control-plane/backend/adapters/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "6b447c8f242e4948d8ea4555f46e172a9b953e7714e928a6093e810898f6ed37",
+      "destination_git_blob": "5d805fec1cd6e7d1589c61007e713b7bff50ff48"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/backend/adapters/azerothcore/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/backend/adapters/azerothcore/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/backend/adapters/azerothcore/README.md"
+      ],
+      "source_sha256": "e180d95c3c3bd3d6cec512151ecdf0d4b48d71666034a3c319c168a0beca541b",
+      "source_git_blob": "a6de09e5eac768d3ad8b5b71004788a7aec3ddb2",
+      "source_bytes": 313,
+      "destination": "history/samsung/run-0006/control-plane/backend/adapters/azerothcore/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "e180d95c3c3bd3d6cec512151ecdf0d4b48d71666034a3c319c168a0beca541b",
+      "destination_git_blob": "a6de09e5eac768d3ad8b5b71004788a7aec3ddb2"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/backend/adapters/container-runtime/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/backend/adapters/container-runtime/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/backend/adapters/container-runtime/README.md"
+      ],
+      "source_sha256": "24153bdd51cc8a73f4b320a80470595fa099c0744fccc9fdcbeeeeab68c9b627",
+      "source_git_blob": "3407c50dfef22a2f1f8f062260a52689f8ccd06d",
+      "source_bytes": 305,
+      "destination": "history/samsung/run-0006/control-plane/backend/adapters/container-runtime/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "24153bdd51cc8a73f4b320a80470595fa099c0744fccc9fdcbeeeeab68c9b627",
+      "destination_git_blob": "3407c50dfef22a2f1f8f062260a52689f8ccd06d"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/backend/adapters/database/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/backend/adapters/database/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/backend/adapters/database/README.md"
+      ],
+      "source_sha256": "8a15a5c62b30534376a7a66465fd2eabdd99087c44d4c6918c10247863350004",
+      "source_git_blob": "38cf79877c3604c3bbd055915bed748aaeac0572",
+      "source_bytes": 319,
+      "destination": "history/samsung/run-0006/control-plane/backend/adapters/database/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "8a15a5c62b30534376a7a66465fd2eabdd99087c44d4c6918c10247863350004",
+      "destination_git_blob": "38cf79877c3604c3bbd055915bed748aaeac0572"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/backend/adapters/filesystem/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/backend/adapters/filesystem/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/backend/adapters/filesystem/README.md"
+      ],
+      "source_sha256": "e312f92515509b11ec36633c6b7f080b6808fb65aa976e476a0a81404bdf2e9c",
+      "source_git_blob": "ef848e808ed91a9d9bf1c194f48375754866bbf6",
+      "source_bytes": 327,
+      "destination": "history/samsung/run-0006/control-plane/backend/adapters/filesystem/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "e312f92515509b11ec36633c6b7f080b6808fb65aa976e476a0a81404bdf2e9c",
+      "destination_git_blob": "ef848e808ed91a9d9bf1c194f48375754866bbf6"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/backend/adapters/host/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/backend/adapters/host/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/backend/adapters/host/README.md"
+      ],
+      "source_sha256": "642febd317ebe0d02709fc5940841c55e548b36f496f41df9ec29c2744d33e1c",
+      "source_git_blob": "10708be70217756abf8c618e92b0f8369cc20be4",
+      "source_bytes": 329,
+      "destination": "history/samsung/run-0006/control-plane/backend/adapters/host/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "642febd317ebe0d02709fc5940841c55e548b36f496f41df9ec29c2744d33e1c",
+      "destination_git_blob": "10708be70217756abf8c618e92b0f8369cc20be4"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/backend/adapters/metrics/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/backend/adapters/metrics/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/backend/adapters/metrics/README.md"
+      ],
+      "source_sha256": "778607e6429a7dd419e8c2e6d381c3a30de5fc35c2b52ce42057406dc15c6578",
+      "source_git_blob": "2cb2bde0b6d2bdf84ebde82e21b8f7322e7ef7f5",
+      "source_bytes": 310,
+      "destination": "history/samsung/run-0006/control-plane/backend/adapters/metrics/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "778607e6429a7dd419e8c2e6d381c3a30de5fc35c2b52ce42057406dc15c6578",
+      "destination_git_blob": "2cb2bde0b6d2bdf84ebde82e21b8f7322e7ef7f5"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/backend/api/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/backend/api/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/backend/api/README.md"
+      ],
+      "source_sha256": "c4abe91528ea41c255ae9ac6e1a0a817a2e0f36e8895bf4b70099a048d322128",
+      "source_git_blob": "b9f02ac97a2b910641c4bcc0e9ebe3062ef17a98",
+      "source_bytes": 313,
+      "destination": "history/samsung/run-0006/control-plane/backend/api/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "c4abe91528ea41c255ae9ac6e1a0a817a2e0f36e8895bf4b70099a048d322128",
+      "destination_git_blob": "b9f02ac97a2b910641c4bcc0e9ebe3062ef17a98"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/backend/authorization/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/backend/authorization/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/backend/authorization/README.md"
+      ],
+      "source_sha256": "b51c8168b354abbacad26ede7a460299bef47d7fa848d552dbea114233ee73d0",
+      "source_git_blob": "8df49a17ff647ba18f0fec82ce5deb0cebdd3f76",
+      "source_bytes": 324,
+      "destination": "history/samsung/run-0006/control-plane/backend/authorization/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "b51c8168b354abbacad26ede7a460299bef47d7fa848d552dbea114233ee73d0",
+      "destination_git_blob": "8df49a17ff647ba18f0fec82ce5deb0cebdd3f76"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/backend/command-broker/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/backend/command-broker/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/backend/command-broker/README.md"
+      ],
+      "source_sha256": "5b7612ae36f48cf57fba9cba8bd5f07c6d99bfc1209c07267106ae43160a34c9",
+      "source_git_blob": "e96ee1c6cc3376961b85df32f5ce006344605663",
+      "source_bytes": 334,
+      "destination": "history/samsung/run-0006/control-plane/backend/command-broker/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "5b7612ae36f48cf57fba9cba8bd5f07c6d99bfc1209c07267106ae43160a34c9",
+      "destination_git_blob": "e96ee1c6cc3376961b85df32f5ce006344605663"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/backend/services/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/backend/services/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/backend/services/README.md"
+      ],
+      "source_sha256": "f08e0d51e6ae2c638528e2acd25b723cf3ff38f78d8809afd5860a7c60360893",
+      "source_git_blob": "f7a26d9c46d026b0bc0a9501c9d9d369c95adb52",
+      "source_bytes": 321,
+      "destination": "history/samsung/run-0006/control-plane/backend/services/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "f08e0d51e6ae2c638528e2acd25b723cf3ff38f78d8809afd5860a7c60360893",
+      "destination_git_blob": "f7a26d9c46d026b0bc0a9501c9d9d369c95adb52"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/command-catalog/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/command-catalog/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/command-catalog/README.md"
+      ],
+      "source_sha256": "200f4b898e736e3086f9b7ea4cfd18fe3ae3aae9dc7255de0f4ecc294cfb5338",
+      "source_git_blob": "f0dda7d039bf890318ddd7761e4b180a61575966",
+      "source_bytes": 341,
+      "destination": "history/samsung/run-0006/control-plane/command-catalog/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "200f4b898e736e3086f9b7ea4cfd18fe3ae3aae9dc7255de0f4ecc294cfb5338",
+      "destination_git_blob": "f0dda7d039bf890318ddd7761e4b180a61575966"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/command-catalog/examples/character-level-concept.yaml",
+        "Azerothcore/azerothcore-staging/control-plane/command-catalog/examples/character-level-concept.yaml",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/command-catalog/examples/character-level-concept.yaml"
+      ],
+      "source_sha256": "23cbff2204513651876b353cccc63d07ec6ec1f00a0011474de8f82ce0aed502",
+      "source_git_blob": "77e868dbaba082c6355fe26f15e531daf3a7c388",
+      "source_bytes": 1775,
+      "destination": null,
+      "version": null,
+      "redactions": 0,
+      "disposition": "reference-only gameplay concept; exact archive retained privately",
+      "validation": "YAML safe_load PASS (not schema validation)"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/command-catalog/examples/realm-status-concept.yaml",
+        "Azerothcore/azerothcore-staging/control-plane/command-catalog/examples/realm-status-concept.yaml",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/command-catalog/examples/realm-status-concept.yaml"
+      ],
+      "source_sha256": "7a7020455a5450b69377ff04e23c75e3a40df310667d215117c2c49211ed4e26",
+      "source_git_blob": "498bd8f3272b363c47091a83f178ec3da5d622dc",
+      "source_bytes": 1348,
+      "destination": "history/samsung/run-0006/control-plane/command-catalog/examples/realm-status-concept.yaml",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "YAML safe_load PASS (not schema validation)",
+      "destination_sha256": "7a7020455a5450b69377ff04e23c75e3a40df310667d215117c2c49211ed4e26",
+      "destination_git_blob": "498bd8f3272b363c47091a83f178ec3da5d622dc"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/command-catalog/templates/command-definition-template.yaml",
+        "Azerothcore/azerothcore-staging/control-plane/command-catalog/templates/command-definition-template.yaml",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/command-catalog/templates/command-definition-template.yaml"
+      ],
+      "source_sha256": "17739df3b7228661a1b46f3de69f96a8dfbc9a90dd2f68fbb56b079b8ce929b6",
+      "source_git_blob": "968d324ab30737f80a6445f446966557926a5e28",
+      "source_bytes": 1338,
+      "destination": "history/samsung/run-0006/control-plane/command-catalog/templates/command-definition-template.yaml",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "YAML safe_load PASS (not schema validation)",
+      "destination_sha256": "17739df3b7228661a1b46f3de69f96a8dfbc9a90dd2f68fbb56b079b8ce929b6",
+      "destination_git_blob": "968d324ab30737f80a6445f446966557926a5e28"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/configuration/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/configuration/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/configuration/README.md"
+      ],
+      "source_sha256": "920b1b58fb7edd4966538fdf9a0c1f894fb047a6429ee80a9cad6ecad0d4c6b0",
+      "source_git_blob": "48d17ce55c1a43478cab217f855d3dffda143a1e",
+      "source_bytes": 344,
+      "destination": "history/samsung/run-0006/control-plane/configuration/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "920b1b58fb7edd4966538fdf9a0c1f894fb047a6429ee80a9cad6ecad0d4c6b0",
+      "destination_git_blob": "48d17ce55c1a43478cab217f855d3dffda143a1e"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/configuration/control-plane.env.example",
+        "Azerothcore/azerothcore-staging/control-plane/configuration/control-plane.env.example",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/configuration/control-plane.env.example"
+      ],
+      "source_sha256": "41df63abbd39306b3095d95136316d8e29a69891d93dcaf688a6b5dd663534c7",
+      "source_git_blob": "1ae7fff06c5ac040252d7341911829d739886634",
+      "source_bytes": 331,
+      "destination": "history/samsung/run-0006/control-plane/configuration/control-plane.env.example",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "41df63abbd39306b3095d95136316d8e29a69891d93dcaf688a6b5dd663534c7",
+      "destination_git_blob": "1ae7fff06c5ac040252d7341911829d739886634"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/documentation/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/documentation/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/documentation/README.md"
+      ],
+      "source_sha256": "975df7b14641195d335f25f007ec8047e3f2391e54c0a73d4d1a3a263e040d5f",
+      "source_git_blob": "49025b00255a593e3731857defca890518e4ac15",
+      "source_bytes": 328,
+      "destination": "history/samsung/run-0006/control-plane/documentation/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "975df7b14641195d335f25f007ec8047e3f2391e54c0a73d4d1a3a263e040d5f",
+      "destination_git_blob": "49025b00255a593e3731857defca890518e4ac15"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/frontend/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/frontend/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/frontend/README.md"
+      ],
+      "source_sha256": "189055b84eeed12fa542a1e66f7b502cc9c2d19ec34ec121a1f0f107fe316596",
+      "source_git_blob": "d76ce19d50fe82273b41a67a3b70540983f09215",
+      "source_bytes": 378,
+      "destination": "history/samsung/run-0006/control-plane/frontend/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "189055b84eeed12fa542a1e66f7b502cc9c2d19ec34ec121a1f0f107fe316596",
+      "destination_git_blob": "d76ce19d50fe82273b41a67a3b70540983f09215"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/migrations/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/migrations/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/migrations/README.md"
+      ],
+      "source_sha256": "dc14ffc7fb37afb7d92e2dd849f01c6624c557a525866520fe994168a0e0bb55",
+      "source_git_blob": "b15fbf64e20bafe92c81a929b349619485337b72",
+      "source_bytes": 304,
+      "destination": "history/samsung/run-0006/control-plane/migrations/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "dc14ffc7fb37afb7d92e2dd849f01c6624c557a525866520fe994168a0e0bb55",
+      "destination_git_blob": "b15fbf64e20bafe92c81a929b349619485337b72"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/presets/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/presets/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/presets/README.md"
+      ],
+      "source_sha256": "245503c5cb5c1ee2bb2c227eac64982524f8d4cce547b65447d63d0419a6aaeb",
+      "source_git_blob": "07652e409b561b404bf57c05ceeeba91dc66baac",
+      "source_bytes": 300,
+      "destination": "history/samsung/run-0006/control-plane/presets/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "245503c5cb5c1ee2bb2c227eac64982524f8d4cce547b65447d63d0419a6aaeb",
+      "destination_git_blob": "07652e409b561b404bf57c05ceeeba91dc66baac"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/presets/examples/level-15-dungeon-party-concept.yaml",
+        "Azerothcore/azerothcore-staging/control-plane/presets/examples/level-15-dungeon-party-concept.yaml",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/presets/examples/level-15-dungeon-party-concept.yaml"
+      ],
+      "source_sha256": "d444048b6d2b6a740f4c1e44b5c61d35b01bc2ad5adaa4f25c031c7c35d31470",
+      "source_git_blob": "22ea6abf0fce79f6656b0fe46380e83ad00a8da3",
+      "source_bytes": 1488,
+      "destination": null,
+      "version": null,
+      "redactions": 0,
+      "disposition": "reference-only gameplay concept; exact archive retained privately",
+      "validation": "YAML safe_load PASS (not schema validation)"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/presets/templates/preset-definition-template.yaml",
+        "Azerothcore/azerothcore-staging/control-plane/presets/templates/preset-definition-template.yaml",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/presets/templates/preset-definition-template.yaml"
+      ],
+      "source_sha256": "516dce64bb866293461eacc996e4ff7668f072186e08c1fa12dfa1a77d4f623d",
+      "source_git_blob": "41b988a534398fc47db3b19da734121c1c689c66",
+      "source_bytes": 881,
+      "destination": "history/samsung/run-0006/control-plane/presets/templates/preset-definition-template.yaml",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "YAML safe_load PASS (not schema validation)",
+      "destination_sha256": "516dce64bb866293461eacc996e4ff7668f072186e08c1fa12dfa1a77d4f623d",
+      "destination_git_blob": "41b988a534398fc47db3b19da734121c1c689c66"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/records/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/records/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/records/README.md"
+      ],
+      "source_sha256": "b3e55cbc0a7a4b399a22337b38d8144e9f4113a076903279e2b7911718b4aa3c",
+      "source_git_blob": "fdf717cb19451665817cb131e5fcb609a6d29e16",
+      "source_bytes": 323,
+      "destination": "history/samsung/run-0006/control-plane/records/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "b3e55cbc0a7a4b399a22337b38d8144e9f4113a076903279e2b7911718b4aa3c",
+      "destination_git_blob": "fdf717cb19451665817cb131e5fcb609a6d29e16"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/schemas/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/schemas/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/schemas/README.md"
+      ],
+      "source_sha256": "6172cae48f153bfe09d435495c0c9141c17bdbc315706f733bc6203296de808a",
+      "source_git_blob": "e4598b9f3fc87e1bfae2f039b9a5fd1542023efd",
+      "source_bytes": 357,
+      "destination": "history/samsung/run-0006/control-plane/schemas/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "6172cae48f153bfe09d435495c0c9141c17bdbc315706f733bc6203296de808a",
+      "destination_git_blob": "e4598b9f3fc87e1bfae2f039b9a5fd1542023efd"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/schemas/command-definition.schema.yaml",
+        "Azerothcore/azerothcore-staging/control-plane/schemas/command-definition.schema.yaml",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/schemas/command-definition.schema.yaml"
+      ],
+      "source_sha256": "eb28ea9a4875c11d43a0372f1a947974d72979d82d18d30d3ecc6f02aad09335",
+      "source_git_blob": "0d1ac39666c60d266b06a7e1e44683674efafbef",
+      "source_bytes": 797,
+      "destination": "history/samsung/run-0006/control-plane/schemas/command-definition.schema.yaml",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "YAML safe_load PASS (not schema validation)",
+      "destination_sha256": "eb28ea9a4875c11d43a0372f1a947974d72979d82d18d30d3ecc6f02aad09335",
+      "destination_git_blob": "0d1ac39666c60d266b06a7e1e44683674efafbef"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/schemas/operation-request.schema.yaml",
+        "Azerothcore/azerothcore-staging/control-plane/schemas/operation-request.schema.yaml",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/schemas/operation-request.schema.yaml"
+      ],
+      "source_sha256": "0c4724d9001e7143a8dca527a3d4b1425db8b6887591799980979a07c65c35ab",
+      "source_git_blob": "71bf0428693bfe00770ae578b37cb4f54e494af0",
+      "source_bytes": 989,
+      "destination": "history/samsung/run-0006/control-plane/schemas/operation-request.schema.yaml",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "YAML safe_load PASS (not schema validation)",
+      "destination_sha256": "0c4724d9001e7143a8dca527a3d4b1425db8b6887591799980979a07c65c35ab",
+      "destination_git_blob": "71bf0428693bfe00770ae578b37cb4f54e494af0"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/schemas/operation-result.schema.yaml",
+        "Azerothcore/azerothcore-staging/control-plane/schemas/operation-result.schema.yaml",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/schemas/operation-result.schema.yaml"
+      ],
+      "source_sha256": "bee5328fb6161bf6c10cdf2b2a5f3887b45fa007a4432e237ba4a16deaa86076",
+      "source_git_blob": "5cc806c63189412d3575fb049a383924c2204dbc",
+      "source_bytes": 611,
+      "destination": "history/samsung/run-0006/control-plane/schemas/operation-result.schema.yaml",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "YAML safe_load PASS (not schema validation)",
+      "destination_sha256": "bee5328fb6161bf6c10cdf2b2a5f3887b45fa007a4432e237ba4a16deaa86076",
+      "destination_git_blob": "5cc806c63189412d3575fb049a383924c2204dbc"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/intake/20260716/samsung-staging/raw/control-plane/tests/README.md",
+        "Azerothcore/azerothcore-staging/control-plane/tests/README.md",
+        "Azerothcore/intake/20260716/samsung-staging/raw/control-plane/tests/README.md"
+      ],
+      "source_sha256": "6582d6ea8ac79244d4032d4db88675b1467850ee7d2e1e861e00f9cfe2fb0e7a",
+      "source_git_blob": "f6f8df4c2890f7fa1ea512b9e105aad02655afb4",
+      "source_bytes": 322,
+      "destination": "history/samsung/run-0006/control-plane/tests/README.md",
+      "version": null,
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "6582d6ea8ac79244d4032d4db88675b1467850ee7d2e1e861e00f9cfe2fb0e7a",
+      "destination_git_blob": "f6f8df4c2890f7fa1ea512b9e105aad02655afb4"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/linux/tools/blaine-realm-control"
+      ],
+      "source_sha256": "c54b34c575862c2edd292efeb3e28b4fecb7ad795c5ab628ee86f91f24d96aad",
+      "source_git_blob": "14a1923b566d6c5eaf97be0e817fb2f1ef7d1115",
+      "source_bytes": 15162,
+      "destination": "history/samsung/implementations/c54b34c57586/blaine-realm-control.txt",
+      "version": "3.1.1",
+      "redactions": 2,
+      "disposition": "sanitized derivative",
+      "validation": "bash -n PASS original and sanitized",
+      "destination_sha256": "263e2cf28df91bc7bb3e4bbc9f5f8e00cde60dc4c801556316b713d53568695a",
+      "destination_git_blob": "87fa8ef0e06d6d7e1a5676393a8efdc6e4a93a8c"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/linux/tools/blaine-realm-control.backup-3.1.0-20260720-160520"
+      ],
+      "source_sha256": "f84675844b646d8aa6dcf1b5523043cc7787ddabf8a72d8111b14838062576b2",
+      "source_git_blob": "7757234c750f9382519d614a6d8cff50dd90114a",
+      "source_bytes": 14759,
+      "destination": "history/samsung/implementations/f84675844b64/blaine-realm-control.backup-3.1.0-20260720-160520.txt",
+      "version": "3.1.0",
+      "redactions": 1,
+      "disposition": "sanitized derivative",
+      "validation": "bash -n PASS original and sanitized",
+      "destination_sha256": "783e35fba2f43740b329176dad46f178310c787b6c4f54cb2c3062f45b059643",
+      "destination_git_blob": "64708bbe8f5de3f0fbd5d8286bdf98567a3a8794"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/linux/tools/blaine-realm-control.before-steam-launch-20260720-160956",
+        "azerothcoreb/linux/tools/blaine-realm-control.before-steam-launch-v2-20260720-161127"
+      ],
+      "source_sha256": "fe0bcc4b1b6577cdbbb191f6605e8a25924c649c239dabcd429777556f5769f8",
+      "source_git_blob": "13ab4908e5ad908818e8cce5cf2cdc5f1990041f",
+      "source_bytes": 14768,
+      "destination": "history/samsung/implementations/fe0bcc4b1b65/blaine-realm-control.before-steam-launch-20260720-160956.txt",
+      "version": "3.1.1",
+      "redactions": 1,
+      "disposition": "sanitized derivative",
+      "validation": "bash -n PASS original and sanitized",
+      "destination_sha256": "09b243fe1e8defe5219b8765d02c62d0af8cc1330f2b32139d780b578d53e8a2",
+      "destination_git_blob": "b4871be9133f26035698c60851c3b731d6a9684c"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/linux/tools/clone-vanilla-realm.sh"
+      ],
+      "source_sha256": "cdcd75f724c982207d36589d72bf8f0b13b0920d699a1ed8da50627a8601575c",
+      "source_git_blob": "47a79ae5bf952e4da15954c36d3f5d61711f4693",
+      "source_bytes": 15487,
+      "destination": "history/samsung/implementations/cdcd75f724c9/clone-vanilla-realm.sh.txt",
+      "version": "unversioned",
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "bash -n PASS original and sanitized",
+      "destination_sha256": "cdcd75f724c982207d36589d72bf8f0b13b0920d699a1ed8da50627a8601575c",
+      "destination_git_blob": "47a79ae5bf952e4da15954c36d3f5d61711f4693"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/linux/tools/clone-vanilla-realm.sh.before-mysql-fix-20260719-025555"
+      ],
+      "source_sha256": "30d68befdb0d3fdfd4da33f106546adc9d509f6d91945080ba3b0002ce13722d",
+      "source_git_blob": "f0cfe3ae494d9e5940a58a055ec035aba6caa46b",
+      "source_bytes": 15489,
+      "destination": "history/samsung/implementations/30d68befdb0d/clone-vanilla-realm.sh.before-mysql-fix-20260719-025555.txt",
+      "version": "unversioned",
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "bash -n PASS original and sanitized",
+      "destination_sha256": "30d68befdb0d3fdfd4da33f106546adc9d509f6d91945080ba3b0002ce13722d",
+      "destination_git_blob": "f0cfe3ae494d9e5940a58a055ec035aba6caa46b"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/private/backups/realm-control/20260719-090418/blAIne Realm Control.desktop"
+      ],
+      "source_sha256": "2a138c6f060f408cfa88a2898c094b71668e481327df6138124a7ad25495f817",
+      "source_git_blob": "2242a33b0459eab4ac67529f7fcb70305e495402",
+      "source_bytes": 268,
+      "destination": "history/samsung/implementations/2a138c6f060f/blAIne Realm Control.desktop.txt",
+      "version": "unversioned",
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "not executable",
+      "destination_sha256": "2a138c6f060f408cfa88a2898c094b71668e481327df6138124a7ad25495f817",
+      "destination_git_blob": "2242a33b0459eab4ac67529f7fcb70305e495402"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/private/backups/realm-control/20260719-090418/blaine-realm-control",
+        "azerothcoreb/linux/tools/blaine-realm-control.before-status-fix-20260719-085229"
+      ],
+      "source_sha256": "fc2b85d46757fded1825fbeb27f6e527ca73ea734da168b2962e779976735824",
+      "source_git_blob": "bb15fac55f3c482b6bc344ca7b0518294464512d",
+      "source_bytes": 8613,
+      "destination": "history/samsung/implementations/fc2b85d46757/blaine-realm-control.txt",
+      "version": "2.0.0",
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "bash -n PASS original and sanitized",
+      "destination_sha256": "fc2b85d46757fded1825fbeb27f6e527ca73ea734da168b2962e779976735824",
+      "destination_git_blob": "bb15fac55f3c482b6bc344ca7b0518294464512d"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/private/backups/realm-control/blaine-realm-control.20260719-084717.bak"
+      ],
+      "source_sha256": "44aaf346e31f9df09820b8c31c66d27da086737c81cccae81b2bd1ca5f758e7b",
+      "source_git_blob": "7d530512d824ff8275bee131eb1eb76284eee11b",
+      "source_bytes": 9570,
+      "destination": "history/samsung/implementations/44aaf346e31f/blaine-realm-control.20260719-084717.bak.txt",
+      "version": "unversioned",
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "bash -n PASS original and sanitized",
+      "destination_sha256": "44aaf346e31f9df09820b8c31c66d27da086737c81cccae81b2bd1ca5f758e7b",
+      "destination_git_blob": "7d530512d824ff8275bee131eb1eb76284eee11b"
+    },
+    {
+      "source_paths": [
+        "azerothcoreb/private/control-web/realm_web.py"
+      ],
+      "source_sha256": "295a19086bc677d634bc4a1a8422f19cd9788c0bee732ece420d5c8c233dc552",
+      "source_git_blob": "93be9058e53b0588ec5dc1cd3ec4222ae2eaa22f",
+      "source_bytes": 31594,
+      "destination": "history/samsung/implementations/295a19086bc6/realm_web.py.txt",
+      "version": "unversioned",
+      "redactions": 0,
+      "disposition": "exact bytes",
+      "validation": "Python AST parse PASS",
+      "destination_sha256": "295a19086bc677d634bc4a1a8422f19cd9788c0bee732ece420d5c8c233dc552",
+      "destination_git_blob": "93be9058e53b0588ec5dc1cd3ec4222ae2eaa22f"
+    }
+  ]
+}

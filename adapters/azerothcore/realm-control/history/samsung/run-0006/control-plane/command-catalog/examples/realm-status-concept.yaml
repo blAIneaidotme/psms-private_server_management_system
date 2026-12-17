@@ -1,0 +1,52 @@
+schema_version: "1"
+command_id: EXAMPLE_REALM_STATUS
+display_name: Realm Status Concept
+description: Request a future read-only status view for a governed realm.
+category: realm_observability
+lifecycle: EXAMPLE_ONLY
+implementation_status:
+  - NOT_EXECUTABLE
+  - COMMAND_SYNTAX_UNVERIFIED
+target_context: realm
+target_types:
+  - realm
+supported_instance_classes:
+  - NOT_YET_VALIDATED
+supported_core_commits:
+  - NOT_YET_VALIDATED
+required_modules:
+  - NOT_APPLICABLE
+required_addons:
+  - NOT_APPLICABLE
+required_permissions:
+  - NOT_YET_SELECTED
+risk_level:
+  - READ
+inputs:
+  - input_id: target_realm
+    type: governed_realm_selector
+    required: true
+    validation: NOT_YET_VALIDATED
+preconditions:
+  - Resolve an approved realm identifier.
+operation_adapter: FUTURE_AZEROTHCORE_ADAPTER
+operation_template: UNVERIFIED_COMMAND_TEMPLATE
+preview_required: true
+confirmation_policy: NOT_YET_SELECTED
+backup_policy: NOT_APPLICABLE
+validation:
+  pre_execution: NOT_YET_VALIDATED
+  postcondition: Validate that captured status is attributable and current.
+rollback:
+  available: NOT_APPLICABLE
+  procedure: NOT_APPLICABLE
+audit_fields:
+  - operator
+  - session
+  - target_realm
+  - execution_result
+  - validation_result
+source_provenance: ORIGINAL_CONCEPT_ONLY
+license: NOT_YET_SELECTED
+notes: EXAMPLE_ONLY_NOT_EXECUTABLE_COMMAND_SYNTAX_UNVERIFIED
+

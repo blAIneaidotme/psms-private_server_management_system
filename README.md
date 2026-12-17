@@ -1,6 +1,6 @@
 # Private Server Management System
 
-> **Canonical repository status (2026-12-08):** This branch currently contains documentation only. The original dashboard described below is historical project work; its source and validation evidence are not tracked here.
+> **Canonical repository status (2026-12-16):** Realm Control historical recovery is ingested as the AzerothCore management hub, including actual recovered Samsung controller/dashboard and RUN-0006 staging artifacts. Historical variants remain archived, not selected or validated as a deployable release. Generalized implementation and current-runtime reconciliation remain pending.
 
 Private Server Management System is an extensible, self-hosted platform for deploying, configuring, operating, monitoring, updating, and protecting private game servers through a unified management interface.
 
@@ -76,6 +76,8 @@ Killing Floor 2, ARK, Minecraft, Valheim, Project Zomboid, Factorio, and many ot
 The project therefore evolved from a specialized AzerothCore dashboard into a general-purpose private server management system.
 
 AzerothCore remains the first integration and the primary proving environment for the generalized architecture.
+
+**blAIne Realm Control is the PSMS-owned AzerothCore management hub.** See the [recovery archive and ledger](adapters/azerothcore/realm-control/README.md), [RUN-0006 recovery](adapters/azerothcore/realm-control/recovery/RUN-0006-RECOVERY.md), and [PSMS–ExosWoW integration boundary](docs/integrations/PSMS-EXOSWOW-BOUNDARY.md). ExosWoW owns gameplay mechanics, server modules and client addons. PSMS manages lifecycle, configuration, host/infrastructure, deployments, backup and recovery, evidence, and bounded client-launch orchestration. WD5T is the authoritative development location; original Samsung files remain intact and the internal stable deployment is separate.
 
 ---
 
@@ -561,7 +563,7 @@ Private Server Management System is currently in the architectural transition fr
 
 The project is beyond the initial concept stage because a real AzerothCore environment and working control dashboard already exist.
 
-The existing implementation demonstrates:
+Historical working prototypes demonstrated (not revalidated in this recovery):
 
 * Multi-server lifecycle control
 * Local dashboard operation

@@ -1,0 +1,427 @@
+#!/usr/bin/env bash
+set -uo pipefail
+
+VERSION="5.1.0-shared-service-controls"
+ROOT="${BLAINE_AZEROTHCORE_ROOT:-/home/deck/Azerothcore}"
+DOCKER="${BLAINE_DOCKER_BIN:-/home/deck/bin/docker}"
+[[ -x "$DOCKER" ]] || DOCKER="docker"
+STEAM_ROOT="${BLAINE_STEAM_ROOT:-$HOME/.local/share/Steam}"
+WOW_SHORTCUT_APPID="${BLAINE_WOW_APPID:-[private-shortcut-id]}"
+WOW_SHORTCUT_GAMEID="${BLAINE_WOW_GAMEID:-[private-shortcut-id]}"
+
+REALMS=(vanilla-wotlk faction-free wargoblin arac ultimate compainion)
+declare -A NAMES=(
+  [vanilla-wotlk]="Vanilla WotLK" [faction-free]="Faction Free"
+  [wargoblin]="Worgoblin" [arac]="ARAC" [ultimate]="Ultimate"
+  [compainion]="CompAInion"
+)
+declare -A IDS=(
+  [vanilla-wotlk]=1 [faction-free]=2 [wargoblin]=3
+  [arac]=4 [ultimate]=5 [compainion]=6
+)
+declare -A PORTS=(
+  [vanilla-wotlk]=8085 [faction-free]=8086 [wargoblin]=8087
+  [arac]=8088 [ultimate]=8089 [compainion]=8090
+)
+declare -A CLIENT_DIRS=(
+  [wargoblin]="worgoblin" [arac]="arac" [compainion]="compainion"
+)
+
+SHARED_DB="blaine-ac-stable-shared-auth-database"
+SHARED_AUTH="blaine-ac-stable-shared-authserver"
+
+fail() { printf 'ERROR: %s\n' "$*" >&2; return 1; }
+valid_slug() {
+  local slug
+  for slug in "${REALMS[@]}"; do [[ "${1:-}" == "$slug" ]] && return 0; done
+  return 1
+}
+compose_dir() {
+  case "$1" in
+    shared-auth|compainion) printf '%s/current/compose/%s' "$ROOT" "$1" ;;
+    *) printf '%s/compose/%s' "$ROOT" "$1" ;;
+  esac
+}
+compose() { local slug="$1"; shift; "$DOCKER" compose -f "$(compose_dir "$slug")/compose.yaml" "$@"; }
+db_container() {
+  [[ "$1" == compainion ]] && printf 'blaine-ac-stable-compainion-database' || printf 'blaine-ac-%s-database' "$1"
+}
+world_container() {
+  [[ "$1" == compainion ]] && printf 'blaine-ac-stable-compainion-worldserver' || printf 'blaine-ac-%s-worldserver' "$1"
+}
+exists() { "$DOCKER" inspect "$1" >/dev/null 2>&1; }
+running() { [[ "$("$DOCKER" inspect -f '{{.State.Running}}' "$1" 2>/dev/null || true)" == true ]]; }
+inspect_fields() {
+  local value
+  value="$("$DOCKER" inspect -f '{{.State.Status}}|{{if .State.Health}}{{.State.Health.Status}}{{else}}none{{end}}|{{.State.StartedAt}}|{{.RestartCount}}' "$1" 2>/dev/null || true)"
+  [[ -n "$value" ]] && printf '%s\n' "$value" || printf 'missing|none||0\n'
+}
+effective_state() {
+  local status="$1" health="$2"
+  if [[ "$status" == running && "$health" =~ ^(starting|unhealthy)$ ]]; then
+    printf '%s' "$health"
+  else
+    printf '%s' "$status"
+  fi
+}
+port_listening() {
+  local world="$1" port="$2" binding
+  running "$world" || return 1
+  binding="$("$DOCKER" port "$world" 2>/dev/null || true)"
+  [[ "$binding" == *"-> 127.0.0.1:$port"* ]] || return 1
+  ss -H -ltn 2>/dev/null | awk -v expected="$port" '
+    { address=$4; sub(/^.*:/, "", address); if (address == expected) found=1 }
+    END { exit !found }
+  '
+}
+tcp_port_ready() {
+  local world="$1" port="$2"
+  port_listening "$world" "$port" || return 1
+  timeout 3 bash -c "exec 9<>/dev/tcp/127.0.0.1/$port" >/dev/null 2>&1
+}
+check() {
+  [[ "$ROOT" == /home/deck/Azerothcore ]] || fail "Refusing non-internal root: $ROOT"
+  [[ -d "$ROOT/current/compose" && -d "$ROOT/compose" ]] || fail "Internal runtime definitions are unavailable."
+  "$DOCKER" info >/dev/null 2>&1 || fail "Rootless Docker is unavailable."
+}
+wait_ready() {
+  local name="$1" require_health="${2:-no}" i s h
+  for ((i=0; i<120; i+=2)); do
+    s="$("$DOCKER" inspect -f '{{.State.Status}}' "$name" 2>/dev/null || true)"
+    h="$("$DOCKER" inspect -f '{{if .State.Health}}{{.State.Health.Status}}{{else}}none{{end}}' "$name" 2>/dev/null || true)"
+    if [[ "$s" == running && ( "$require_health" != yes || "$h" == healthy ) ]]; then return 0; fi
+    [[ "$s" =~ ^(dead|exited)$ ]] && break
+    sleep 2
+  done
+  "$DOCKER" logs --tail 100 "$name" 2>&1 || true
+  fail "$name did not become ready."
+}
+wait_world_ready() {
+  local name="$1" port="$2" i status
+  for ((i=0; i<120; i+=2)); do
+    status="$("$DOCKER" inspect -f '{{.State.Status}}' "$name" 2>/dev/null || true)"
+    if [[ "$status" == running ]] && tcp_port_ready "$name" "$port"; then
+      sleep 5
+      if running "$name" && tcp_port_ready "$name" "$port"; then return 0; fi
+    fi
+    [[ "$status" =~ ^(dead|exited)$ ]] && break
+    sleep 2
+  done
+  "$DOCKER" logs --tail 100 "$name" 2>&1 || true
+  fail "$name did not remain running with 127.0.0.1:$port listening."
+}
+
+start_shared_database() {
+  check || return 1
+  if ! running "$SHARED_DB"; then
+    compose shared-auth up -d --no-build database || return 1
+  fi
+  wait_ready "$SHARED_DB" yes || return 1
+  printf 'Shared-auth database is healthy and running. This action did not start realm services.\n'
+}
+start_shared_authserver() {
+  check || return 1
+  start_shared_database || return 1
+  if ! running "$SHARED_AUTH"; then
+    compose shared-auth up -d --no-build --no-deps authserver || return 1
+  fi
+  wait_ready "$SHARED_AUTH" || return 1
+  sleep 3
+  running "$SHARED_AUTH" || fail "$SHARED_AUTH did not remain running." || return 1
+  printf 'Shared authserver is running.\n'
+}
+stop_component() {
+  local slug="$1" service="$2" container="$3" label="$4"
+  if ! running "$container"; then
+    printf '%s is already stopped.\n' "$label"
+    return 0
+  fi
+  if ! compose "$slug" stop "$service"; then
+    fail "Failed to stop $label."
+    return 1
+  fi
+  if running "$container"; then
+    fail "$label is still running after its stop operation."
+    return 1
+  fi
+  printf '%s stopped.\n' "$label"
+}
+stop_shared_authserver() {
+  check || return 1
+  stop_component shared-auth authserver "$SHARED_AUTH" "Shared authserver"
+}
+stop_shared_database_dependencies() {
+  local slug failed=0
+
+  printf 'Stopping realm worldservers that depend on shared authentication...\n'
+  for slug in compainion ultimate arac wargoblin faction-free vanilla-wotlk; do
+    stop_component "$slug" worldserver "$(world_container "$slug")" "${NAMES[$slug]} worldserver" || failed=1
+  done
+
+  printf 'Stopping realm databases before shared authentication storage...\n'
+  for slug in compainion ultimate arac wargoblin faction-free vanilla-wotlk; do
+    stop_component "$slug" database "$(db_container "$slug")" "${NAMES[$slug]} database" || failed=1
+  done
+
+  printf 'Stopping the shared authserver...\n'
+  stop_component shared-auth authserver "$SHARED_AUTH" "Shared authserver" || failed=1
+
+  if (( failed != 0 )); then
+    fail "Shared-auth database remains online because one or more dependent services failed to stop."
+    return 1
+  fi
+
+  for slug in "${REALMS[@]}"; do
+    if running "$(world_container "$slug")" || running "$(db_container "$slug")"; then
+      fail "Shared-auth database remains online because ${NAMES[$slug]} still has a running dependent container."
+      return 1
+    fi
+  done
+  if running "$SHARED_AUTH"; then
+    fail "Shared-auth database remains online because the shared authserver is still running."
+    return 1
+  fi
+}
+stop_shared_database() {
+  check || return 1
+  stop_shared_database_dependencies || return 1
+  stop_component shared-auth database "$SHARED_DB" "Shared-auth database" || return 1
+  printf 'Shared-auth database and all dependent realm/authentication services are stopped.\n'
+}
+restart_shared_authserver() {
+  stop_shared_authserver && start_shared_authserver
+}
+restart_shared_database() {
+  stop_shared_database || return 1
+  start_shared_database || return 1
+  printf 'Shared-auth database restart completed. Dependent realms and the shared authserver remain stopped.\n'
+}
+start_shared() {
+  start_shared_authserver
+}
+stop_shared() {
+  stop_shared_database
+}
+restart_shared() {
+  stop_shared_database && start_shared_authserver
+}
+start_realm_services() {
+  local slug="$1" db world
+  valid_slug "$slug" || fail "Unknown realm: $slug" || return 1
+  db="$(db_container "$slug")"; world="$(world_container "$slug")"
+  if ! running "$db"; then
+    compose "$slug" up -d --no-build database || return 1
+  fi
+  wait_ready "$db" yes || return 1
+  if ! running "$world"; then
+    compose "$slug" up -d --no-build --no-deps worldserver || return 1
+  fi
+  wait_world_ready "$world" "${PORTS[$slug]}" || return 1
+  printf '%s is online (realm %s, port %s).\n' "${NAMES[$slug]}" "${IDS[$slug]}" "${PORTS[$slug]}"
+}
+start_realm() {
+  start_shared || return 1
+  start_realm_services "$1"
+}
+stop_realm() {
+  local slug="$1" failed=0
+  valid_slug "$slug" || fail "Unknown realm: $slug" || return 1
+  check || return 1
+  stop_component "$slug" worldserver "$(world_container "$slug")" "${NAMES[$slug]} worldserver" || failed=1
+  stop_component "$slug" database "$(db_container "$slug")" "${NAMES[$slug]} database" || failed=1
+  if (( failed != 0 )); then
+    fail "${NAMES[$slug]} stop did not complete successfully."
+    return 1
+  fi
+  printf '%s is stopped. Shared authentication remains online.\n' "${NAMES[$slug]}"
+}
+restart_realm() { stop_realm "$1" && start_realm "$1"; }
+start_all() {
+  local slug output reason failed=0 shared_result=SUCCESS
+  declare -A results=()
+  printf 'Starting shared authentication...\n'
+  if ! output="$(start_shared 2>&1)"; then
+    shared_result=FAIL
+    failed=1
+    reason="$(printf '%s\n' "$output" | awk 'NF{line=$0} END{print line}')"
+    printf 'Shared authentication failed: %s\n' "${reason:-unknown failure}"
+  else
+    printf 'Shared authentication is ready.\n'
+  fi
+  for slug in "${REALMS[@]}"; do
+    printf 'Starting %s...\n' "${NAMES[$slug]}"
+    if output="$(start_realm_services "$slug" 2>&1)"; then
+      results[$slug]="SUCCESS"
+      printf '%s\n' "$output"
+    else
+      failed=1
+      reason="$(printf '%s\n' "$output" | awk 'NF{line=$0} END{print line}')"
+      results[$slug]="FAIL: ${reason:-unknown failure}"
+      printf '%s failed: %s\n' "${NAMES[$slug]}" "${reason:-unknown failure}"
+    fi
+  done
+  printf '\nStart All Results:\n'
+  printf 'Shared Authentication: %s\n' "$shared_result"
+  for slug in "${REALMS[@]}"; do
+    printf '%-16s %s\n' "${NAMES[$slug]}:" "${results[$slug]}"
+  done
+  return "$failed"
+}
+stop_all() {
+  local slug failed=0
+  check || return 1
+  for slug in compainion ultimate arac wargoblin faction-free vanilla-wotlk; do
+    stop_component "$slug" worldserver "$(world_container "$slug")" "${NAMES[$slug]} worldserver" || failed=1
+  done
+  for slug in compainion ultimate arac wargoblin faction-free vanilla-wotlk; do
+    stop_component "$slug" database "$(db_container "$slug")" "${NAMES[$slug]} database" || failed=1
+  done
+  if (( failed != 0 )); then
+    fail "One or more realm stop operations failed. Shared authentication remains online."
+    return 1
+  fi
+  printf 'All realms are stopped. Shared authentication remains online.\n'
+  return "$failed"
+}
+restart_all() {
+  local stop_result=0 start_result=0
+  stop_all || stop_result=$?
+  start_all || start_result=$?
+  (( stop_result == 0 && start_result == 0 ))
+}
+show_status() {
+  local slug db world db_status db_health db_started db_restarts world_status world_health world_started world_restarts listening
+  check || return 1
+  printf 'blAIne Realm Control %s\n\n' "$VERSION"
+  IFS='|' read -r db_status db_health db_started db_restarts < <(inspect_fields "$SHARED_DB")
+  IFS='|' read -r world_status world_health world_started world_restarts < <(inspect_fields "$SHARED_AUTH")
+  printf 'Shared-auth database: state=%s health=%s restarts=%s\n' "$db_status" "$db_health" "$db_restarts"
+  printf 'Shared authserver:     state=%s restarts=%s\n\n' "$world_status" "$world_restarts"
+  printf '%-16s %-3s %-5s %-10s %-10s %-11s %-8s %-9s\n' Realm ID Port DB-State DB-Health World Restarts Listening
+  for slug in "${REALMS[@]}"; do
+    db="$(db_container "$slug")"; world="$(world_container "$slug")"
+    IFS='|' read -r db_status db_health db_started db_restarts < <(inspect_fields "$db")
+    IFS='|' read -r world_status world_health world_started world_restarts < <(inspect_fields "$world")
+    port_listening "$world" "${PORTS[$slug]}" && listening=yes || listening=no
+    printf '%-16s %-3s %-5s %-10s %-10s %-11s %-8s %-9s\n'
+      "${NAMES[$slug]}" "${IDS[$slug]}" "${PORTS[$slug]}" "$db_status" "$db_health"
+      "$(effective_state "$world_status" "$world_health")" "$world_restarts" "$listening"
+  done
+}
+json_container() {
+  local name="$1" status health started restarts state exists_json
+  IFS='|' read -r status health started restarts < <(inspect_fields "$name")
+  [[ "$status" == missing ]] && exists_json=false || exists_json=true
+  state="$(effective_state "$status" "$health")"
+  printf '{"container":"%s","exists":%s,"status":"%s","health":"%s","started_at":"%s","restart_count":%s,"state":"%s","stats":{}}'
+    "$name" "$exists_json" "$status" "$health" "$started" "$restarts" "$state"
+}
+show_status_json() {
+  local slug first=true world
+  check >/dev/null || return 1
+  printf '{"ok":true,"controller_version":"blAIne Realm Control %s","shared":{"database":' "$VERSION"
+  json_container "$SHARED_DB"
+  printf ',"authserver":'
+  json_container "$SHARED_AUTH"
+  printf '},"realms":['
+  for slug in "${REALMS[@]}"; do
+    $first || printf ','
+    first=false
+    world="$(world_container "$slug")"
+    printf '{"slug":"%s","name":"%s","id":%s,"port":%s,"port_listening":'
+      "$slug" "${NAMES[$slug]}" "${IDS[$slug]}" "${PORTS[$slug]}"
+    port_listening "$world" "${PORTS[$slug]}" && printf true || printf false
+    printf ',"database":'
+    json_container "$(db_container "$slug")"
+    printf ',"worldserver":'
+    json_container "$world"
+    printf '}'
+  done
+  printf ']}\n'
+}
+show_logs() {
+  local slug="$1" target="${2:-worldserver}" name
+  valid_slug "$slug" || fail "Unknown realm: $slug" || return 1
+  case "$target" in
+    worldserver) name="$(world_container "$slug")" ;;
+    database) name="$(db_container "$slug")" ;;
+    authserver) name="$SHARED_AUTH" ;;
+    *) fail "Unknown log target: $target"; return 1 ;;
+  esac
+  exists "$name" || { printf '%s has no container object.\n' "$name"; return 0; }
+  "$DOCKER" logs --tail 120 "$name" 2>&1
+}
+select_profile() {
+  local slug="$1" profile target active tmp
+  valid_slug "$slug" || fail "Unknown realm: $slug" || return 1
+  profile="${CLIENT_DIRS[$slug]:-}"
+  [[ -n "$profile" ]] || fail "No dedicated client profile exists for ${NAMES[$slug]}." || return 1
+  target="$ROOT/clients/profiles/$profile"; active="$ROOT/clients/active"; tmp="$ROOT/clients/.active.$$"
+  [[ -s "$target/Wow\.exe" ]] || fail "Missing client executable: $target/Wow\.exe" || return 1
+  [[ ! -e "$active" || -L "$active" ]] || fail "Active client path is not a symlink." || return 1
+  ln -s "profiles/$profile" "$tmp" && mv -Tf "$tmp" "$active"
+  printf 'Selected client profile: %s (%s)\n' "${NAMES[$slug]}" "$target"
+}
+launch_client() {
+  local slug="$1" steam_bin log
+  select_profile "$slug" || return 1
+  pgrep -x Wow\.exe >/dev/null 2>&1 && fail "World of Warcraft is already running." && return 1
+  steam_bin="$(command -v steam 2>/dev/null || true)"
+  [[ -x "$steam_bin" ]] || fail "Steam is unavailable." || return 1
+  mkdir -p "$ROOT/logs/client-launcher"
+  log="$ROOT/logs/client-launcher/steam-launch.log"
+  nohup "$steam_bin" "steam://rungameid/$WOW_SHORTCUT_GAMEID" >>"$log" 2>&1 &
+  printf 'Steam launch requested for %s (shortcut app ID %s; game ID %s).\n'
+    "${NAMES[$slug]}" "$WOW_SHORTCUT_APPID" "$WOW_SHORTCUT_GAMEID"
+}
+usage() {
+  printf '%s\n' 'Usage: blaine-realm-control --status'
+    '       blaine-realm-control --start|--stop|--restart all'
+    '       blaine-realm-control --start|--stop|--restart \<realm>'
+    '       blaine-realm-control --start-all|--stop-all|--restart-all'
+    '       blaine-realm-control --start-shared|--stop-shared|--restart-shared'
+    '       blaine-realm-control --start-shared-authserver|--stop-shared-authserver|--restart-shared-authserver'
+    '       blaine-realm-control --start-shared-database|--stop-shared-database|--restart-shared-database'
+    '       blaine-realm-control --logs \<realm> [worldserver|database|authserver]'
+    '       blaine-realm-control --select-client|--launch|--start-and-launch \<realm>'
+    '       blaine-realm-control --summon|--dismiss [compainion]'
+    'Realms: vanilla-wotlk faction-free wargoblin arac ultimate compainion'
+}
+
+case "${1:-}" in
+  --status|status) [[ $# == 1 ]] && show_status || { usage; exit 2; } ;;
+  --status-json) [[ $# == 1 ]] && show_status_json || exit 2 ;;
+  --start-all|start-all) start_all ;;
+  --stop-all|stop-all) stop_all ;;
+  --restart-all|restart-all) restart_all ;;
+  --start-shared|start-shared) start_shared ;;
+  --stop-shared|stop-shared) stop_shared ;;
+  --restart-shared|restart-shared) restart_shared ;;
+  --start-shared-authserver|start-shared-authserver) start_shared_authserver ;;
+  --stop-shared-authserver|stop-shared-authserver) stop_shared_authserver ;;
+  --restart-shared-authserver|restart-shared-authserver) restart_shared_authserver ;;
+  --start-shared-database|start-shared-database) start_shared_database ;;
+  --stop-shared-database|stop-shared-database) stop_shared_database ;;
+  --restart-shared-database|restart-shared-database) restart_shared_database ;;
+  --start|start)
+    [[ $# == 2 ]] || { usage; exit 2; }
+    if [[ "$2" == all ]]; then start_all; else start_realm "$2"; fi
+    ;;
+  --stop|stop)
+    [[ $# == 2 ]] || { usage; exit 2; }
+    if [[ "$2" == all ]]; then stop_all; else stop_realm "$2"; fi
+    ;;
+  --restart|restart)
+    [[ $# == 2 ]] || { usage; exit 2; }
+    if [[ "$2" == all ]]; then restart_all; else restart_realm "$2"; fi
+    ;;
+  --logs|logs) [[ $# -ge 2 && $# -le 3 ]] && show_logs "$2" "${3:-worldserver}" || { usage; exit 2; } ;;
+  --select-client|select-client) [[ $# == 2 ]] && select_profile "$2" || { usage; exit 2; } ;;
+  --launch|launch) [[ $# == 2 ]] && launch_client "$2" || { usage; exit 2; } ;;
+  --start-and-launch|start-and-launch) [[ $# == 2 ]] && start_realm "$2" && launch_client "$2" || { usage; exit 2; } ;;
+  --summon|summon|cs|.cs) start_realm compainion ;;
+  --dismiss|dismiss|cd|.cd) stop_realm compainion ;;
+  --version) printf 'blAIne Realm Control %s\n' "$VERSION" ;;
+  --help|-h|help|"") usage ;;
+  *) usage >&2; exit 2 ;;
+esac

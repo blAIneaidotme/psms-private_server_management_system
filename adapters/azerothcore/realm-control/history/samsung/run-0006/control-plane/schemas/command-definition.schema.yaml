@@ -1,0 +1,40 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+$id: "NOT_YET_SELECTED"
+title: Governed Command Definition
+description: NOT_IMPLEMENTED non-executable definition schema.
+type: object
+required:
+  - schema_version
+  - command_id
+  - implementation_status
+  - target_context
+  - risk_level
+  - operation_template
+  - preview_required
+  - validation
+  - audit_fields
+properties:
+  schema_version:
+    type: string
+  command_id:
+    type: string
+  implementation_status:
+    type:
+      - string
+      - array
+  target_context:
+    type: string
+  risk_level:
+    type: array
+  operation_template:
+    const: UNVERIFIED_COMMAND_TEMPLATE
+  preview_required:
+    type: boolean
+  validation:
+    type: object
+  rollback:
+    type: object
+  audit_fields:
+    type: array
+additionalProperties: true
+

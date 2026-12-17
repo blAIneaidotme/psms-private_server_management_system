@@ -1,0 +1,571 @@
+#!/usr/bin/env bash
+set -Eeuo pipefail
+umask 077
+
+usage() {
+  cat <<'EOF'
+Usage:
+  clone-vanilla-realm.sh "Realm Name" slug REALM_ID HOST_PORT
+
+Example:
+  clone-vanilla-realm.sh "Example Realm" example-realm 4 8088
+
+Creates, builds, initializes, registers, starts, and validates one new
+Vanilla-derived AzerothCore realm. It never uses another derived realm
+as a clone source.
+EOF
+}
+
+die() {
+  echo "ERROR: $*" >&2
+  exit 1
+}
+
+[[ $# -eq 4 ]] || { usage; exit 2; }
+
+REALM_NAME=$1
+SLUG=$2
+REALM_ID=$3
+HOST_PORT=$4
+
+[[ "$REALM_NAME" =~ ^[A-Za-z0-9][A-Za-z0-9._\ -]*$ ]] ||
+  die "Realm name may contain letters, numbers, spaces, periods, underscores, and hyphens."
+
+[[ "$SLUG" =~ ^[a-z0-9]+(-[a-z0-9]+)*$ ]] ||
+  die "Slug must use lowercase letters, numbers, and single hyphens."
+
+[[ "$REALM_ID" =~ ^[0-9]+$ ]] && (( REALM_ID >= 2 )) ||
+  die "Realm ID must be an integer of 2 or greater."
+
+[[ "$HOST_PORT" =~ ^[0-9]+$ ]] &&
+  (( HOST_PORT >= 1024 && HOST_PORT <= 65535 )) ||
+  die "Host port must be between 1024 and 65535."
+
+ROOT=${AZEROTHCORE_ROOT:-/run/media/deck/blAIne-476GB-SAM/Azerothcore}
+DOCKER=${DOCKER_BIN:-/home/deck/bin/docker}
+[[ -x "$DOCKER" ]] || DOCKER=docker
+command -v "$DOCKER" >/dev/null 2>&1 || die "Docker command not found."
+command -v rsync >/dev/null 2>&1 || die "rsync is required."
+command -v python3 >/dev/null 2>&1 || die "python3 is required."
+command -v gzip >/dev/null 2>&1 || die "gzip is required."
+
+VAN_SOURCE="$ROOT/repositories/derived/azerothcore-wotlk-vanilla"
+VAN_CONTAINERS="$ROOT/linux/containers/vanilla-wotlk"
+VAN_RUNTIME="$ROOT/linux/runtime/vanilla-wotlk"
+
+DST_SOURCE="$ROOT/repositories/derived/azerothcore-wotlk-$SLUG"
+DST_CONTAINERS="$ROOT/linux/containers/$SLUG"
+DST_RUNTIME="$ROOT/linux/runtime/$SLUG"
+DST_DATABASES="$ROOT/linux/databases/$SLUG"
+DST_BUILDS="$ROOT/linux/builds/$SLUG"
+COMPOSE="$DST_CONTAINERS/compose.yaml"
+WORLD_CONF="$DST_RUNTIME/etc/worldserver.conf"
+
+VAN_DB_CONTAINER=blaine-ac-vanilla-wotlk-database
+DST_DB_CONTAINER="blaine-ac-$SLUG-database"
+DST_WORLD_CONTAINER="blaine-ac-$SLUG-worldserver"
+SHARED_NETWORK=blaine-ac-vanilla-wotlk-network
+
+BUILD_LOG="$DST_BUILDS/logs/build.log"
+IMPORT_LOG="$DST_BUILDS/logs/db-import.log"
+START_LOG="$DST_BUILDS/logs/startup.log"
+STAMP=$(date +%Y%m%d-%H%M%S)
+
+echo "== Preflight =="
+
+for required in \
+  "$VAN_SOURCE" \
+  "$VAN_CONTAINERS/compose.yaml" \
+  "$VAN_RUNTIME/etc/worldserver.conf"
+do
+  [[ -e "$required" ]] || die "Missing Vanilla source: $required"
+done
+
+"$DOCKER" network inspect "$SHARED_NETWORK" >/dev/null 2>&1 ||
+  die "Shared Vanilla auth network is unavailable."
+
+"$DOCKER" inspect "$VAN_DB_CONTAINER" >/dev/null 2>&1 ||
+  die "Vanilla database container is unavailable."
+
+for destination in \
+  "$DST_SOURCE" \
+  "$DST_CONTAINERS" \
+  "$DST_RUNTIME" \
+  "$DST_DATABASES" \
+  "$DST_BUILDS"
+do
+  [[ ! -e "$destination" ]] ||
+    die "Destination already exists: $destination"
+done
+
+if "$DOCKER" ps -a --format '{{.Names}}' |
+  grep -qxE "blaine-ac-${SLUG}-(database|db-import|client-data-init|worldserver|authserver)"
+then
+  die "A Docker container already exists for slug $SLUG."
+fi
+
+if ss -ltnH 2>/dev/null | awk '{print $4}' | grep -Eq ":${HOST_PORT}$"; then
+  die "Host port $HOST_PORT is already listening."
+fi
+
+CONFLICTS=$(
+  "$DOCKER" exec -i "$VAN_DB_CONTAINER" \
+    sh -lc 'mysql -uroot -p"$MYSQL_ROOT_PASSWORD" -Ns' \
+    2>/dev/null <<SQL
+SELECT COUNT(*)
+FROM acore_auth.realmlist
+WHERE id = $REALM_ID
+   OR name = '$REALM_NAME'
+   OR port = $HOST_PORT;
+SQL
+)
+
+[[ "$CONFLICTS" == "0" ]] ||
+  die "Realm ID, name, or port already exists in acore_auth.realmlist."
+
+echo "PASS: target identity and port are available."
+
+echo
+echo "== Clone only Vanilla =="
+
+mkdir -p \
+  "$(dirname "$DST_SOURCE")" \
+  "$DST_CONTAINERS" \
+  "$DST_RUNTIME" \
+  "$DST_DATABASES/initdb" \
+  "$DST_DATABASES/mysql" \
+  "$DST_DATABASES/backups/shared-auth" \
+  "$DST_BUILDS/logs" \
+  "$DST_BUILDS/manifests" \
+  "$DST_BUILDS/buildkit-cache/db-import" \
+  "$DST_BUILDS/buildkit-cache/client-data" \
+  "$DST_BUILDS/buildkit-cache/worldserver"
+
+rsync -aH \
+  --exclude='/build/' \
+  --exclude='/replaced-modules/' \
+  "$VAN_SOURCE/" \
+  "$DST_SOURCE/"
+
+rsync -aH \
+  --exclude='compose.yaml.pre-*' \
+  --exclude='compose.yaml.before-*' \
+  --exclude='*.bak' \
+  --exclude='*.bak-*' \
+  "$VAN_CONTAINERS/" \
+  "$DST_CONTAINERS/"
+
+rsync -aH \
+  --exclude='/logs/' \
+  --exclude='/temp/' \
+  "$VAN_RUNTIME/" \
+  "$DST_RUNTIME/"
+
+mkdir -p "$DST_RUNTIME/logs" "$DST_RUNTIME/temp"
+
+echo "PASS: Vanilla source, containers, and runtime copied."
+
+echo
+echo "== Convert clone to an isolated shared-auth realm =="
+
+python3 - \
+  "$DST_CONTAINERS" \
+  "$DST_RUNTIME" \
+  "$COMPOSE" \
+  "$WORLD_CONF" \
+  "$REALM_NAME" \
+  "$SLUG" \
+  "$REALM_ID" \
+  "$HOST_PORT" <<'PY'
+from pathlib import Path
+import re
+import sys
+
+containers = Path(sys.argv[1])
+runtime = Path(sys.argv[2])
+compose_path = Path(sys.argv[3])
+world_path = Path(sys.argv[4])
+realm_name = sys.argv[5]
+slug = sys.argv[6]
+realm_id = sys.argv[7]
+host_port = sys.argv[8]
+
+replacements = (
+    ("blaine-ac-vanilla-wotlk", f"blaine-ac-{slug}"),
+    ("azerothcore-wotlk-vanilla", f"azerothcore-wotlk-{slug}"),
+    ("vanilla-wotlk", slug),
+    ("Vanilla WotLK", realm_name),
+)
+
+for root in (containers, runtime):
+    for path in root.rglob("*"):
+        if not path.is_file():
+            continue
+        raw = path.read_bytes()
+        if b"\x00" in raw:
+            continue
+        try:
+            text = raw.decode("utf-8")
+        except UnicodeDecodeError:
+            continue
+        updated = text
+        for old, new in replacements:
+            updated = updated.replace(old, new)
+        if updated != text:
+            path.write_text(updated, encoding="utf-8")
+
+text = compose_path.read_text(encoding="utf-8")
+
+# No child authserver.
+text, count = re.subn(
+    r"(?ms)^  authserver:\n.*?(?=^  [A-Za-z0-9_-]+:\n|^networks:\n)",
+    "",
+    text,
+    count=1,
+)
+if count != 1:
+    raise SystemExit(f"Expected one authserver service; found {count}")
+
+# The installed Docker driver cannot export local BuildKit caches.
+text = re.sub(
+    r"(?m)^[ \t]+cache_to:[ \t]*\n[ \t]+-[ \t]+type=local,dest=[^\n]*\n",
+    "",
+    text,
+)
+
+# Explicit hosts eliminate the cross-network Docker DNS collision.
+db_lines = {
+    "AC_LOGIN_DATABASE_INFO":
+        '  AC_LOGIN_DATABASE_INFO: "blaine-ac-vanilla-wotlk-database;3306;root;${MYSQL_ROOT_PASSWORD};acore_auth"',
+    "AC_WORLD_DATABASE_INFO":
+        f'  AC_WORLD_DATABASE_INFO: "blaine-ac-{slug}-database;3306;root;${{MYSQL_ROOT_PASSWORD}};acore_world"',
+    "AC_CHARACTER_DATABASE_INFO":
+        f'  AC_CHARACTER_DATABASE_INFO: "blaine-ac-{slug}-database;3306;root;${{MYSQL_ROOT_PASSWORD}};acore_characters"',
+}
+for key, replacement in db_lines.items():
+    text, count = re.subn(
+        rf"(?m)^  {re.escape(key)}:[^\n]*$",
+        replacement,
+        text,
+        count=1,
+    )
+    if count != 1:
+        raise SystemExit(f"Could not set {key}")
+
+def service_block(document: str, name: str):
+    pattern = re.compile(
+        rf"(?ms)(^  {re.escape(name)}:\n.*?)(?=^  [A-Za-z0-9_-]+:\n|^networks:\n)"
+    )
+    match = pattern.search(document)
+    if not match:
+        raise SystemExit(f"Service not found: {name}")
+    return match
+
+def replace_service(document: str, name: str, transform):
+    match = service_block(document, name)
+    block = transform(match.group(1))
+    return document[:match.start(1)] + block + document[match.end(1):]
+
+def add_update_mask(block: str, value: str):
+    if "AC_UPDATES_ENABLE_DATABASES:" in block:
+        block = re.sub(
+            r'(?m)^      AC_UPDATES_ENABLE_DATABASES:[^\n]*$',
+            f'      AC_UPDATES_ENABLE_DATABASES: "{value}"',
+            block,
+            count=1,
+        )
+        return block
+    marker = "      <<: *database-environment\n"
+    if block.count(marker) != 1:
+        raise SystemExit("database-environment anchor missing or duplicated")
+    return block.replace(
+        marker,
+        marker + f'      AC_UPDATES_ENABLE_DATABASES: "{value}"\n',
+        1,
+    )
+
+def configure_db_import(block: str):
+    block = add_update_mask(block, "6")
+    block, count = re.subn(
+        r"(?m)^    networks: \[baseline\]$",
+        "    networks: [baseline, shared-auth]",
+        block,
+        count=1,
+    )
+    if count != 1:
+        raise SystemExit("db-import baseline network line not found")
+    return block
+
+def configure_worldserver(block: str):
+    block = add_update_mask(block, "0")
+    block, count = re.subn(
+        r"(?m)^    networks: \[baseline, host-access\]$",
+        "    networks: [baseline, host-access, shared-auth]",
+        block,
+        count=1,
+    )
+    if count != 1:
+        raise SystemExit("worldserver network line not found")
+    block, count = re.subn(
+        r'(?m)^      - "127\.0\.0\.1:8085:8085"$',
+        f'      - "127.0.0.1:{host_port}:8085"',
+        block,
+        count=1,
+    )
+    if count != 1:
+        raise SystemExit("Vanilla worldserver port publication not found")
+    return block
+
+text = replace_service(text, "db-import", configure_db_import)
+text = replace_service(text, "worldserver", configure_worldserver)
+
+if re.search(r"(?m)^  shared-auth:\s*$", text):
+    raise SystemExit("shared-auth network already exists unexpectedly")
+
+text = text.rstrip() + """
+
+  shared-auth:
+    external: true
+    name: blaine-ac-vanilla-wotlk-network
+"""
+
+for forbidden in (
+    f"blaine-ac-{slug}-authserver",
+    '127.0.0.1:3724:3724',
+):
+    if forbidden in text:
+        raise SystemExit(f"Removed authserver material remains: {forbidden}")
+
+compose_path.write_text(text, encoding="utf-8")
+
+world = world_path.read_text(encoding="utf-8")
+world, count = re.subn(
+    r"(?m)^[ \t]*RealmID[ \t]*=.*$",
+    f"RealmID = {realm_id}",
+    world,
+    count=1,
+)
+if count != 1:
+    raise SystemExit("Active RealmID setting not found exactly once")
+
+world, count = re.subn(
+    r"(?m)^[ \t]*WorldServerPort[ \t]*=.*$",
+    "WorldServerPort = 8085",
+    world,
+    count=1,
+)
+if count != 1:
+    raise SystemExit("Active WorldServerPort setting not found exactly once")
+
+world_path.write_text(world, encoding="utf-8")
+PY
+
+"$DOCKER" compose -f "$COMPOSE" config --quiet ||
+  die "Generated Compose file is invalid."
+
+SERVICES=$("$DOCKER" compose -f "$COMPOSE" config --services)
+printf '%s\n' "$SERVICES" | grep -qx authserver &&
+  die "Generated realm still contains an authserver service."
+
+SOURCE_DIFF=$(
+  rsync -aniH \
+    --delete \
+    --exclude='/build/' \
+    --exclude='/replaced-modules/' \
+    "$VAN_SOURCE/" \
+    "$DST_SOURCE/"
+)
+[[ -z "$SOURCE_DIFF" ]] ||
+  die "Derived source is not an exact Vanilla source copy."
+
+cat > "$DST_BUILDS/manifests/server-definition.txt" <<EOF
+Server name: $REALM_NAME
+Technical slug: $SLUG
+Compose project: blaine-ac-$SLUG
+Clone parent: Vanilla WotLK only
+Realm ID: $REALM_ID
+External world port: $HOST_PORT
+Internal world port: 8085
+Shared authserver: blaine-ac-vanilla-wotlk-authserver
+Shared auth database: acore_auth
+Independent world database: acore_world
+Independent character database: acore_characters
+Current gameplay state: Vanilla placeholder pending realm-specific mod
+EOF
+
+echo "PASS: shared-auth deployment definition validated."
+
+echo
+echo "== Build images =="
+
+if ! "$DOCKER" compose -f "$COMPOSE" build \
+  db-import client-data-init worldserver >"$BUILD_LOG" 2>&1
+then
+  tail -n 80 "$BUILD_LOG" >&2
+  die "Image build failed. Full log: $BUILD_LOG"
+fi
+
+echo "PASS: images built."
+
+echo
+echo "== Initialize independent database =="
+
+"$DOCKER" compose -f "$COMPOSE" up -d database >"$START_LOG" 2>&1
+
+for _ in $(seq 1 90); do
+  HEALTH=$(
+    "$DOCKER" inspect \
+      --format '{{if .State.Health}}{{.State.Health.Status}}{{else}}none{{end}}' \
+      "$DST_DB_CONTAINER" 2>/dev/null || true
+  )
+  [[ "$HEALTH" == "healthy" ]] && break
+  sleep 1
+done
+[[ "${HEALTH:-}" == "healthy" ]] ||
+  die "Realm database did not become healthy."
+
+set +e
+"$DOCKER" compose -f "$COMPOSE" up \
+  --no-build \
+  --abort-on-container-exit \
+  --exit-code-from db-import \
+  db-import >"$IMPORT_LOG" 2>&1
+IMPORT_STATUS=$?
+set -e
+
+if (( IMPORT_STATUS != 0 )); then
+  tail -n 80 "$IMPORT_LOG" >&2
+  die "Database import failed. Full log: $IMPORT_LOG"
+fi
+
+DB_STATE=$(
+  "$DOCKER" exec "$DST_DB_CONTAINER" \
+    sh -lc 'mysql -uroot -p"$MYSQL_ROOT_PASSWORD" -Nse "
+      SELECT
+        (SELECT COUNT(*) FROM information_schema.tables WHERE table_schema='\''acore_world'\''),
+        (SELECT COUNT(*) FROM information_schema.tables WHERE table_schema='\''acore_characters'\''),
+        (SELECT COUNT(*) FROM acore_characters.characters);
+    "' 2>/dev/null
+)
+
+read -r WORLD_TABLES CHARACTER_TABLES CHARACTERS <<<"$DB_STATE"
+(( WORLD_TABLES > 0 )) || die "World database was not initialized."
+(( CHARACTER_TABLES > 0 )) || die "Character database was not initialized."
+[[ "$CHARACTERS" == "0" ]] ||
+  die "New character database is not empty."
+
+echo "PASS: world=$WORLD_TABLES tables, characters=$CHARACTER_TABLES tables, players=0."
+
+echo
+echo "== Back up and register shared realm =="
+
+AUTH_BACKUP="$DST_DATABASES/backups/shared-auth/acore_auth-before-${SLUG}-${STAMP}.sql.gz"
+
+"$DOCKER" exec "$VAN_DB_CONTAINER" \
+  sh -lc 'mysqldump -uroot -p"$MYSQL_ROOT_PASSWORD" --single-transaction --routines --triggers acore_auth' |
+  gzip -c >"$AUTH_BACKUP"
+
+gzip -t "$AUTH_BACKUP" ||
+  die "Shared auth backup failed validation."
+
+"$DOCKER" exec -i "$VAN_DB_CONTAINER" \
+  sh -lc 'mysql -uroot -p"$MYSQL_ROOT_PASSWORD"' <<SQL
+START TRANSACTION;
+INSERT INTO acore_auth.realmlist
+(
+  id,
+  name,
+  address,
+  localAddress,
+  localSubnetMask,
+  port,
+  icon,
+  flag,
+  timezone,
+  allowedSecurityLevel,
+  population,
+  gamebuild
+)
+VALUES
+(
+  $REALM_ID,
+  '$REALM_NAME',
+  '127.0.0.1',
+  '127.0.0.1',
+  '255.255.255.0',
+  $HOST_PORT,
+  1,
+  0,
+  1,
+  0,
+  0,
+  12340
+);
+COMMIT;
+SQL
+
+REGISTERED=$(
+  "$DOCKER" exec -i "$VAN_DB_CONTAINER" \
+    sh -lc 'mysql -uroot -p"$MYSQL_ROOT_PASSWORD" -Ns' \
+    2>/dev/null <<SQL
+SELECT COUNT(*)
+FROM acore_auth.realmlist
+WHERE id = $REALM_ID
+  AND name = '$REALM_NAME'
+  AND port = $HOST_PORT;
+SQL
+)
+[[ "$REGISTERED" == "1" ]] ||
+  die "Realm registration verification failed."
+
+echo "PASS: realm registered; auth backup: $AUTH_BACKUP"
+
+echo
+echo "== Start and validate worldserver =="
+
+"$DOCKER" compose -f "$COMPOSE" up -d --no-build worldserver >>"$START_LOG" 2>&1
+
+READY=0
+for _ in $(seq 1 150); do
+  STATE=$(
+    "$DOCKER" inspect \
+      --format '{{.State.Status}}' \
+      "$DST_WORLD_CONTAINER" 2>/dev/null || true
+  )
+  if [[ "$STATE" != "running" ]]; then
+    sleep 1
+    continue
+  fi
+  if "$DOCKER" logs "$DST_WORLD_CONTAINER" 2>&1 |
+    grep -Fq "(worldserver-daemon) ready..."
+  then
+    READY=1
+    break
+  fi
+  sleep 1
+done
+
+if (( READY != 1 )); then
+  "$DOCKER" logs --tail 100 "$DST_WORLD_CONTAINER" >&2 || true
+  die "Worldserver did not reach ready state."
+fi
+
+if ! ss -ltnH 2>/dev/null | awk '{print $4}' | grep -Eq ":${HOST_PORT}$"; then
+  die "Worldserver is ready, but host port $HOST_PORT is not listening."
+fi
+
+echo
+echo "== Completed =="
+echo "Realm:       $REALM_NAME"
+echo "Slug:        $SLUG"
+echo "Realm ID:    $REALM_ID"
+echo "World port:  $HOST_PORT"
+echo "Source:      $DST_SOURCE"
+echo "Compose:     $COMPOSE"
+echo "Runtime:     $DST_RUNTIME"
+echo "Database:    $DST_DATABASES"
+echo "Build log:   $BUILD_LOG"
+echo "Import log:  $IMPORT_LOG"
+echo
+echo "The new realm is running as a Vanilla placeholder."
+echo "No derived realm was used as a clone source."

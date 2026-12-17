@@ -1,0 +1,16 @@
+[Unit]
+Description=blAIne AzerothCore shared authentication
+Requires=docker.service
+After=docker.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/home/deck/bin/docker compose -f /home/deck/Azerothcore/current/compose/shared-auth/compose.yaml up -d --no-build database authserver
+ExecStop=/home/deck/bin/docker compose -f /home/deck/Azerothcore/current/compose/shared-auth/compose.yaml stop authserver database
+TimeoutStartSec=180
+TimeoutStopSec=120
+
+[Install]
+WantedBy=default.target
+

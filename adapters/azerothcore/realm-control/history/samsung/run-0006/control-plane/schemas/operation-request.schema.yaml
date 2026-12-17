@@ -1,0 +1,53 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+$id: "NOT_YET_SELECTED"
+title: Governed Operation Request
+description: NOT_IMPLEMENTED conceptual schema.
+type: object
+required:
+  - schema_version
+  - operator
+  - session
+  - command_context
+  - target_realm
+  - privilege_level
+  - requested_operation
+  - input_values
+  - risk_level
+properties:
+  schema_version:
+    type: string
+  operator:
+    type: string
+  session:
+    type: string
+  command_context:
+    enum:
+      - realm
+      - container
+      - database
+      - host
+  target_realm:
+    type: string
+  target_service_or_database:
+    type: string
+  privilege_level:
+    type: string
+  requested_operation:
+    type: string
+  input_values:
+    type: object
+  risk_level:
+    type: array
+    items:
+      enum:
+        - READ
+        - CHANGE
+        - DISRUPTIVE
+        - DESTRUCTIVE
+        - PRIVILEGED
+  compatibility_requirements:
+    type: object
+  preview_required:
+    type: boolean
+additionalProperties: false
+

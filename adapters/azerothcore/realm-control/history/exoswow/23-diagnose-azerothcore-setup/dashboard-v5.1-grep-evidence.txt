@@ -1,0 +1,109 @@
+===== REALM CONTROL WEB BACKEND =====
+/home/deck/Azerothcore/ops/web/realm_web.py
+/home/deck/Azerothcore/ops/web/realm_web.py.backup-20260818T152003-0700
+/home/deck/Azerothcore/ops/web/realm_web.py:35:LOG_TARGETS = {"worldserver", "database", "authserver"}
+/home/deck/Azerothcore/ops/web/realm_web.py:37:    "authserver": "shared-authserver",
+/home/deck/Azerothcore/ops/web/realm_web.py:38:    "database": "shared-database",
+/home/deck/Azerothcore/ops/web/realm_web.py:87:        "{{.RestartCount}}"
+/home/deck/Azerothcore/ops/web/realm_web.py:101:            "started_at": None,
+/home/deck/Azerothcore/ops/web/realm_web.py:102:            "restart_count": 0,
+/home/deck/Azerothcore/ops/web/realm_web.py:110:        restart_count = int(parts[3])
+/home/deck/Azerothcore/ops/web/realm_web.py:112:        restart_count = 0
+/home/deck/Azerothcore/ops/web/realm_web.py:119:        "started_at": parts[2] or None,
+/home/deck/Azerothcore/ops/web/realm_web.py:120:        "restart_count": restart_count,
+/home/deck/Azerothcore/ops/web/realm_web.py:172:        if health == "starting":
+/home/deck/Azerothcore/ops/web/realm_web.py:173:            return "starting"
+/home/deck/Azerothcore/ops/web/realm_web.py:178:    if status == "restarting":
+/home/deck/Azerothcore/ops/web/realm_web.py:179:        return "restarting"
+/home/deck/Azerothcore/ops/web/realm_web.py:182:        return "stopped"
+/home/deck/Azerothcore/ops/web/realm_web.py:184:    if status in {"removing", "stopping"}:
+/home/deck/Azerothcore/ops/web/realm_web.py:185:        return "stopping"
+/home/deck/Azerothcore/ops/web/realm_web.py:219:    if action in {"start-all", "stop-all", "restart-all"}:
+/home/deck/Azerothcore/ops/web/realm_web.py:229:        if action not in {"start", "stop", "restart"}:
+/home/deck/Azerothcore/ops/web/realm_web.py:232:            service == "database"
+/home/deck/Azerothcore/ops/web/realm_web.py:233:            and action in {"stop", "restart"}
+/home/deck/Azerothcore/ops/web/realm_web.py:237:                "Shared-auth database stop/restart requires confirmation because "
+/home/deck/Azerothcore/ops/web/realm_web.py:242:    if action in {"start", "stop", "restart", "launch", "start-and-launch"}:
+/home/deck/Azerothcore/ops/web/realm_web.py:260:    if first.startswith("--"):
+/home/deck/Azerothcore/ops/web/realm_web.py:265:        "start-all": "start-all",
+/home/deck/Azerothcore/ops/web/realm_web.py:266:        "startall": "start-all",
+/home/deck/Azerothcore/ops/web/realm_web.py:267:        "stop-all": "stop-all",
+/home/deck/Azerothcore/ops/web/realm_web.py:268:        "stopall": "stop-all",
+/home/deck/Azerothcore/ops/web/realm_web.py:269:        "restart-all": "restart-all",
+/home/deck/Azerothcore/ops/web/realm_web.py:270:        "restartall": "restart-all",
+/home/deck/Azerothcore/ops/web/realm_web.py:271:        "start": "start",
+/home/deck/Azerothcore/ops/web/realm_web.py:272:        "stop": "stop",
+/home/deck/Azerothcore/ops/web/realm_web.py:273:        "restart": "restart",
+/home/deck/Azerothcore/ops/web/realm_web.py:275:        "start-and-launch": "start-and-launch",
+/home/deck/Azerothcore/ops/web/realm_web.py:294:    if command in {"start-all", "stop-all", "restart-all"}:
+/home/deck/Azerothcore/ops/web/realm_web.py:299:    if command in {"start", "stop", "restart", "launch", "start-and-launch"}:
+/home/deck/Azerothcore/ops/web/realm_web.py:304:        if realm == "all" and command in {"start", "stop", "restart"}:
+/home/deck/Azerothcore/ops/web/realm_web.py:313:            return None, "Usage: logs <realm-slug> [worldserver|database|authserver]"
+/home/deck/Azerothcore/ops/web/realm_web.py:316:        target = tokens[2].lower() if len(tokens) == 3 else "worldserver"
+/home/deck/Azerothcore/ops/web/realm_web.py:332:start-all
+/home/deck/Azerothcore/ops/web/realm_web.py:333:stop-all
+/home/deck/Azerothcore/ops/web/realm_web.py:334:restart-all
+/home/deck/Azerothcore/ops/web/realm_web.py:335:start all
+/home/deck/Azerothcore/ops/web/realm_web.py:336:stop all
+/home/deck/Azerothcore/ops/web/realm_web.py:337:restart all
+/home/deck/Azerothcore/ops/web/realm_web.py:338:start <realm-slug>
+/home/deck/Azerothcore/ops/web/realm_web.py:339:stop <realm-slug>
+/home/deck/Azerothcore/ops/web/realm_web.py:340:restart <realm-slug>
+/home/deck/Azerothcore/ops/web/realm_web.py:342:start-and-launch <realm-slug>
+/home/deck/Azerothcore/ops/web/realm_web.py:343:logs <realm-slug> [worldserver|database|authserver]
+/home/deck/Azerothcore/ops/web/realm_web.py:519:  align-items: flex-start;
+/home/deck/Azerothcore/ops/web/realm_web.py:565:.state.starting::before,
+/home/deck/Azerothcore/ops/web/realm_web.py:566:.state.restarting::before,
+/home/deck/Azerothcore/ops/web/realm_web.py:567:.state.stopping::before {
+/home/deck/Azerothcore/ops/web/realm_web.py:578:.state.stopped::before,
+/home/deck/Azerothcore/ops/web/realm_web.py:669:    align-items: flex-start;
+/home/deck/Azerothcore/ops/web/realm_web.py:705:    <button class="success" onclick="performAction('start-all')">
+/home/deck/Azerothcore/ops/web/realm_web.py:711:    <button onclick="performAction('restart-all')">
+/home/deck/Azerothcore/ops/web/realm_web.py:712:      Restart All
+/home/deck/Azerothcore/ops/web/realm_web.py:741:        placeholder="Example: restart wargoblin"
+/home/deck/Azerothcore/ops/web/realm_web.py:764:        <option value="worldserver">Worldserver</option>
+/home/deck/Azerothcore/ops/web/realm_web.py:765:        <option value="database">Database</option>
+/home/deck/Azerothcore/ops/web/realm_web.py:766:        <option value="authserver">Shared Authserver</option>
+/home/deck/Azerothcore/ops/web/realm_web.py:795:function uptime(startedAt, status) {
+/home/deck/Azerothcore/ops/web/realm_web.py:796:  if (status !== "running" || !startedAt) return "—";
+/home/deck/Azerothcore/ops/web/realm_web.py:798:  const start = new Date(startedAt);
+/home/deck/Azerothcore/ops/web/realm_web.py:799:  if (Number.isNaN(start.getTime())) return "—";
+/home/deck/Azerothcore/ops/web/realm_web.py:801:  let seconds = Math.max(0, Math.floor((Date.now() - start.getTime()) / 1000));
+/home/deck/Azerothcore/ops/web/realm_web.py:825:  const stopped = ["stopped", "exited", "missing", "dead", "failed"].includes(
+/home/deck/Azerothcore/ops/web/realm_web.py:840:        ${statBlock("Uptime", uptime(info.started_at, info.status))}
+/home/deck/Azerothcore/ops/web/realm_web.py:841:        ${statBlock("Restarts", info.restart_count)}
+/home/deck/Azerothcore/ops/web/realm_web.py:846:          onclick="performAction('start', null, '${service}')"
+/home/deck/Azerothcore/ops/web/realm_web.py:847:          ${(!stopped || operationBusy) ? "disabled" : ""}
+/home/deck/Azerothcore/ops/web/realm_web.py:852:          onclick="${service === "database"
+/home/deck/Azerothcore/ops/web/realm_web.py:853:            ? "confirmSharedDatabaseAction('stop')"
+/home/deck/Azerothcore/ops/web/realm_web.py:854:            : "performAction('stop', null, 'authserver')"}"
+/home/deck/Azerothcore/ops/web/realm_web.py:859:          onclick="${service === "database"
+/home/deck/Azerothcore/ops/web/realm_web.py:860:            ? "confirmSharedDatabaseAction('restart')"
+/home/deck/Azerothcore/ops/web/realm_web.py:861:            : "performAction('restart', null, 'authserver')"}"
+/home/deck/Azerothcore/ops/web/realm_web.py:863:        >Restart</button>
+/home/deck/Azerothcore/ops/web/realm_web.py:870:  const world = realm.worldserver;
+/home/deck/Azerothcore/ops/web/realm_web.py:871:  const database = realm.database;
+/home/deck/Azerothcore/ops/web/realm_web.py:873:  const running = world.status === "running" || database.status === "running";
+/home/deck/Azerothcore/ops/web/realm_web.py:874:  const stopped = ["stopped", "exited", "missing", "dead", "failed"].includes(
+/home/deck/Azerothcore/ops/web/realm_web.py:892:        ${statBlock("World Restarts", world.restart_count)}
+/home/deck/Azerothcore/ops/web/realm_web.py:893:        ${statBlock("Database State", database.status)}
+/home/deck/Azerothcore/ops/web/realm_web.py:894:        ${statBlock("Database Health", database.health)}
+/home/deck/Azerothcore/ops/web/realm_web.py:896:        ${statBlock("Uptime", uptime(world.started_at, world.status))}
+/home/deck/Azerothcore/ops/web/realm_web.py:902:          onclick="performAction('start', '${realm.slug}')"
+/home/deck/Azerothcore/ops/web/realm_web.py:903:          ${(!stopped || operationBusy) ? "disabled" : ""}
+/home/deck/Azerothcore/ops/web/realm_web.py:908:          onclick="performAction('stop', '${realm.slug}')"
+/home/deck/Azerothcore/ops/web/realm_web.py:913:          onclick="performAction('restart', '${realm.slug}')"
+/home/deck/Azerothcore/ops/web/realm_web.py:915:        >Restart</button>
+/home/deck/Azerothcore/ops/web/realm_web.py:918:          onclick="loadLogs('${realm.slug}', 'worldserver')"
+/home/deck/Azerothcore/ops/web/realm_web.py:946:    sharedCard("Shared Authserver", data.shared.authserver, "authserver") +
+/home/deck/Azerothcore/ops/web/realm_web.py:947:    sharedCard("Shared-Auth Database", data.shared.database, "database");
+/home/deck/Azerothcore/ops/web/realm_web.py:1036:  const verb = action === "restart" ? "Restarting" : "Stopping";
+/home/deck/Azerothcore/ops/web/realm_web.py:1038:    `${verb} the Shared-Auth Database will first gracefully stop all six ` +
+/home/deck/Azerothcore/ops/web/realm_web.py:1039:    "realm worldservers, all six realm databases, and the Shared Authserver. " +
+/home/deck/Azerothcore/ops/web/realm_web.py:1040:    "All realms and authentication depend on this database, and dependent " +
+/home/deck/Azerothcore/ops/web/realm_web.py:1041:    "services will remain stopped. Continue?"
+/home/deck/Azerothcore/ops/web/realm_web.py:1045:    performAction(action, null, "database", true);
+/home/deck/Azerothcore/ops/web/realm_web.py:1051:    "Stop all six worldservers and realm databases? Shared authentication will remain online."
+/home/deck/Azerothcore/ops/web/realm_web.py:1054:  if (confirmed) performAction("stop-all");
+/home/deck/Azerothcore/ops/web/realm_web.py:1214:            target = query.get("target", ["worldserver"])[0]
+

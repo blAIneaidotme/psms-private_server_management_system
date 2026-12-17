@@ -1,0 +1,34 @@
+preset_schema_version: "1"
+preset_id: NOT_YET_SELECTED
+display_name: NOT_YET_SELECTED
+description: NOT_YET_SELECTED
+implementation_status: NOT_IMPLEMENTED
+target_realm_constraints:
+  - NOT_YET_VALIDATED
+target_player_or_party_selectors:
+  - NOT_YET_SELECTED
+requested_level: NOT_APPLICABLE
+party_roles:
+  - NOT_APPLICABLE
+gear_profile: NOT_YET_SELECTED
+spell_and_skill_profile: NOT_YET_SELECTED
+consumables_profile: NOT_YET_SELECTED
+travel_or_teleport_target: NOT_APPLICABLE
+health_and_resource_reset: NOT_YET_SELECTED
+ordered_operations:
+  - NOT_YET_SELECTED
+preconditions:
+  - NOT_YET_VALIDATED
+validation:
+  - NOT_YET_VALIDATED
+rollback_strategy: NOT_YET_VALIDATED
+compatibility:
+  core_commits:
+    - NOT_YET_VALIDATED
+  module_versions:
+    - NOT_YET_VALIDATED
+  protocol_versions:
+    - NOT_YET_VALIDATED
+provenance: NOT_YET_ACQUIRED
+operator_notes: NON_EXECUTABLE_TEMPLATE
+

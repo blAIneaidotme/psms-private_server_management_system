@@ -1,0 +1,271 @@
+#!/usr/bin/env bash
+set -uo pipefail
+
+VERSION="2.0.0"
+ROOT="/run/media/deck/blAIne-476GB-SAM/Azerothcore"
+DOCKER="/home/deck/bin/docker"
+[[ -x "$DOCKER" ]] || DOCKER="docker"
+
+REALMS=(vanilla-wotlk faction-free wargoblin arac ultimate)
+declare -A NAMES=(
+  [vanilla-wotlk]="Vanilla WotLK"
+  [faction-free]="Faction Free"
+  [wargoblin]="Wargoblin"
+  [arac]="ARAC"
+  [ultimate]="Ultimate"
+)
+declare -A IDS=(
+  [vanilla-wotlk]=1 [faction-free]=2 [wargoblin]=3 [arac]=4 [ultimate]=5
+)
+declare -A PORTS=(
+  [vanilla-wotlk]=8085 [faction-free]=8086 [wargoblin]=8087 [arac]=8088 [ultimate]=8089
+)
+declare -A NOTES=(
+  [vanilla-wotlk]="canonical Vanilla parent"
+  [faction-free]="Faction Free"
+  [wargoblin]="Vanilla placeholder; mod pending"
+  [arac]="Vanilla placeholder; mod pending"
+  [ultimate]="Vanilla placeholder; integration pending"
+)
+
+VANILLA_DB="blaine-ac-vanilla-wotlk-database"
+VANILLA_AUTH="blaine-ac-vanilla-wotlk-authserver"
+
+RED=$'\033[31m'; GREEN=$'\033[32m'; YELLOW=$'\033[33m'
+CYAN=$'\033[36m'; BOLD=$'\033[1m'; RESET=$'\033[0m'
+
+pause() { printf '\nPress Enter to continue...'; read -r _; }
+fail() { printf '%s\n' "${RED}ERROR:${RESET} $*" >&2; return 1; }
+realm_dir() { printf '%s/linux/containers/%s' "$ROOT" "$1"; }
+db_container() { printf 'blaine-ac-%s-database' "$1"; }
+world_container() { printf 'blaine-ac-%s-worldserver' "$1"; }
+
+compose() {
+  local slug="$1"; shift
+  (cd "$(realm_dir "$slug")" && "$DOCKER" compose -f compose.yaml "$@")
+}
+
+exists() { "$DOCKER" inspect "$1" >/dev/null 2>&1; }
+running() { [[ "$("$DOCKER" inspect -f '{{.State.Running}}' "$1" 2>/dev/null || true)" == true ]]; }
+state() { "$DOCKER" inspect -f '{{.State.Status}}' "$1" 2>/dev/null || printf missing; }
+health() { "$DOCKER" inspect -f '{{if .State.Health}}{{.State.Health.Status}}{{else}}none{{end}}' "$1" 2>/dev/null || printf missing; }
+
+check() {
+  command -v "$DOCKER" >/dev/null 2>&1 || {
+    fail "Docker is unavailable."
+    return 1
+  }
+  [[ -d "$ROOT" ]] || {
+    fail "Project drive is not mounted at $ROOT"
+    return 1
+  }
+  local slug
+  for slug in "${REALMS[@]}"; do
+    [[ -f "$(realm_dir "$slug")/compose.yaml" ]] || {
+      fail "Missing Compose file for ${NAMES[$slug]}."
+      return 1
+    }
+  done
+  "$DOCKER" info >/dev/null 2>&1 || {
+    fail "Docker is not running."
+    return 1
+  }
+}
+
+wait_running() {
+  local c="$1" timeout="${2:-60}" i
+  for ((i=0; i<timeout; i++)); do
+    running "$c" && return 0
+    [[ "$(state "$c")" =~ ^(exited|dead)$ ]] && return 1
+    sleep 1
+  done
+  return 1
+}
+
+wait_healthy() {
+  local c="$1" timeout="${2:-120}" i s h
+  for ((i=0; i<timeout; i+=2)); do
+    s="$(state "$c")"; h="$(health "$c")"
+    [[ "$s" == running && ( "$h" == healthy || "$h" == none ) ]] && return 0
+    [[ "$s" =~ ^(exited|dead)$ ]] && return 1
+    sleep 2
+  done
+  return 1
+}
+
+failure_logs() {
+  printf '\n%s\n' "${YELLOW}Recent logs for $1:${RESET}"
+  "$DOCKER" logs --tail 80 "$1" 2>&1 || true
+}
+
+start_shared() {
+  if ! exists "$VANILLA_DB"; then
+    compose vanilla-wotlk up -d --no-build database || return 1
+  elif ! running "$VANILLA_DB"; then
+    "$DOCKER" start "$VANILLA_DB" >/dev/null || return 1
+  fi
+  wait_healthy "$VANILLA_DB" || { failure_logs "$VANILLA_DB"; return 1; }
+
+  if ! exists "$VANILLA_AUTH"; then
+    compose vanilla-wotlk up -d --no-build authserver || return 1
+  elif ! running "$VANILLA_AUTH"; then
+    "$DOCKER" start "$VANILLA_AUTH" >/dev/null || return 1
+  fi
+  wait_running "$VANILLA_AUTH" || { failure_logs "$VANILLA_AUTH"; return 1; }
+}
+
+start_runtime() {
+  local slug="$1" db world
+  db="$(db_container "$slug")"; world="$(world_container "$slug")"
+
+  if exists "$db" && exists "$world"; then
+    running "$db" || "$DOCKER" start "$db" >/dev/null || return 1
+    wait_healthy "$db" || { failure_logs "$db"; return 1; }
+    running "$world" || "$DOCKER" start "$world" >/dev/null || return 1
+  else
+    compose "$slug" up -d --no-build worldserver || return 1
+  fi
+
+  wait_running "$world" 90 || { failure_logs "$world"; return 1; }
+}
+
+start_realm() {
+  local slug="$1"
+  check || return 1
+  start_shared || return 1
+  start_runtime "$slug" || return 1
+  printf '%s\n' "${GREEN}${NAMES[$slug]} is online on port ${PORTS[$slug]}.${RESET}"
+}
+
+any_derived_running() {
+  local slug
+  for slug in faction-free wargoblin arac ultimate; do
+    running "$(world_container "$slug")" && return 0
+  done
+  return 1
+}
+
+stop_if_running() { running "$1" && "$DOCKER" stop "$1" >/dev/null || true; }
+
+stop_realm() {
+  local slug="$1" db world
+  check || return 1
+  db="$(db_container "$slug")"; world="$(world_container "$slug")"
+  stop_if_running "$world"
+
+  if [[ "$slug" == vanilla-wotlk ]]; then
+    if any_derived_running; then
+      printf '%s\n' "${YELLOW}Shared auth/database remain online because another realm is running.${RESET}"
+    else
+      stop_if_running "$VANILLA_AUTH"
+      stop_if_running "$VANILLA_DB"
+    fi
+  else
+    stop_if_running "$db"
+  fi
+
+  printf '%s\n' "${GREEN}${NAMES[$slug]} is stopped.${RESET}"
+}
+
+start_all() {
+  local slug
+  check || return 1
+  start_shared || return 1
+  for slug in "${REALMS[@]}"; do start_runtime "$slug" || return 1; done
+  printf '%s\n' "${GREEN}All five realms are online.${RESET}"
+}
+
+stop_all() {
+  local slug
+  check || return 1
+  for slug in ultimate arac wargoblin faction-free vanilla-wotlk; do stop_if_running "$(world_container "$slug")"; done
+  for slug in ultimate arac wargoblin faction-free; do stop_if_running "$(db_container "$slug")"; done
+  stop_if_running "$VANILLA_AUTH"; stop_if_running "$VANILLA_DB"
+  printf '%s\n' "${GREEN}All five realms and shared services are stopped.${RESET}"
+}
+
+status_value() {
+  local s h
+  s="$(state "$1")"; h="$(health "$1")"
+  if [[ "$s" == running ]]; then
+    [[ "$h" == healthy || "$h" == none ]] && printf '%b' "${GREEN}$s${RESET}" || printf '%b' "${YELLOW}$s/$h${RESET}"
+  elif [[ "$s" == exited || "$s" == created ]]; then
+    printf '%b' "${YELLOW}$s${RESET}"
+  else
+    printf '%b' "${RED}$s${RESET}"
+  fi
+}
+
+show_status() {
+  local slug
+  check || return 1
+  printf '%s\n' "${BOLD}Shared infrastructure${RESET}"
+  printf '  %-28s %b\n' "Vanilla database" "$(status_value "$VANILLA_DB")"
+  printf '  %-28s %b\n' "Authentication server" "$(status_value "$VANILLA_AUTH")"
+
+  printf '\n%s\n' "${BOLD}Realms${RESET}"
+  printf '  %-16s %-6s %-18s %-18s %s\n' Realm Port Database Worldserver Role
+  for slug in "${REALMS[@]}"; do
+    printf '  %-16s %-6s %-18b %-18b %s\n' \
+      "${NAMES[$slug]}" "${PORTS[$slug]}" \
+      "$(status_value "$(db_container "$slug")")" \
+      "$(status_value "$(world_container "$slug")")" \
+      "${NOTES[$slug]}"
+  done
+}
+
+select_realm() {
+  local n=1 slug choice
+  for slug in "${REALMS[@]}"; do
+    printf '  %d) %s (ID %s, port %s)\n' "$n" "${NAMES[$slug]}" "${IDS[$slug]}" "${PORTS[$slug]}"
+    ((n++))
+  done
+  printf 'Selection: '; read -r choice
+  case "$choice" in
+    1) SELECTED=vanilla-wotlk;; 2) SELECTED=faction-free;; 3) SELECTED=wargoblin;; 4) SELECTED=arac;; 5) SELECTED=ultimate;;
+    *) printf '%s\n' "${YELLOW}Invalid selection.${RESET}"; return 1;;
+  esac
+}
+
+show_logs() {
+  local choice container
+  printf '%s\n' '  1) Realm worldserver' '  2) Realm database' '  3) Shared authserver'
+  printf 'Selection: '; read -r choice
+  case "$choice" in
+    1) select_realm || return 1; container="$(world_container "$SELECTED")";;
+    2) select_realm || return 1; container="$(db_container "$SELECTED")";;
+    3) container="$VANILLA_AUTH";;
+    *) return 1;;
+  esac
+  "$DOCKER" logs --tail 120 "$container" 2>&1 || true
+}
+
+header() {
+  clear
+  printf '%s\n' "${BOLD}${CYAN}blAIne Realm Control${RESET}"
+  printf '%s\n\n' "Five-realm manager v$VERSION — Vanilla shared authentication"
+}
+
+menu() {
+  local action
+  while true; do
+    header; show_status 2>/dev/null || true
+    printf '\n%s\n' "${BOLD}Actions${RESET}"
+    printf '%s\n' '  1) Start all five realms' '  2) Stop all five realms' '  3) Start one realm' '  4) Stop one realm' '  5) Restart one realm' '  6) View logs' '  7) Refresh' '  0) Exit'
+    printf '\nSelect: '; read -r action; printf '\n'
+    case "$action" in
+      1) start_all; pause;; 2) stop_all; pause;;
+      3) select_realm && start_realm "$SELECTED"; pause;;
+      4) select_realm && stop_realm "$SELECTED"; pause;;
+      5) select_realm && stop_realm "$SELECTED" && start_realm "$SELECTED"; pause;;
+      6) show_logs; pause;; 7) :;; 0) exit 0;; *) pause;;
+    esac
+  done
+}
+
+case "${1:-}" in
+  --status) show_status;;
+  --version) printf 'blAIne Realm Control %s\n' "$VERSION";;
+  '') menu;;
+  *) printf 'Usage: %s [--status|--version]\n' "$0" >&2; exit 2;;
+esac

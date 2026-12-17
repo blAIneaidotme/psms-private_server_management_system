@@ -1,0 +1,295 @@
+{
+  "record": "RUN-0006",
+  "historical_count": 31,
+  "observed_count_per_copy": 31,
+  "observed_bytes_per_copy": 16782,
+  "source_records": [
+    {
+      "repository": "blainesmith33/blaine-azerothcore",
+      "commit": "e1b7eb2557654ead8ce715aa9e7d0bb7b3a1dcd3",
+      "path": "records/executions/RUN-0006-formalize-realm-control-and-feature-package-scaffold.md",
+      "blob": "58b11b240a54842391db919596bebd326a86359a"
+    },
+    {
+      "repository": "blainesmith33/blaine-azerothcore",
+      "commit": "e1b7eb2557654ead8ce715aa9e7d0bb7b3a1dcd3",
+      "path": "exported_chats/Steam Deck Server Restart_6a5c7488-d728-83e8-b199-9a842eda1162.md",
+      "blob": "b6441d0fe9607dbfa6b6baf337dc95bd86092f25",
+      "section": "User: Files found: 31"
+    }
+  ],
+  "original_staging_root": "/run/media/deck/blAIne-476GB-SAM/blAIne/azerothcore-staging",
+  "later_intake_root": "/run/media/deck/blAIne-476GB-SAM/Azerothcore/intake/20260716/samsung-staging/raw",
+  "local_inventory": {
+    "date": "2026-12-16",
+    "source": "user-pasted Samsung drive search inventory",
+    "copies": [
+      {
+        "root": "/run/media/deck/blAIne-476GB-SAM/blAIne/repositories/azerothcoreb/intake/20260716/samsung-staging/raw",
+        "files": 31,
+        "all_expected_sizes_match": true
+      },
+      {
+        "root": "/run/media/deck/blAIne-476GB-SAM/blAIne/repositories/Azerothcore/azerothcore-staging",
+        "files": 31,
+        "all_expected_sizes_match": true
+      },
+      {
+        "root": "/run/media/deck/blAIne-476GB-SAM/blAIne/repositories/Azerothcore/intake/20260716/samsung-staging/raw",
+        "files": 31,
+        "all_expected_sizes_match": true
+      }
+    ],
+    "verification": "All 93 staged file occurrences read from uploaded tar archive and compared by SHA-256. All three copies are byte-for-byte identical per relative path; every byte size matches historical inventory."
+  },
+  "files": [
+    {
+      "path": "control-plane/backend/adapters/azerothcore/README.md",
+      "observed_bytes": 313,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "e180d95c3c3bd3d6cec512151ecdf0d4b48d71666034a3c319c168a0beca541b",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/backend/adapters/azerothcore/README.md"
+    },
+    {
+      "path": "control-plane/backend/adapters/container-runtime/README.md",
+      "observed_bytes": 305,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "24153bdd51cc8a73f4b320a80470595fa099c0744fccc9fdcbeeeeab68c9b627",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/backend/adapters/container-runtime/README.md"
+    },
+    {
+      "path": "control-plane/backend/adapters/database/README.md",
+      "observed_bytes": 319,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "8a15a5c62b30534376a7a66465fd2eabdd99087c44d4c6918c10247863350004",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/backend/adapters/database/README.md"
+    },
+    {
+      "path": "control-plane/backend/adapters/filesystem/README.md",
+      "observed_bytes": 327,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "e312f92515509b11ec36633c6b7f080b6808fb65aa976e476a0a81404bdf2e9c",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/backend/adapters/filesystem/README.md"
+    },
+    {
+      "path": "control-plane/backend/adapters/host/README.md",
+      "observed_bytes": 329,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "642febd317ebe0d02709fc5940841c55e548b36f496f41df9ec29c2744d33e1c",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/backend/adapters/host/README.md"
+    },
+    {
+      "path": "control-plane/backend/adapters/metrics/README.md",
+      "observed_bytes": 310,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "778607e6429a7dd419e8c2e6d381c3a30de5fc35c2b52ce42057406dc15c6578",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/backend/adapters/metrics/README.md"
+    },
+    {
+      "path": "control-plane/backend/adapters/README.md",
+      "observed_bytes": 317,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "6b447c8f242e4948d8ea4555f46e172a9b953e7714e928a6093e810898f6ed37",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/backend/adapters/README.md"
+    },
+    {
+      "path": "control-plane/backend/api/README.md",
+      "observed_bytes": 313,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "c4abe91528ea41c255ae9ac6e1a0a817a2e0f36e8895bf4b70099a048d322128",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/backend/api/README.md"
+    },
+    {
+      "path": "control-plane/backend/authorization/README.md",
+      "observed_bytes": 324,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "b51c8168b354abbacad26ede7a460299bef47d7fa848d552dbea114233ee73d0",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/backend/authorization/README.md"
+    },
+    {
+      "path": "control-plane/backend/command-broker/README.md",
+      "observed_bytes": 334,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "5b7612ae36f48cf57fba9cba8bd5f07c6d99bfc1209c07267106ae43160a34c9",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/backend/command-broker/README.md"
+    },
+    {
+      "path": "control-plane/backend/README.md",
+      "observed_bytes": 307,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "128568401046636846190f47e36f9b076cc1391b70d145d690cf8ac728d4888c",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/backend/README.md"
+    },
+    {
+      "path": "control-plane/backend/services/README.md",
+      "observed_bytes": 321,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "f08e0d51e6ae2c638528e2acd25b723cf3ff38f78d8809afd5860a7c60360893",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/backend/services/README.md"
+    },
+    {
+      "path": "control-plane/command-catalog/examples/character-level-concept.yaml",
+      "observed_bytes": 1775,
+      "scope": "reference only: gameplay-related concept; do not activate/import gameplay mechanics",
+      "status": "recovered privately; gameplay concept reference-only",
+      "sha256": "23cbff2204513651876b353cccc63d07ec6ec1f00a0011474de8f82ce0aed502",
+      "destination": null
+    },
+    {
+      "path": "control-plane/command-catalog/examples/realm-status-concept.yaml",
+      "observed_bytes": 1348,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "7a7020455a5450b69377ff04e23c75e3a40df310667d215117c2c49211ed4e26",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/command-catalog/examples/realm-status-concept.yaml"
+    },
+    {
+      "path": "control-plane/command-catalog/README.md",
+      "observed_bytes": 341,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "200f4b898e736e3086f9b7ea4cfd18fe3ae3aae9dc7255de0f4ecc294cfb5338",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/command-catalog/README.md"
+    },
+    {
+      "path": "control-plane/command-catalog/templates/command-definition-template.yaml",
+      "observed_bytes": 1338,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "17739df3b7228661a1b46f3de69f96a8dfbc9a90dd2f68fbb56b079b8ce929b6",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/command-catalog/templates/command-definition-template.yaml"
+    },
+    {
+      "path": "control-plane/configuration/control-plane.env.example",
+      "observed_bytes": 331,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "41df63abbd39306b3095d95136316d8e29a69891d93dcaf688a6b5dd663534c7",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/configuration/control-plane.env.example"
+    },
+    {
+      "path": "control-plane/configuration/README.md",
+      "observed_bytes": 344,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "920b1b58fb7edd4966538fdf9a0c1f894fb047a6429ee80a9cad6ecad0d4c6b0",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/configuration/README.md"
+    },
+    {
+      "path": "control-plane/documentation/README.md",
+      "observed_bytes": 328,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "975df7b14641195d335f25f007ec8047e3f2391e54c0a73d4d1a3a263e040d5f",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/documentation/README.md"
+    },
+    {
+      "path": "control-plane/frontend/README.md",
+      "observed_bytes": 378,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "189055b84eeed12fa542a1e66f7b502cc9c2d19ec34ec121a1f0f107fe316596",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/frontend/README.md"
+    },
+    {
+      "path": "control-plane/migrations/README.md",
+      "observed_bytes": 304,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "dc14ffc7fb37afb7d92e2dd849f01c6624c557a525866520fe994168a0e0bb55",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/migrations/README.md"
+    },
+    {
+      "path": "control-plane/presets/examples/level-15-dungeon-party-concept.yaml",
+      "observed_bytes": 1488,
+      "scope": "reference only: gameplay-related concept; do not activate/import gameplay mechanics",
+      "status": "recovered privately; gameplay concept reference-only",
+      "sha256": "d444048b6d2b6a740f4c1e44b5c61d35b01bc2ad5adaa4f25c031c7c35d31470",
+      "destination": null
+    },
+    {
+      "path": "control-plane/presets/README.md",
+      "observed_bytes": 300,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "245503c5cb5c1ee2bb2c227eac64982524f8d4cce547b65447d63d0419a6aaeb",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/presets/README.md"
+    },
+    {
+      "path": "control-plane/presets/templates/preset-definition-template.yaml",
+      "observed_bytes": 881,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "516dce64bb866293461eacc996e4ff7668f072186e08c1fa12dfa1a77d4f623d",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/presets/templates/preset-definition-template.yaml"
+    },
+    {
+      "path": "control-plane/README.md",
+      "observed_bytes": 408,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "ff09d3ac3ebf8a7bfb3bc5bb231467d32cc0b56a9cd2ac829462f7c6645d10f8",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/README.md"
+    },
+    {
+      "path": "control-plane/records/README.md",
+      "observed_bytes": 323,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "b3e55cbc0a7a4b399a22337b38d8144e9f4113a076903279e2b7911718b4aa3c",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/records/README.md"
+    },
+    {
+      "path": "control-plane/schemas/command-definition.schema.yaml",
+      "observed_bytes": 797,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "eb28ea9a4875c11d43a0372f1a947974d72979d82d18d30d3ecc6f02aad09335",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/schemas/command-definition.schema.yaml"
+    },
+    {
+      "path": "control-plane/schemas/operation-request.schema.yaml",
+      "observed_bytes": 989,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "0c4724d9001e7143a8dca527a3d4b1425db8b6887591799980979a07c65c35ab",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/schemas/operation-request.schema.yaml"
+    },
+    {
+      "path": "control-plane/schemas/operation-result.schema.yaml",
+      "observed_bytes": 611,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "bee5328fb6161bf6c10cdf2b2a5f3887b45fa007a4432e237ba4a16deaa86076",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/schemas/operation-result.schema.yaml"
+    },
+    {
+      "path": "control-plane/schemas/README.md",
+      "observed_bytes": 357,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "6172cae48f153bfe09d435495c0c9141c17bdbc315706f733bc6203296de808a",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/schemas/README.md"
+    },
+    {
+      "path": "control-plane/tests/README.md",
+      "observed_bytes": 322,
+      "scope": "management recovery candidate",
+      "status": "recovered and preserved in PSMS archive",
+      "sha256": "6582d6ea8ac79244d4032d4db88675b1467850ee7d2e1e861e00f9cfe2fb0e7a",
+      "destination": "adapters/azerothcore/realm-control/history/samsung/run-0006/control-plane/tests/README.md"
+    }
+  ]
+}

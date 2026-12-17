@@ -1,0 +1,20 @@
+[Unit]
+Description=blAIne AzerothCore Realm Web Dashboard
+After=default.target docker.service
+
+[Service]
+Type=simple
+WorkingDirectory=/home/deck/Azerothcore/ops/web
+ExecStart=/usr/bin/python3 /home/deck/Azerothcore/ops/web/realm_web.py
+Environment=PYTHONUNBUFFERED=1
+Environment=BLAINE_REALM_WEB_HOST=127.0.0.1
+Environment=BLAINE_REALM_WEB_PORT=8765
+Environment=BLAINE_REALM_CONTROL=/home/deck/.local/bin/blaine-realm-control
+Environment=BLAINE_DOCKER_BIN=/home/deck/bin/docker
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=15
+
+[Install]
+WantedBy=default.target
+

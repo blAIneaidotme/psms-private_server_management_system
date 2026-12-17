@@ -1,0 +1,56 @@
+schema_version: "1"
+command_id: NOT_YET_SELECTED
+display_name: NOT_YET_SELECTED
+description: NOT_YET_SELECTED
+category: NOT_YET_SELECTED
+lifecycle: PROPOSED
+implementation_status: NOT_IMPLEMENTED
+target_context: NOT_YET_SELECTED
+target_types:
+  - NOT_YET_SELECTED
+supported_instance_classes:
+  - NOT_YET_VALIDATED
+supported_core_commits:
+  - NOT_YET_VALIDATED
+required_modules:
+  - NOT_APPLICABLE
+required_addons:
+  - NOT_APPLICABLE
+required_permissions:
+  - NOT_YET_SELECTED
+risk_level:
+  - NOT_YET_SELECTED
+inputs:
+  - input_id: NOT_YET_SELECTED
+    type: NOT_YET_SELECTED
+    required: NOT_YET_SELECTED
+    validation: NOT_YET_VALIDATED
+preconditions:
+  - NOT_YET_VALIDATED
+operation_adapter: NOT_YET_SELECTED
+operation_template: UNVERIFIED_COMMAND_TEMPLATE
+preview_required: true
+confirmation_policy: NOT_YET_SELECTED
+backup_policy: NOT_YET_SELECTED
+validation:
+  pre_execution: NOT_YET_VALIDATED
+  postcondition: NOT_YET_VALIDATED
+rollback:
+  available: NOT_YET_VALIDATED
+  procedure: NOT_YET_VALIDATED
+audit_fields:
+  - operator
+  - session
+  - command_context
+  - target_realm
+  - target_service_or_database
+  - privilege_level
+  - requested_operation
+  - input_values
+  - execution_result
+  - validation_result
+  - rollback_information
+source_provenance: NOT_YET_ACQUIRED
+license: NOT_YET_SELECTED
+notes: NON_EXECUTABLE_TEMPLATE
+

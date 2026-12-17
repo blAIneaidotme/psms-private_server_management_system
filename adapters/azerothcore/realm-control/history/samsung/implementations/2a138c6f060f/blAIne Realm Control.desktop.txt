@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=blAIne Realm Control
+Comment=Start, stop, inspect, and restart local AzerothCore realms
+Exec=konsole -e /home/deck/.local/bin/blaine-realm-control
+Icon=utilities-terminal
+Terminal=false
+Categories=Game;Utility;
+StartupNotify=true

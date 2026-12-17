@@ -1,0 +1,30 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+$id: "NOT_YET_SELECTED"
+title: Governed Operation Result
+description: NOT_IMPLEMENTED conceptual schema.
+type: object
+required:
+  - schema_version
+  - request_id
+  - execution_status
+  - execution_result
+  - validation_result
+properties:
+  schema_version:
+    type: string
+  request_id:
+    type: string
+  execution_status:
+    type: string
+  execution_result:
+    type: object
+  validation_result:
+    type: object
+  rollback_information:
+    type: object
+  evidence_references:
+    type: array
+    items:
+      type: string
+additionalProperties: false
+
