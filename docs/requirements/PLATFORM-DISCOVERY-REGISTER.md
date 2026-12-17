@@ -44,9 +44,10 @@ The owner also wants PSMS to **consider private multiplayer services that genuin
 | Asheron's Call / ACEmulator | [ACE](ASHERONS-CALL-ACE-CAPABILITY-INVENTORY.md) | 50 |
 | Neverwinter Nights: Enhanced Edition | [NWN:EE](NEVERWINTER-NIGHTS-EE-CAPABILITY-INVENTORY.md) | 83 |
 | Conan Exiles / Legacy and Enhanced | [Conan Exiles](CONAN-EXILES-CAPABILITY-INVENTORY.md) | 83 |
-| **Total prior to cross-game consolidation** | | **516** |
+| 7 Days to Die | [7 Days to Die](7-DAYS-TO-DIE-CAPABILITY-INVENTORY.md) | 89 |
+| **Total prior to cross-game consolidation** | | **605** |
 
-ACE, NWN:EE and Conan Exiles grouped documentary discovery passes are complete; release-specific validation gaps remain recorded. NWN:EE additionally records isolated official package/help/schema inspection ([91-key native schema and command evidence](NWN-EE-NATIVE-SERVER-EVIDENCE.md)) and pinned [NWNX plugin and script catalogue](NWNX-EE-PLUGIN-CATALOGUE.md) (49 plugin directories, 889 matched declaration names). Conan Exiles additionally records [219 documented Enhanced setting entries and 25 community-reported RCON command names](CONAN-EXILES-CONFIGURATION-CATALOGUE.md). These are separate evidence counts, not additional capability groups. Completed means the documentary requirements discovery pass was recorded. It does not mean implementation, deployment, compatibility or runtime verification is complete. ARK and Conan Exiles each have one inventory covering two distinct editions; do not confuse families, editions, builds or evidence completeness.
+ACE, NWN:EE, Conan Exiles and 7 Days to Die grouped documentary discovery passes are complete; release-specific validation gaps remain recorded. NWN:EE additionally records isolated official package/help/schema inspection ([91-key native schema and command evidence](NWN-EE-NATIVE-SERVER-EVIDENCE.md)) and pinned [NWNX plugin and script catalogue](NWNX-EE-PLUGIN-CATALOGUE.md) (49 plugin directories, 889 matched declaration names). Conan Exiles additionally records [219 documented Enhanced setting entries and 25 community-reported RCON command names](CONAN-EXILES-CONFIGURATION-CATALOGUE.md). 7 Days to Die additionally records [versioned configuration and administrative evidence](7-DAYS-TO-DIE-CONFIGURATION-CATALOGUE.md) (101 mixed-era XML field leads, 30 removed/converted properties, 165 V3.4 sandbox options and 65 value sets, 190 command classes / 194 name rows, 50 XML loader entries, and internal enum index tables). Current stable V3.5 is distinct from the pinned V3.4 evidence; older EOS and save migration constraints are recorded. These are separate evidence counts, not additional capability groups. Completed means the documentary requirements discovery pass was recorded. It does not mean implementation, deployment, compatibility or runtime verification is complete. ARK and Conan Exiles each have one inventory covering two distinct editions; do not confuse families, editions, builds or evidence completeness.
 
 ## Owner-selected additional discovery targets
 
@@ -71,7 +72,7 @@ Entries remain pending independent requirements discovery unless marked complete
 | SAT | Satisfactory | Dedicated server | Factory automation / exploration | Factory/persistent save state, multiplayer session control, large-world resource requirements, migration and operations interfaces. | [Dedicated servers — Satisfactory Official Wiki](https://satisfactory.wiki.gg/wiki/Dedicated_servers) |
 | DAOC | Dark Age of Camelot | Community emulator candidate: Dawn of Light | Classic MMORPG | Investigate independent hosting, client compatibility, realm and persistence boundaries, administration and licensing. | [Dawn of Light](https://github.com/Dawn-of-Light/DOLSharp) (research lead; unverified) |
 
-The original fifteen entries are explicitly selected for requirements discovery. EQ (EverQuest / EQEmu), SWG (Star Wars Galaxies / SWGEmu), UO (Ultima Online / ModernUO), AC (Asheron's Call / ACE), NWN (Neverwinter Nights: Enhanced Edition) and CE (Conan Exiles Legacy and Enhanced) have completed documentary inventories linked above; nine original entries remain pending, plus the newly selected DAOC. This includes Project Zomboid, Left 4 Dead 2, Minecraft Java Edition and Satisfactory, previously listed as additional considerations. No owner play history, ownership, entitlements, client installation or host suitability is assumed.
+The original fifteen entries are explicitly selected for requirements discovery. EQ (EverQuest / EQEmu), SWG (Star Wars Galaxies / SWGEmu), UO (Ultima Online / ModernUO), AC (Asheron's Call / ACE), NWN (Neverwinter Nights: Enhanced Edition), CE (Conan Exiles Legacy and Enhanced) and 7DTD (7 Days to Die) have completed documentary inventories linked above; eight original entries remain pending, plus the newly selected DAOC. This includes Project Zomboid, Left 4 Dead 2, Minecraft Java Edition and Satisfactory, previously listed as additional considerations. No owner play history, ownership, entitlements, client installation or host suitability is assumed.
 
 ## Discovery requirements and acceptance boundaries
 
@@ -86,9 +87,9 @@ For each newly selected game, independently study the intended server software a
 
 ## Current checkpoint and next activity
 
-- **20 game-family discovery targets (22 identified edition profiles):** ten completed documentary inventories covering twelve edition profiles (ARK separately considers ASE and ASA; Conan Exiles separately considers Legacy and Enhanced), and ten pending game entries including DAOC.
-- **516 candidate capability groups** recorded, including 50 ACE, 83 NWN:EE and 83 Conan Exiles groups.
+- **20 game-family discovery targets (22 identified edition profiles):** eleven completed documentary inventories covering thirteen edition profiles (ARK separately considers ASE and ASA; Conan Exiles separately considers Legacy and Enhanced), and nine pending game entries including DAOC. 7 Days to Die versioned histories are within one game-family/edition entry, not new selected game families.
+- **605 candidate capability groups** recorded, including 50 ACE, 83 NWN:EE, 83 Conan Exiles and 89 7 Days to Die groups.
 - The comparative analysis across all selected games is deferred until all pending independent discovery passes are completed and their coverage gaps explicitly documented; no deduplication or architecture selection has been performed.
-- Next in existing discovery sequence: 7 Days to Die. DAOC is appended without changing the existing sequence. Owner may choose a different order without changing the selected scope.
+- Next in existing discovery sequence: Valheim. DAOC is appended without changing the existing sequence. Owner may choose a different order without changing the selected scope.
 
 The register is an additive requirements artifact; earlier README/status statements may lag this scope. It does not replace historical evidence or approve previously proposed architectures.
