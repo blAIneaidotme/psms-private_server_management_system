@@ -1,7 +1,7 @@
 # PSMS — selected platform discovery register
 
 **Date:** 2026-12-17  
-**Status:** Owner-selected scope register; requirements discovery ongoing. No integration, deployment, architecture, test certification, priority order, commercial distribution or game-content redistribution approved.
+**Status:** Owner-selected scope register; requirements discovery ongoing. Initial implementation targets owner-selected (see below); no integration, deployment, architecture, test certification, commercial distribution or game-content redistribution approved.
 
 ## Purpose
 
@@ -19,6 +19,10 @@ PSMS is a way for operators to host and manage private servers on infrastructure
 - Continue to distinguish supported operational results from game gameplay, proprietary assets, external player accounts and vendor-specific restrictions. The scope is private-server infrastructure management, not a promise of universal game compatibility or gameplay support.
 
 **Design gate:** All twenty owner-selected game-family discovery targets (twenty-two identified edition profiles when ARK: Survival Evolved and Survival Ascended, and Conan Exiles Legacy and Enhanced, are counted separately) must be considered in the requirements comparison. No architecture, runtime, adapter contract, configuration/data model, interface layout, distribution implementation or generalized operational policy is approved by selecting research games or documenting their capabilities. Additional targets can be added to this register for discovery and comparison. Dark Age of Camelot is now owner-selected, expanding the design gate to twenty platform-level targets.
+
+## Owner-selected first functional server integrations (2026-12-17)
+
+The owner directs that **AzerothCore / World of Warcraft and Final Fantasy XI / LandSandBoat be the first two functioning server integrations through PSMS**, after completing all selected discovery. This establishes the initial implementation and validation cohort, not an architecture or an order for the remaining integrations. Preserve the existing discovery sequence (next: Enshrouded) and the twenty-family/twenty-two-edition design gate: finish all independent passes, compare every inventory, complete the cross-game coverage review and obtain owner review of proposed design before implementation. Do not build an AzerothCore-first architecture and retrofit it to other games; both initial integrations must exercise the common design informed by the full research corpus. The success milestone is functioning server deployments managed through PSMS, with independently verified game/client readiness, lifecycle, persistence, administration and maintenance appropriate to each profile. The exact implementation sequence within the first-two cohort, hosting assignment, version/dependencies and acceptance details remain for later review. The owner's one-active-game deployment preference remains unchanged, and concurrent deployment is not required personally. User-acquired clients, server binaries/assets, credentials and player data remain outside Git repositories. No implementation or deployment initiated by this priority decision.
 
 ## Owner's intended deployment scope
 
