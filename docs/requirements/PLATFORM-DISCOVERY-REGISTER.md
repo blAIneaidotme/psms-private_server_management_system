@@ -7,6 +7,19 @@
 
 PSMS is intended to be a game-independent, publicly distributable management platform that users can operate on their own infrastructure. The owner approved all fifteen additional games proposed during discovery—including the four initially identified as further considerations—before proceeding to cross-game comparative analysis. Selection is authorization to discover requirements, not an assertion that a game is currently supported. Existing source history and independently authored inventories are retained unchanged.
 
+## Owner-directed product positioning and simultaneous design
+
+PSMS is a way for operators to host and manage private servers on infrastructure they control. It is not marketed as a way to play a curated list of games, a game client, a game-content collection, a hosted game service, or a product whose identity belongs to any individual title.
+
+- Lead public-facing product descriptions with the private-server hosting and operational management purpose, not invitations to play named games. Game names remain useful in technical discovery records, integration documentation and verified compatibility references, not as the product's headline or promotional promise.
+- Each selected game and server distribution is an independent requirements source. Investigate the full practical range of available operator controls, options, configuration choices, service and session models, distribution and version profiles, persistent-state boundaries, administrative interfaces, lifecycle and recovery procedures, customization mechanisms, dependencies, and unsupported or unknown operations. Record available options and their restrictions at the examined release/profile; distinguish known, inferred, unverified and unsupported behavior. Document remaining coverage gaps rather than asserting completeness without evidence.
+- Do not design around AzerothCore first and retrofit all other titles, or select any other game as the template for the system. Finish the selected independent discovery passes before selecting the common platform design. Compare all resulting inventories together and consider their complete set of requirements simultaneously. The discovery order does not establish architectural or implementation priority.
+- A shared platform must account for common, conditional and game-specific capabilities. Do not reduce the requirements to only the intersection supported by every game, force unsupported options onto a game, or erase exceptional behavior through premature simplification. Preserve the traceable link between common requirements, optional capabilities, platform-specific distinctions and every original capability candidate.
+- The comparative analysis must explicitly identify equivalences, conflicts, incompatible lifecycle and state boundaries, safety/authority differences, conditional support, unclassified or unknown features and evidence gaps. A cross-game coverage review against every original inventory is required before any design is proposed; owner review remains necessary before design selection.
+- Continue to distinguish supported operational results from game gameplay, proprietary assets, external player accounts and vendor-specific restrictions. The scope is private-server infrastructure management, not a promise of universal game compatibility or gameplay support.
+
+**Design gate:** All nineteen owner-selected platform-level discovery targets (including separate ARK edition profiles) must be considered in the requirements comparison. No architecture, runtime, adapter contract, configuration/data model, interface layout, distribution implementation or generalized operational policy is approved by selecting research games or documenting their capabilities. Additional targets can be added to this register for discovery and comparison.
+
 ## Completed documentary discovery
 
 | Platform/profile | Inventory | Candidate groups |
@@ -58,7 +71,7 @@ For each newly selected game, independently study the intended server software a
 
 - **19 platform-level discovery targets:** four documented inventories (ARK separately considers ASE and ASA), fifteen pending.
 - **150 candidate capability groups** already documented; pending games do not contribute to this total until their independent inventories are completed.
-- The comparative analysis across all selected games is deferred until further independent discovery; no deduplication or architecture selection has been performed.
+- The comparative analysis across all selected games is deferred until all pending independent discovery passes are completed and their coverage gaps explicitly documented; no deduplication or architecture selection has been performed.
 - Recommended next single discovery target: EverQuest / EQEmu, following the recommendation order. Owner may choose a different order without changing the selected scope.
 
 The register is an additive requirements artifact; earlier README/status statements may lag this scope. It does not replace historical evidence or approve previously proposed architectures.
