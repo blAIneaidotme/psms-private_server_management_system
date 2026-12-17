@@ -40,7 +40,8 @@ The owner also wants PSMS to **consider private multiplayer services that genuin
 | Final Fantasy XI / LandSandBoat | [FFXI](FFXI-LANDSANDBOAT-CAPABILITY-INVENTORY.md) | 42 |
 | EverQuest / EQEmu | [EQEmu](EVERQUEST-EQEMU-CAPABILITY-INVENTORY.md) | 52 |
 | Star Wars Galaxies / SWGEmu | [SWGEmu](SWGEMU-CORE3-CAPABILITY-INVENTORY.md) | 48 |
-| **Total prior to cross-game consolidation** | | **250** |
+| Ultima Online / ModernUO | [ModernUO](ULTIMA-ONLINE-MODERNUO-CAPABILITY-INVENTORY.md) | 50 |
+| **Total prior to cross-game consolidation** | | **300** |
 
 Completed means the documentary requirements discovery pass was recorded. It does not mean implementation, deployment, compatibility or runtime verification is complete. ARK is one inventory covering two distinct editions; do not read the inventory count as a claim of nineteen identical game products or builds.
 
@@ -66,7 +67,7 @@ Entries remain pending independent requirements discovery unless marked complete
 | MC | Minecraft: Java Edition | Official dedicated server | Sandbox / modded survival RPG | Java/version and mod-loader profiles, per-world state, permissions and extension governance. Java Edition only at this stage. | [Minecraft Java Edition dedicated server](https://www.minecraft.net/en-us/download/server) |
 | SAT | Satisfactory | Dedicated server | Factory automation / exploration | Factory/persistent save state, multiplayer session control, large-world resource requirements, migration and operations interfaces. | [Dedicated servers — Satisfactory Official Wiki](https://satisfactory.wiki.gg/wiki/Dedicated_servers) |
 
-All fifteen entries are explicitly selected for requirements discovery. EQ (EverQuest / EQEmu) and SWG (Star Wars Galaxies / SWGEmu) have completed documentary inventories linked above; the other thirteen entries remain pending. This includes Project Zomboid, Left 4 Dead 2, Minecraft Java Edition and Satisfactory, previously listed as additional considerations. No owner play history, ownership, entitlements, client installation or host suitability is assumed.
+All fifteen entries are explicitly selected for requirements discovery. EQ (EverQuest / EQEmu), SWG (Star Wars Galaxies / SWGEmu) and UO (Ultima Online / ModernUO) have completed documentary inventories linked above; the other twelve entries remain pending. This includes Project Zomboid, Left 4 Dead 2, Minecraft Java Edition and Satisfactory, previously listed as additional considerations. No owner play history, ownership, entitlements, client installation or host suitability is assumed.
 
 ## Discovery requirements and acceptance boundaries
 
@@ -81,9 +82,9 @@ For each newly selected game, independently study the intended server software a
 
 ## Current checkpoint and next activity
 
-- **19 platform-level discovery targets:** six documented inventories (ARK separately considers ASE and ASA), thirteen pending.
-- **250 candidate capability groups** already documented; pending games do not contribute to this total until their independent inventories are completed.
+- **19 platform-level discovery targets:** seven documented inventories (ARK separately considers ASE and ASA), twelve pending.
+- **300 candidate capability groups** already documented; pending games do not contribute to this total until their independent inventories are completed.
 - The comparative analysis across all selected games is deferred until all pending independent discovery passes are completed and their coverage gaps explicitly documented; no deduplication or architecture selection has been performed.
-- Recommended next single discovery target: Ultima Online / ModernUO, following the recommendation order. Owner may choose a different order without changing the selected scope.
+- Recommended next single discovery target: Asheron's Call / ACEmulator, following the recommendation order. Owner may choose a different order without changing the selected scope.
 
 The register is an additive requirements artifact; earlier README/status statements may lag this scope. It does not replace historical evidence or approve previously proposed architectures.
