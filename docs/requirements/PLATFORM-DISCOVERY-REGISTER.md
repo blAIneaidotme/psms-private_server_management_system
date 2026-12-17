@@ -24,6 +24,12 @@ PSMS is a way for operators to host and manage private servers on infrastructure
 
 In addition to making PSMS independently usable by other operators, the owner now intends to manage all nineteen selected platform-level targets on their own infrastructure. The owner explicitly intends to run only one game-server deployment at a time personally; other operators may choose to run several concurrently. This is an eventual deployment goal, not confirmation of current installations or resource availability. A logical deployment may require multiple cooperating processes or services. Preserve research into multi-deployment concurrency alongside the owner's single-active-deployment scenario: assess aggregate storage and backups, per-deployment and peak/concurrent CPU/RAM loads, network/interface capacity, endpoint allocation and conflicts, shared dependencies and isolation, host availability and maintenance scheduling before proposing a deployment plan. Measure requirements against actual hardware later; other operators' concurrency, host assignment and hosting profiles remain unselected. This private deployment goal does not make the public system dependent on the owner's personal infrastructure.
 
+## Operating-system support and future console-client consideration
+
+The owner requires PSMS to be usable on both **Linux and Windows**. Treat support for both operating systems as a platform requirement, not an assumption that each managed game server has a native binary for both. Discover separately: the operating system from which an operator uses PSMS, the game's actual host OS/runtime, deployment and management dependencies, storage/permission and networking differences, and any supported container, compatibility or virtualized profile. Verify each supported profile on its real target; flag unsupported and unverified combinations rather than silently substituting a runtime. Hosting on different systems and managing them must remain candidate requirements for cross-game comparison; no specific transport, agent, UI or architecture is chosen.
+
+The owner also wants PSMS to **consider private multiplayer services that genuine PlayStation 3 consoles can connect to**, as a future design consideration only. This does not supersede the current multi-game research, change the nineteen selected targets, or authorize console modification or any external service operation. Later assess console/client revision, game-specific independently hostable server availability, login/matchmaking/session or LAN requirements, network routing, client discovery, peer-to-peer versus authoritative/dedicated server roles, compatibility with original hardware separately from emulators, licensing and permitted client dependencies. Community-operated revival services are not necessarily independently hostable and must not be presented as PSMS-supported integrations. Initial research leads for later triage include [Project Lighthouse](https://github.com/LBPUnion/ProjectLighthouse) (open-source server project with PS3-specific connection requirements) and [PS Rewired](https://psrewired.com/) (community service; independently hostable code and per-title support not established by this review). No title added or selected, no console or network changes, no implementation priority. Maintain capability/compatibility boundaries and return to the current server-platform sequence.
+
 ## Completed documentary discovery
 
 | Platform/profile | Inventory | Candidate groups |
@@ -33,7 +39,8 @@ In addition to making PSMS independently usable by other operators, the owner no
 | Killing Floor 2 | [KF2](KILLING-FLOOR-2-CAPABILITY-INVENTORY.md) | 36 |
 | Final Fantasy XI / LandSandBoat | [FFXI](FFXI-LANDSANDBOAT-CAPABILITY-INVENTORY.md) | 42 |
 | EverQuest / EQEmu | [EQEmu](EVERQUEST-EQEMU-CAPABILITY-INVENTORY.md) | 52 |
-| **Total prior to cross-game consolidation** | | **202** |
+| Star Wars Galaxies / SWGEmu | [SWGEmu](SWGEMU-CORE3-CAPABILITY-INVENTORY.md) | 48 |
+| **Total prior to cross-game consolidation** | | **250** |
 
 Completed means the documentary requirements discovery pass was recorded. It does not mean implementation, deployment, compatibility or runtime verification is complete. ARK is one inventory covering two distinct editions; do not read the inventory count as a claim of nineteen identical game products or builds.
 
@@ -59,7 +66,7 @@ Entries remain pending independent requirements discovery unless marked complete
 | MC | Minecraft: Java Edition | Official dedicated server | Sandbox / modded survival RPG | Java/version and mod-loader profiles, per-world state, permissions and extension governance. Java Edition only at this stage. | [Minecraft Java Edition dedicated server](https://www.minecraft.net/en-us/download/server) |
 | SAT | Satisfactory | Dedicated server | Factory automation / exploration | Factory/persistent save state, multiplayer session control, large-world resource requirements, migration and operations interfaces. | [Dedicated servers — Satisfactory Official Wiki](https://satisfactory.wiki.gg/wiki/Dedicated_servers) |
 
-All fifteen entries are explicitly selected for requirements discovery. EQ (EverQuest / EQEmu) now has its completed documentary inventory linked above; the other fourteen entries remain pending. This includes Project Zomboid, Left 4 Dead 2, Minecraft Java Edition and Satisfactory, previously listed as additional considerations. No owner play history, ownership, entitlements, client installation or host suitability is assumed.
+All fifteen entries are explicitly selected for requirements discovery. EQ (EverQuest / EQEmu) and SWG (Star Wars Galaxies / SWGEmu) have completed documentary inventories linked above; the other thirteen entries remain pending. This includes Project Zomboid, Left 4 Dead 2, Minecraft Java Edition and Satisfactory, previously listed as additional considerations. No owner play history, ownership, entitlements, client installation or host suitability is assumed.
 
 ## Discovery requirements and acceptance boundaries
 
@@ -74,9 +81,9 @@ For each newly selected game, independently study the intended server software a
 
 ## Current checkpoint and next activity
 
-- **19 platform-level discovery targets:** five documented inventories (ARK separately considers ASE and ASA), fourteen pending.
-- **202 candidate capability groups** already documented; pending games do not contribute to this total until their independent inventories are completed.
+- **19 platform-level discovery targets:** six documented inventories (ARK separately considers ASE and ASA), thirteen pending.
+- **250 candidate capability groups** already documented; pending games do not contribute to this total until their independent inventories are completed.
 - The comparative analysis across all selected games is deferred until all pending independent discovery passes are completed and their coverage gaps explicitly documented; no deduplication or architecture selection has been performed.
-- Recommended next single discovery target: Star Wars Galaxies / SWGEmu, following the recommendation order. Owner may choose a different order without changing the selected scope.
+- Recommended next single discovery target: Ultima Online / ModernUO, following the recommendation order. Owner may choose a different order without changing the selected scope.
 
 The register is an additive requirements artifact; earlier README/status statements may lag this scope. It does not replace historical evidence or approve previously proposed architectures.
