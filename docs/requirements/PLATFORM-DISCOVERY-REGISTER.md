@@ -1,0 +1,64 @@
+# PSMS — selected platform discovery register
+
+**Date:** 2026-12-16  
+**Status:** Owner-selected scope register; requirements discovery ongoing. No integration, deployment, architecture, test certification, priority order, commercial distribution or game-content redistribution approved.
+
+## Purpose
+
+PSMS is intended to be a game-independent, publicly distributable management platform that users can operate on their own infrastructure. The owner approved all fifteen additional games proposed during discovery—including the four initially identified as further considerations—before proceeding to cross-game comparative analysis. Selection is authorization to discover requirements, not an assertion that a game is currently supported. Existing source history and independently authored inventories are retained unchanged.
+
+## Completed documentary discovery
+
+| Platform/profile | Inventory | Candidate groups |
+|---|---|---:|
+| AzerothCore / World of Warcraft | [AzerothCore](AZEROTHCORE-CAPABILITY-INVENTORY.md) | 34 |
+| ARK: Survival Evolved and Survival Ascended | [ARK](ARK-CAPABILITY-INVENTORY.md) | 38 |
+| Killing Floor 2 | [KF2](KILLING-FLOOR-2-CAPABILITY-INVENTORY.md) | 36 |
+| Final Fantasy XI / LandSandBoat | [FFXI](FFXI-LANDSANDBOAT-CAPABILITY-INVENTORY.md) | 42 |
+| **Total prior to cross-game consolidation** | | **150** |
+
+Completed means the documentary requirements discovery pass was recorded. It does not mean implementation, deployment, compatibility or runtime verification is complete. ARK is one inventory covering two distinct editions; do not read the inventory count as a claim of nineteen identical game products or builds.
+
+## Owner-selected additional discovery queue
+
+Each entry is pending independent requirements discovery. Reference URLs are starting points already identified during game recommendations; hypotheses in the discovery focus column are questions to investigate, not verified features or selected architecture. The order below preserves the recommendation grouping, not an owner-approved implementation priority.
+
+| ID | Game | Candidate source / server type | Genre/operational focus | Discovery focus — hypothesis to investigate | Starting evidence |
+|---|---|---|---|---|---|
+| EQ | EverQuest | Community emulator: EQEmu | Classic MMORPG | Login/world/zone dependencies, persistence, client-era compatibility, quest/data customization. | [EQEmu server documentation](https://docs.eqemu.dev/server/installation/) |
+| SWG | Star Wars Galaxies | Community emulator: SWGEmu / Core3 | Sandbox MMORPG | World processes, persistent economy/housing, configuration and client-data requirements; evaluate authorized client files separately. | [SWGEmu Core3](https://github.com/swgemu/Core3) |
+| UO | Ultima Online | Community emulator: ModernUO | Sandbox MMORPG | Shard configuration, persistence and save consistency, custom server content, .NET runtime and deployment. | [ModernUO](https://github.com/modernuo/ModernUO) |
+| AC | Asheron's Call | Community emulator: ACEmulator / ACE | Classic MMORPG | Database/version coordination, world persistence, supported client profile, modular C# deployment. | [ACEmulator](https://github.com/ACEmulator/ACE) |
+| NWN | Neverwinter Nights: Enhanced Edition | Official dedicated server | Persistent RPG / custom campaigns | Module selection, player/character vault boundaries, persistent world data, administrator roles and game-build compatibility. | [Beamdog server package announcement](https://forums.beamdog.com/discussion/67157/server-download-packages-and-docker-support) |
+| CE | Conan Exiles | Official dedicated server | Survival / sandbox RPG | Persistent worlds, game settings, mods and content versioning, client/host compatibility, safe updates. | [Conan Exiles dedicated server documentation](https://www.conanexiles.com/dedicated-servers/) |
+| 7DTD | 7 Days to Die | Official dedicated server | Survival / cooperative zombie defense | World generation, map persistence, mod profiles, player/session state and memory/disk resource constraints. | [Dedicated server system requirements](https://support.7daystodie.com/hc/en-us/articles/48451066199188-System-Requirements-for-Dedicated-Server) |
+| VH | Valheim | Official dedicated server | Cooperative survival RPG | World and player persistence boundaries, backend choice, access lists, saves, shutdown and mod support where validated. | [Valheim dedicated server guide](https://www.valheimgame.com/support/a-guide-to-dedicated-servers/) |
+| VR | V Rising | Official dedicated server | Action RPG / survival | Version-specific profiles, world rule configuration, progression/persistence, backups and client/platform compatibility. | [Stunlock server instructions](https://github.com/StunlockStudios/vrising-dedicated-server-instructions) |
+| EN | Enshrouded | Official dedicated server | Fantasy action RPG / survival | Generated configuration, resource requirements, persistent world restoration and player-access policies. | [Enshrouded dedicated server FAQ](https://enshrouded.zendesk.com/hc/en-us/articles/16056312924957-Dedicated-Server-FAQ) |
+| PAL | Palworld | Official dedicated server | Creature collection / survival / automation | Persistent worlds, version-aware supported RCON and REST API surface, settings, backup/restore and cross-platform operation. | [Palworld deployment guide](https://docs.palworldgame.com/getting-started/deploy-dedicated-server/) · [Configuration](https://docs.palworldgame.com/settings-and-operation/configuration/) |
+| PZ | Project Zomboid | Dedicated server | Zombie survival simulation | Build and mod compatibility, persistent world/player state, simulation settings, update and graceful save behavior. | [Community dedicated server reference](https://projectzomboid.wiki/multiplayer/dedicated-servers/) (secondary; confirm official source during discovery) |
+| L4D2 | Left 4 Dead 2 | Dedicated server distribution | Cooperative session-based shooter | Source-engine session/campaign lifecycle, map rotation, player session state, mods and maintenance windows. | [Dedicated-server Steam application metadata](https://steamdb.info/app/222860/) (third-party mirror; confirm actual supported interfaces) |
+| MC | Minecraft: Java Edition | Official dedicated server | Sandbox / modded survival RPG | Java/version and mod-loader profiles, per-world state, permissions and extension governance. Java Edition only at this stage. | [Minecraft Java Edition dedicated server](https://www.minecraft.net/en-us/download/server) |
+| SAT | Satisfactory | Dedicated server | Factory automation / exploration | Factory/persistent save state, multiplayer session control, large-world resource requirements, migration and operations interfaces. | [Dedicated servers — Satisfactory Official Wiki](https://satisfactory.wiki.gg/wiki/Dedicated_servers) |
+
+All fifteen entries are explicitly selected for requirements discovery. This includes Project Zomboid, Left 4 Dead 2, Minecraft Java Edition and Satisfactory, previously listed as additional considerations. No owner play history, ownership, entitlements, client installation or host suitability is assumed.
+
+## Discovery requirements and acceptance boundaries
+
+For each newly selected game, independently study the intended server software and release/edition profiles prior to drawing cross-game abstractions. Capture documentary evidence, operational acceptance conditions, limitations, candidate common/reusable/game-specific classifications, and any relevant uncertainties. Use primary upstream documentation and repository sources where available; verify secondary references and record limitations. Preserve previously discovered capabilities rather than reshaping them to fit a new game.
+
+- Identify whether a publisher provides a dedicated server or a separate community emulator is the candidate implementation. Do not equate emulator availability with permission to distribute a proprietary client, original game assets or third-party content. Any applicable license/entitlement constraints require review before implementation and packaging.
+- Document independently configurable users, paths, host requirements, game/build identity, storage, credentials, networking, dependency and administrative boundaries. No dependence on the PSMS author's own machines or accounts.
+- Separate installation, process readiness, game/session/world availability, persistent state, administrative interfaces and client/mod compatibility. Capture unknown or unsupported capabilities rather than pretending every platform supports identical operations.
+- Assess safe maintenance, updating, backups, tested recovery conditions and privacy. Never imply that a running process proves playable service or an existing backup proves recoverability.
+- Do not choose a host, game edition, default deployment topology, server image, adapter contract, data model, runtime or architecture before comparison and owner review.
+- Do not package proprietary clients, game assets, credentials, private operator configuration or player data in public releases. Users acquire required game/server components separately through authorized sources. PSMS distribution and licensing remain subject to later design and dependency review.
+
+## Current checkpoint and next activity
+
+- **19 platform-level discovery targets:** four documented inventories (ARK separately considers ASE and ASA), fifteen pending.
+- **150 candidate capability groups** already documented; pending games do not contribute to this total until their independent inventories are completed.
+- The comparative analysis across all selected games is deferred until further independent discovery; no deduplication or architecture selection has been performed.
+- Recommended next single discovery target: EverQuest / EQEmu, following the recommendation order. Owner may choose a different order without changing the selected scope.
+
+The register is an additive requirements artifact; earlier README/status statements may lag this scope. It does not replace historical evidence or approve previously proposed architectures.
