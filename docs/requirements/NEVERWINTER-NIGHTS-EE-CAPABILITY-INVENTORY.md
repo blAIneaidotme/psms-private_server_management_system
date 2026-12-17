@@ -1,6 +1,6 @@
 # Neverwinter Nights: Enhanced Edition — capability inventory
 
-2026-12-16. Grouped documentary requirements discovery; no deployment or architecture approved. C common, O optional reusable, N NWN-specific. Reference dedicated package 8193.37-17 (publisher index 2025-10-07, SHA256 sidecar available; package not downloaded). NWNX master README identifies 8193.37.17 v89 and MD5 0fa8c362e21f38321ec8fb9f6d885949, but links release build8193.37.13-HEAD: do not conflate master and release. Native Windows/Linux official server, optional Linux NWNX (Windows WSL/container). No PS3 claim.
+2026-12-16. **Grouped documentary requirements discovery complete: 83 candidate groups.** No deployment or architecture approved. C common, O optional reusable, N NWN-specific. Reference dedicated package 8193.37-17 (publisher index 2025-10-07; archive retrieved and SHA-256 verified, Linux binary help and generated 91-key schema inspected in isolated scratch). See final closure and linked evidence below; intermediate observations are retained as history. NWNX master README identifies 8193.37.17 v89 and MD5 0fa8c362e21f38321ec8fb9f6d885949, but links release build8193.37.13-HEAD: do not conflate master and release. Official native Windows/Linux/macOS server (all three confirmed in verified archive), optional Linux NWNX (Windows WSL/container). No PS3 claim.
 
 ## Evidence and operational boundaries
 
@@ -85,11 +85,11 @@
 | NWN-57 | N | Module-specific persistence contract | Identify custom scripts and external stores before backup |
 | NWN-58 | N | Console capability detection | Verify help output and quiet mode limitations |
 
-## Coverage boundary
+## Historical preliminary coverage boundary (superseded by final closure below)
 
 58 groups (18 C, 14 O, 26 N). Grouped documentary coverage recorded. Proprietary binary help and generated settings schema not executed/extracted; complete per-plugin API catalogue, exact package hash, current console/mobile compatibility, licensing terms, performance limits and runtime acceptance remain unverified. No deployment performed. These gaps must remain visible in comparative review; do not claim exhaustive option-level discovery. Next target Conan Exiles only after owner accepts this coverage boundary.
 
-## Additional configuration and identity evidence
+## Historical additional configuration and identity evidence (superseded where noted below)
 
 Publisher patch announcement (https://store.steampowered.com/news/posts/?appids=704450&enddate=1569946700) confirms fully qualified NWN_CONFIG_SET_key environment overrides, embedded TOML schema, legacy INI import and persistent cryptographic_secret in user home. Preserve server identity securely across recovery; never clone it into unrelated instances without explicit intent. Add NWN-59 (N): server cryptographic identity lifecycle; acceptance: restore intended identity without exposing secret or duplicating across independent worlds. Add NWN-60 (N): schema-driven configuration and legacy migration; acceptance: retain original INI, inspect generated schema and distinguish effective overrides from persisted settings. Community command reference https://nwn.wiki/pages/viewpage.action?pageId=53672645 additionally documents banip and bankey; saved slots 0 and 1 reserved. Conflicting oneparty meanings remain unresolved. Reference https://dustbowl.games/knowledgebase/nwn-ee-server-configuration reports precedence file < environment < CLI; publisher confirms environment override but exact precedence requires binary verification. Total now 60 candidate groups (18 C,14 O,28 N). Status remains open; no next game started.
 
