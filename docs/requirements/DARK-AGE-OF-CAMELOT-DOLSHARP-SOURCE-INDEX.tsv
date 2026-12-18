@@ -1,0 +1,773 @@
+kind	group	identifier	type_or_scope	source_member	source_path	note
+db_property	system	tempproperties_to_register	string	TEMPPROPERTIES_TO_REGISTER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	activate_temp_properties_manager_checkup	bool	ACTIVATE_TEMP_PROPERTIES_MANAGER_CHECKUP	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	log	activate_temp_properties_manager_checkup_debug	bool	ACTIVATE_TEMP_PROPERTIES_MANAGER_CHECKUP_DEBUG	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	enable_debug	bool	ENABLE_DEBUG	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	use_sync_timer	bool	USE_SYNC_UTILITY	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	ignore_too_long_outcoming_packet	bool	IGNORE_TOO_LONG_OUTCOMING_PACKET	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	max_rewardquest_description_length	int	MAX_REWARDQUEST_DESCRIPTION_LENGTH	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	staff_login	bool	STAFF_LOGIN	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	client_version_min	int	CLIENT_VERSION_MIN	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	client_type_max	int	CLIENT_TYPE_MAX	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	client_version_max	int	CLIENT_VERSION_MAX	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	client_enable_encryption_rc4	bool	CLIENT_ENABLE_ENCRYPTION_RC4	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	load_quests	bool	LOAD_QUESTS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	load_buff_tokens	bool	LOAD_BUFF_TOKENS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	load_arrow_summoning	bool	LOAD_ARROW_SUMMONING	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	load_housing_items	bool	LOAD_HOUSING_ITEMS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	load_housing_npc	bool	LOAD_HOUSING_NPC	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	disable_bug_reports	bool	DISABLE_BUG_REPORTS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	max_bugreport_queue	int	MAX_BUGREPORT_QUEUE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	max_players	int	MAX_PLAYERS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	player_class	string	PLAYER_CLASS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	debug_load_regions	string	DEBUG_LOAD_REGIONS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	disabled_expansions	string	DISABLED_EXPANSIONS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	server_language	string	SERV_LANGUAGE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	allow_change_language	bool	ALLOW_CHANGE_LANGUAGE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	allow_customize_face_after_creation	bool	ALLOW_CUSTOMIZE_FACE_AFTER_CREATION	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	allow_customize_stats_after_creation	bool	ALLOW_CUSTOMIZE_STATS_AFTER_CREATION	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	statsave_interval	int	STATSAVE_INTERVAL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	bug_report_email_addresses	string	BUG_REPORT_EMAIL_ADDRESSES	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	ban_hackers	bool	BAN_HACKERS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	db_language	string	DB_LANGUAGE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	statprint_frequency	int	STATPRINT_FREQUENCY	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	allow_all_realms	bool	ALLOW_ALL_REALMS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	allow_dual_logins	bool	ALLOW_DUAL_LOGINS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	emote_delay	int	EMOTE_DELAY	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	command_spam_delay	int	COMMAND_SPAM_DELAY	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	max_items_per_packet	int	MAX_ITEMS_PER_PACKET	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	speedhack_tolerance	int	SPEEDHACK_TOLERANCE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	enable_movedetect	bool	ENABLE_MOVEDETECT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	cps_tolerance	int	CPS_TOLERANCE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	cps_time_tolerance	int	CPS_TIME_TOLERANCE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	jump_tolerance	int	JUMP_TOLERANCE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	display_area_enter_screen_desc	bool	DISPLAY_AREA_ENTER_SCREEN_DESC	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	enable_audit_log	bool	ENABLE_AUDIT_LOG	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	hours_uptime_between_shutdown	int	HOURS_UPTIME_BETWEEN_SHUTDOWN	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	use_npcguildscripts	bool	USE_NPCGUILDSCRIPTS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	log_pvp_kills	bool	LOG_PVP_KILLS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	log_all_gm_commands	bool	LOG_ALL_GM_COMMANDS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	log_trades	bool	LOG_TRADES	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	system	log_email_addresses	string	LOG_EMAIL_ADDRESSES	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	log	log_inventory	bool	LOG_INVENTORY	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	log	log_inventory_trade	bool	LOG_INVENTORY_TRADE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	log	log_inventory_craft	bool	LOG_INVENTORY_CRAFT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	log	log_inventory_loot	bool	LOG_INVENTORY_LOOT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	log	log_inventory_quest	bool	LOG_INVENTORY_QUEST	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	log	log_inventory_merchant	bool	LOG_INVENTORY_MERCHANT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	log	log_inventory_other	bool	LOG_INVENTORY_OTHER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	player idle kick	bool	KICK_IDLE_PLAYER_STATUS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	minutes to kick	int	KICK_IDLE_PLAYER_TIME	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	disable_quit_timer	bool	DISABLE_QUIT_TIMER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	Discord_Webhook_Active	bool	DISCORD_ACTIVE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	Discord_Webhook_ID	string	DISCORD_WEBHOOK_ID	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	serverlistupdate_enabled	bool	SERVERLISTUPDATE_ENABLED	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	serverlistupdate_user	string	SERVER_LIST_UPDATE_USER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	serverlistupdate_password	string	SERVER_LIST_UPDATE_PASS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	use_new_passives_ras_scaling	bool	USE_NEW_PASSIVES_RAS_SCALING	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	use_new_actives_ras_scaling	bool	USE_NEW_ACTIVES_RAS_SCALING	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	custom_train	bool	CUSTOM_TRAIN	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	record_news	bool	RECORD_NEWS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	motd	string	MOTD	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	starting_msg	string	STARTING_MSG	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	broadcast_type	int	BROADCAST_TYPE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	anon_modifier	int	ANON_MODIFIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	load_examples	bool	LOAD_EXAMPLES	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	death_messages_all_realms	bool	DEATH_MESSAGES_ALL_REALMS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	disable_instances	bool	DISABLE_INSTANCES	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	save_quest_mobs_into_database	bool	SAVE_QUEST_MOBS_INTO_DATABASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	battlegroup_max_member	int	BATTLEGROUP_MAX_MEMBER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	group_max_member	int	GROUP_MAX_MEMBER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	disabled_commands	string	DISABLED_COMMANDS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	disable_appeal_system	bool	DISABLE_APPEALSYSTEM	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	use_dblanguage	bool	USE_DBLANGUAGE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	update_existing_db_system_sentences_from_files	bool	UPDATE_EXISTING_DB_SYSTEM_SENTENCES_FROM_FILES	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	region_max_objects	ushort	REGION_MAX_OBJECTS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	show_logins	bool	SHOW_LOGINS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	show_logins_channel	byte	SHOW_LOGINS_CHANNEL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	enable_pve_speed	bool	ENABLE_PVE_SPEED	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	enable_encumberance_speed_loss	bool	ENABLE_ENCUMBERANCE_SPEED_LOSS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	enable_albion_advanced_weapon_spec	bool	ENABLE_ALBION_ADVANCED_WEAPON_SPEC	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	free_respec	bool	FREE_RESPEC	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	set_difficulty_on_epic_encounters	int	SET_DIFFICULTY_ON_EPIC_ENCOUNTERS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	disabled_regions	string	DISABLED_REGIONS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	disable_tutorial	bool	DISABLE_TUTORIAL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	world_item_decay_time	uint	WORLD_ITEM_DECAY_TIME	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	world_pickup_distance	int	WORLD_PICKUP_DISTANCE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	world_day_increment	uint	WORLD_DAY_INCREMENT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	world_npc_update_interval	uint	WORLD_NPC_UPDATE_INTERVAL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	world_object_update_interval	uint	WORLD_OBJECT_UPDATE_INTERVAL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	world_playertoplayer_update_interval	uint	WORLD_PLAYERTOPLAYER_UPDATE_INTERVAL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	world_player_update_interval	uint	WORLD_PLAYER_UPDATE_INTERVAL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	weather_check_interval	int	WEATHER_CHECK_INTERVAL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	weather_chance	int	WEATHER_CHANCE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	weather_log_events	bool	WEATHER_LOG_EVENTS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	always_check_los	bool	ALWAYS_CHECK_LOS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	check_los_during_cast	bool	CHECK_LOS_DURING_CAST	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	always_check_pet_los	bool	ALWAYS_CHECK_PET_LOS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	los_player_check_frequency	ushort	LOS_PLAYER_CHECK_FREQUENCY	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	hps_per_championlevel	int	HPS_PER_CHAMPIONLEVEL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	task_pause_ticks	int	TASK_PAUSE_TICKS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	task_give_random_item	bool	TASK_GIVE_RANDOM_ITEM	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	enable_zone_bonuses	bool	ENABLE_ZONE_BONUSES	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	allow_personnal_mount_in_regions	string	ALLOW_PERSONNAL_MOUNT_IN_REGIONS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	timer_player_init	int	TIMER_PLAYER_INIT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	zonepoint_npctemplate	int	ZONEPOINT_NPCTEMPLATE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	losmgr_enable	bool	LOSMGR_ENABLE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	losmgr_debug_level	int	LOSMGR_DEBUG_LEVEL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	losmgr_cleanup_frequency	int	LOSMGR_CLEANUP_FREQUENCY	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	losmgr_cleanup_entries	int	LOSMGR_CLEANUP_ENTRIES	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	losmgr_query_timeout	int	LOSMGR_QUERY_TIMEOUT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	losmgr_player_vs_player_cache_timeout	int	LOSMGR_PLAYER_VS_PLAYER_CACHE_TIMEOUT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	losmgr_player_vs_environment_cache_timeout	int	LOSMGR_PLAYER_VS_ENVIRONMENT_CACHE_TIMEOUT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	losmgr_environment_vs_environment_cache_timeout	int	LOSMGR_ENVIRONMENT_VS_ENVIRONMENT_CACHE_TIMEOUT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	losmgr_player_check_frequency	int	LOSMGR_PLAYER_CHECK_FREQUENCY	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	losmgr_player_vs_player_range_threshold	int	LOSMGR_PLAYER_VS_PLAYER_RANGE_THRESHOLD	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	losmgr_player_vs_environment_range_threshold	int	LOSMGR_PLAYER_VS_ENVIRONMENT_RANGE_THRESHOLD	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	losmgr_environment__vs_environment_range_threshold	int	LOSMGR_ENVIRONMENT_VS_ENVIRONMENT_RANGE_THRESHOLD	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	losmgr_max_contamination_radius	int	LOSMGR_MAX_CONTAMINATION_RADIUS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	losmgr_npc_contamination_radius	int	LOSMGR_NPC_CONTAMINATION_RADIUS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	losmgr_pet_contamination_radius	int	LOSMGR_PET_CONTAMINATION_RADIUS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	losmgr_players_contamination_radius	int	LOSMGR_PLAYER_CONTAMINATION_RADIUS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	losmgr_guard_contamination_radius	int	LOSMGR_GUARD_CONTAMINATION_RADIUS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	world	losmgr_contamination_zfactor	double	LOSMGR_CONTAMINATION_ZFACTOR	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	server	autoselect_caster	bool	AUTOSELECT_CASTER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	XP_Cap_Percent	int	XP_CAP_PERCENT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	XP_Group_Cap_Percent	int	XP_GROUP_CAP_PERCENT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	XP_PVP_Cap_Percent	int	XP_PVP_CAP_PERCENT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	XP_HardCap_Percent	int	XP_HARDCAP_PERCENT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	xp_rate	double	XP_RATE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	cl_xp_rate	double	CL_XP_RATE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	rvr_zones_xp_rate	double	RvR_XP_RATE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	rp_rate	double	RP_RATE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	bp_rate	double	BP_RATE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	pve_melee_damage	double	PVE_MELEE_DAMAGE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	pve_spell_damage	double	PVE_SPELL_DAMAGE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	pve_spell_conhitpercent	uint	PVE_SPELL_CONHITPERCENT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	pvp_melee_damage	double	PVP_MELEE_DAMAGE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	pvp_spell_damage	double	PVP_SPELL_DAMAGE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	heal_pvp_damage_value_rp	int	HEAL_PVP_DAMAGE_VALUE_RP	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	block_cap	double	BLOCK_CAP	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	evade_cap	double	EVADE_CAP	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	parry_cap	double	PARRY_CAP	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	cs_opening_effectiveness	double	CS_OPENING_EFFECTIVENESS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	money_drop	double	MONEY_DROP	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	base_smallchest_chance	int	BASE_SMALLCHEST_CHANCE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	smallchest_multiplier	int	SMALLCHEST_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	base_largechest_chance	int	BASE_LARGECHEST_CHANCE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	largechest_multiplier	int	LARGECHEST_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	rp_worth_seconds	int	RP_WORTH_SECONDS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	health_regen_rate	double	HEALTH_REGEN_RATE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	endurance_regen_rate	double	ENDURANCE_REGEN_RATE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	mana_regen_rate	double	MANA_REGEN_RATE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	item_sell_ratio	int	ITEM_SELL_RATIO	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	item_condition_loss_chance	int	ITEM_CONDITION_LOSS_CHANCE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	mount_under_level_35_speed	short	MOUNT_UNDER_LEVEL_35_SPEED	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	mount_over_level_35_speed	short	MOUNT_OVER_LEVEL_35_SPEED	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	rates	relic_owning_bonus	short	RELIC_OWNING_BONUS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	doppelganger_realm_points	int	DOPPELGANGER_REALM_POINTS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	doppelganger_bounty_points	int	DOPPELGANGER_BOUNTY_POINTS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	mob_autoset_str_base	short	MOB_AUTOSET_STR_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	mob_autoset_str_multiplier	double	MOB_AUTOSET_STR_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	mob_autoset_con_base	short	MOB_AUTOSET_CON_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	mob_autoset_con_multiplier	double	MOB_AUTOSET_CON_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	mob_autoset_qui_base	short	MOB_AUTOSET_QUI_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	mob_autoset_qui_multiplier	double	MOB_AUTOSET_QUI_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	mob_autoset_dex_base	short	MOB_AUTOSET_DEX_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	mob_autoset_dex_multiplier	double	MOB_AUTOSET_DEX_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	mob_autoset_int_base	short	MOB_AUTOSET_INT_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	mob_autoset_int_multiplier	double	MOB_AUTOSET_INT_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	mob_2h_bonus_damage	bool	MOB_2H_BONUS_DAMAGE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	pet_levels_with_owner	bool	PET_LEVELS_WITH_OWNER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	pet_autoset_str_base	short	PET_AUTOSET_STR_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	pet_autoset_str_multiplier	double	PET_AUTOSET_STR_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	pet_autoset_con_base	short	PET_AUTOSET_CON_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	pet_autoset_con_multiplier	double	PET_AUTOSET_CON_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	pet_autoset_dex_base	short	PET_AUTOSET_DEX_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	pet_autoset_dex_multiplier	double	PET_AUTOSET_DEX_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	pet_autoset_qui_base	short	PET_AUTOSET_QUI_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	pet_autoset_qui_multiplier	double	PET_AUTOSET_QUI_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	pet_autoset_int_base	short	PET_AUTOSET_INT_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	pet_autoset_int_multiplier	double	PET_AUTOSET_INT_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	pet_2h_bonus_damage	bool	PET_2H_BONUS_DAMAGE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	necro_pet_str_base	short	NECRO_PET_STR_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	necro_pet_str_multiplier	double	NECRO_PET_STR_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	necro_pet_con_base	short	NECRO_PET_CON_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	necro_pet_con_multiplier	double	NECRO_PET_CON_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	necro_pet_dex_base	short	NECRO_PET_DEX_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	necro_pet_dex_multiplier	double	NECRO_PET_DEX_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	necro_pet_qui_base	short	NECRO_PET_QUI_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	necro_pet_qui_multiplier	double	NECRO_PET_QUI_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	necro_greater_pet_str_base	short	NECRO_GREATER_PET_STR_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	necro_greater_pet_str_multiplier	double	NECRO_GREATER_PET_STR_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	necro_greater_pet_con_base	short	NECRO_GREATER_PET_CON_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	necro_greater_pet_con_multiplier	double	NECRO_GREATER_PET_CON_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	necro_greater_pet_dex_base	short	NECRO_GREATER_PET_DEX_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	necro_greater_pet_dex_multiplier	double	NECRO_GREATER_PET_DEX_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	necro_greater_pet_qui_base	short	NECRO_GREATER_PET_QUI_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	necro_greater_pet_qui_multiplier	double	NECRO_GREATER_PET_QUI_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	pet_think_interval	int	PET_THINK_INTERVAL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	pet_scale_spell_max_level	int	PET_SCALE_SPELL_MAX_LEVEL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	pet_bd_commander_taunt_multiplier	int	PET_BD_COMMANDER_TAUNT_VALUE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	pet_cap_bd_minion_spell_scaling_by_spec	bool	PET_CAP_BD_MINION_SPELL_SCALING_BY_SPEC	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	mob_damage_increase_startlevel	int	MOB_DAMAGE_INCREASE_STARTLEVEL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	mob_damage_increase_perlevel	double	MOB_DAMAGE_INCREASE_PERLEVEL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	npc_min_respawn_interval	int	NPC_MIN_RESPAWN_INTERVAL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	allow_roam	bool	ALLOW_ROAM	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	gamenpc_base_hp	int	GAMENPC_BASE_HP	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	gamenpc_hp_gain_per_con	int	GAMENPC_HP_GAIN_PER_CON	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	gamenpc_base_con	int	GAMENPC_BASE_CON	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	gamenpc_randomwalk_chance	int	GAMENPC_RANDOMWALK_CHANCE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	gamenpc_followcheck_time	int	GAMENPC_FOLLOWCHECK_TIME	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	gamenpc_default_classtype	string	GAMENPC_DEFAULT_CLASSTYPE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	gamenpc_chances_to_style	int	GAMENPC_CHANCES_TO_STYLE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	gamenpc_chances_to_cast	int	GAMENPC_CHANCES_TO_CAST	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	npc_heal_threshold	int	NPC_HEAL_THRESHOLD	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	npc	expand_wild_minion	bool	EXPAND_WILD_MINION	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pvp	RvRLinkDeathRelogGracePeriod	string	RVR_LINK_DEATH_RELOG_GRACE_PERIOD	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pvp	Timer_Killed_By_Mob	int	TIMER_KILLED_BY_MOB	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pvp	Timer_Killed_By_Player	int	TIMER_KILLED_BY_PLAYER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pvp	Timer_Region_Changed	int	TIMER_REGION_CHANGED	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pvp	Timer_Game_Entered	int	TIMER_GAME_ENTERED	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pvp	Timer_PvP_Teleport	int	TIMER_PVP_TELEPORT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pvp	Relic_Return_Time	int	RELIC_RETURN_TIME	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pvp	allow_all_realms_df	bool	ALLOW_ALL_REALMS_DF	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pvp	allow_bps_in_bgs	bool	ALLOW_BPS_IN_BGS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pvp	bg_zones_open	bool	BG_ZONES_OPENED	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pvp	bg_zones_closed_message	string	BG_ZONES_CLOSED_MESSAGE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pvp	relic_players_required_on_pad	int	RELIC_PLAYERS_REQUIRED_ON_PAD	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pvp	enable_minotaur_relics	bool	ENABLE_MINOTAUR_RELICS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pvp	enable_warmapmgr	bool	ENABLE_WARMAPMGR	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pvp	pvp_death_con_loss	bool	PVP_DEATH_CON_LOSS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	keep_guard_los_check_time	int	KEEP_GUARD_LOS_CHECK_TIME	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	claim_num	int	CLAIM_NUM	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	use_keep_balancing	bool	USE_KEEP_BALANCING	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	use_live_keep_bonuses	bool	USE_LIVE_KEEP_BONUSES	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	use_supply_chain	bool	USE_SUPPLY_CHAIN	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	load_hookpoints	bool	LOAD_HOOKPOINTS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	load_keeps	bool	LOAD_KEEPS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	starting_keep_level	int	STARTING_KEEP_LEVEL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	starting_keep_claim_level	int	STARTING_KEEP_CLAIM_LEVEL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	max_keep_level	int	MAX_KEEP_LEVEL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	enable_keep_upgrade_timer	bool	ENABLE_KEEP_UPGRADE_TIMER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	set_structures_toughness	int	SET_STRUCTURES_TOUGHNESS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	set_keep_door_toughness	int	SET_KEEP_DOOR_TOUGHNESS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	set_tower_door_toughness	int	SET_TOWER_DOOR_TOUGHNESS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	structures_allowpetattack	bool	STRUCTURES_ALLOWPETATTACK	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	doors_allowpetattack	bool	DOORS_ALLOWPETATTACK	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	tower_rp_claim_multiplier	int	TOWER_RP_CLAIM_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	keep_rp_claim_multiplier	int	KEEP_RP_CLAIM_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	log_keep_captures	bool	LOG_KEEP_CAPTURES	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	keep_rp_base	int	KEEP_RP_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	tower_rp_base	int	TOWER_RP_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	lord_rp_worth_seconds	int	LORD_RP_WORTH_SECONDS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	keep_rp_multiplier	int	KEEP_RP_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	tower_rp_multiplier	int	TOWER_RP_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	upgrade_multiplier	int	UPGRADE_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	keep_balance_multiplier	double	KEEP_BALANCE_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	tower_balance_multiplier	double	TOWER_BALANCE_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	balance_towers_separate	bool	BALANCE_TOWERS_SEPARATE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	keep_guard_level_multiplier	double	KEEP_GUARD_LEVEL_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	pet_damage_multiplier	double	PET_DAMAGE_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	pet_spam_damage_multiplier	double	PET_SPAM_DAMAGE_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	tower_guard_level_multiplier	double	TOWER_GUARD_LEVEL_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	use_new_keeps	int	USE_NEW_KEEPS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	autoequip_guards_loaded_from_db	bool	AUTOEQUIP_GUARDS_LOADED_FROM_DB	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	automodel_guards_loaded_from_db	bool	AUTOMODEL_GUARDS_LOADED_FROM_DB	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	pvp_unclaimed_keeps_enemy	bool	PVP_UNCLAIMED_KEEPS_ENEMY	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	teleport_login_near_enemy_keep	bool	TELEPORT_LOGIN_NEAR_ENEMY_KEEP	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	teleport_login_bg_level_exceeded	bool	TELEPORT_LOGIN_BG_LEVEL_EXCEEDED	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	allow_tower_climb	bool	ALLOW_TOWER_CLIMB	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	keep_heal_threshold	int	KEEP_HEAL_THRESHOLD	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	guard_autoset_str_base	short	GUARD_AUTOSET_STR_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	guard_autoset_str_multiplier	double	GUARD_AUTOSET_STR_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	guard_autoset_con_base	short	GUARD_AUTOSET_CON_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	guard_autoset_con_multiplier	double	GUARD_AUTOSET_CON_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	guard_autoset_qui_base	short	GUARD_AUTOSET_QUI_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	guard_autoset_qui_multiplier	double	GUARD_AUTOSET_QUI_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	guard_autoset_dex_base	short	GUARD_AUTOSET_DEX_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	guard_autoset_dex_multiplier	double	GUARD_AUTOSET_DEX_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	guard_autoset_int_base	short	GUARD_AUTOSET_INT_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	guard_autoset_int_multiplier	double	GUARD_AUTOSET_INT_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	lord_autoset_str_base	short	LORD_AUTOSET_STR_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	lord_autoset_str_multiplier	double	LORD_AUTOSET_STR_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	lord_autoset_con_base	short	LORD_AUTOSET_CON_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	lord_autoset_con_multiplier	double	LORD_AUTOSET_CON_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	lord_autoset_qui_base	short	LORD_AUTOSET_QUI_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	lord_autoset_qui_multiplier	double	LORD_AUTOSET_QUI_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	lord_autoset_dex_base	short	LORD_AUTOSET_DEX_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	lord_autoset_dex_multiplier	double	LORD_AUTOSET_DEX_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	lord_autoset_int_base	short	LORD_AUTOSET_INT_BASE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	lord_autoset_int_multiplier	double	LORD_AUTOSET_INT_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	guard_2h_bonus_damage	bool	GUARD_2H_BONUS_DAMAGE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	guard_respawn	int	GUARD_RESPAWN	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	keeps	guard_respawn_variance	int	GUARD_RESPAWN_VARIANCE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	currency_exchange_allow	bool	CURRENCY_EXCHANGE_ALLOW	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	currency_exchange_values	string	CURRENCY_EXCHANGE_VALUES	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	bp_exchange_allow	bool	BP_EXCHANGE_ALLOW	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	bp_exchange_values	string	BP_EXCHANGE_VALUES	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	baf_initial_chance	int	BAF_INITIAL_CHANCE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	baf_additional_chance	int	BAF_ADDITIONAL_CHANCE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	baf_mobs_attack_puller	bool	BAF_MOBS_ATTACK_PULLER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	baf_mobs_attack_bg_members	bool	BAF_MOBS_ATTACK_BG_MEMBERS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	baf_mobs_count_bg_members	bool	BAF_MOBS_COUNT_BG_MEMBERS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	missrate_reduction_per_attackers	int	MISSRATE_REDUCTION_PER_ATTACKERS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	spell_hitchance_damage_reduction_multiplier	double	SPELL_HITCHANCE_DAMAGE_REDUCTION_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	artifact_xp_rate	int	ARTIFACT_XP_RATE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	scroll_drop_rate	int	SCROLL_DROP_RATE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	max_camp_bonus	double	MAX_CAMP_BONUS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	atlantis_teleport_plvl	int	ATLANTIS_TELEPORT_PLVL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	adventurewing_time_to_destroy	int	ADVENTUREWING_TIME_TO_DESTROY	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	lootgenerator_aurulite_base_chance	int	LOOTGENERATOR_AURULITE_BASE_CHANCE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	lootgenerator_aurulite_amount_ratio	double	LOOTGENERATOR_AURULITE_AMOUNT_RATIO	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	lootgenerator_aurulite_named_count	double	LOOTGENERATOR_AURULITE_NAMED_COUNT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	lootgenerator_atlanteanglass_base_chance	int	LOOTGENERATOR_ATLANTEANGLASS_BASE_CHANCE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	lootgenerator_atlanteanglass_named_count	double	LOOTGENERATOR_ATLANTEANGLASS_NAMED_COUNT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	lootgenerator_dragonscales_base_chance	int	LOOTGENERATOR_DRAGONSCALES_BASE_CHANCE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	lootgenerator_dragonscales_named_count	int	LOOTGENERATOR_DRAGONSCALES_NAMED_COUNT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	lootgenerator_dreadedseals_starting_level	int	LOOTGENERATOR_DREADEDSEALS_STARTING_LEVEL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	lootgenerator_dreadedseals_drop_chance_per_level	int	LOOTGENERATOR_DREADEDSEALS_DROP_CHANCE_PER_LEVEL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	lootgenerator_dreadedseals_base_chance	int	LOOTGENERATOR_DREADEDSEALS_BASE_CHANCE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	lootgenerator_dreadedseals_named_chance	double	LOOTGENERATOR_DREADEDSEALS_NAMED_CHANCE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	dreadedseals_level_multiplier	string	DREADEDSEALS_LEVEL_MULTIPLIER	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	dreadedseals_bp_values	string	DREADEDSEALS_BP_VALUES	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	dreadedseals_rp_values	string	DREADEDSEALS_RP_VALUES	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	pve_exp_loss_level	byte	PVE_EXP_LOSS_LEVEL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	pve	pve_con_loss_level	byte	PVE_CON_LOSS_LEVEL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	max_num_houses	int	MAX_NUM_HOUSES	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	housing_starting_npctemplate_id	int	HOUSING_STARTING_NPCTEMPLATE_ID	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	max_indoor_house_items	int	MAX_INDOOR_HOUSE_ITEMS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	max_outdoor_house_items	int	MAX_OUTDOOR_HOUSE_ITEMS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	indoor_items_depend_on_size	bool	INDOOR_ITEMS_DEPEND_ON_SIZE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	housing_rent_cottage	long	HOUSING_RENT_COTTAGE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	housing_rent_house	long	HOUSING_RENT_HOUSE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	housing_rent_villa	long	HOUSING_RENT_VILLA	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	housing_rent_mansion	long	HOUSING_RENT_MANSION	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	housing_lot_price_start	long	HOUSING_LOT_PRICE_START	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	housing_lot_price_per_hour	long	HOUSING_LOT_PRICE_PER_HOUR	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	housing_lot_price_minimum	long	HOUSING_LOT_PRICE_MINIMUM	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	rent_due_days	int	RENT_DUE_DAYS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	rent_check_interval	int	RENT_CHECK_INTERVAL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	rent_lockbox_payments	int	RENT_LOCKBOX_PAYMENTS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	rent_bounty_point_to_gold	long	RENT_BOUNTY_POINT_TO_GOLD	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	consignment_use_bp	bool	CONSIGNMENT_USE_BP	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	market_enabled	bool	MARKET_ENABLED	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	market_enable	bool	MARKET_ENABLE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	market_enable_log	bool	MARKET_ENABLE_LOG	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	market_fee_percent	int	MARKET_FEE_PERCENT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	housing	market_search_limit	int	MARKET_SEARCH_LIMIT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	classes	allow_train_anywhere	bool	ALLOW_TRAIN_ANYWHERE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	classes	allow_vault_command	bool	ALLOW_VAULT_COMMAND	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	classes	disabled_classes	string	DISABLED_CLASSES	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	classes	disabled_races	string	DISABLED_RACES	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	classes	freelevel_days_albion	int	FREELEVEL_DAYS_ALBION	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	classes	freelevel_days_midgard	int	FREELEVEL_DAYS_MIDGARD	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	classes	freelevel_days_hibernia	int	FREELEVEL_DAYS_HIBERNIA	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	classes	buff_range	int	BUFF_RANGE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	classes	allow_cata_slash_level	bool	ALLOW_CATA_SLASH_LEVEL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	classes	turret_player_cap_count	int	TURRET_PLAYER_CAP_COUNT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	classes	turret_area_cap_count	int	TURRET_AREA_CAP_COUNT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	classes	turret_area_cap_radius	int	TURRET_AREA_CAP_RADIUS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	classes	theurgist_pet_cap	int	THEURGIST_PET_CAP	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	classes	allow_cross_realm_items	bool	ALLOW_CROSS_REALM_ITEMS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	classes	slash_level_target	int	SLASH_LEVEL_TARGET	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	classes	slash_level_requirement	int	SLASH_LEVEL_REQUIREMENT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	classes	allow_old_archery	bool	ALLOW_OLD_ARCHERY	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	classes	ress_sickness_level	byte	RESS_SICKNESS_LEVEL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	spells	spell_interrupt_duration	int	SPELL_INTERRUPT_DURATION	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	spells	spell_interrupt_recast	int	SPELL_INTERRUPT_RECAST	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	spells	spell_interrupt_again	int	SPELL_INTERRUPT_AGAIN	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	spells	spell_interrupt_maxstagelength	int	SPELL_INTERRUPT_MAXSTAGELENGTH	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	spells	spell_interrupt_max_intermediate_stagelength	int	SPELL_INTERRUPT_MAX_INTERMEDIATE_STAGELENGTH	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	spells	spell_charm_named_check	int	SPELL_CHARM_NAMED_CHECK	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	guild	alliance_max	int	ALLIANCE_MAX	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	guild	guild_num	int	GUILD_NUM	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	guild	new_guild_dues	bool	NEW_GUILD_DUES	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	guild	allow_cross_realm_guilds	bool	ALLOW_CROSS_REALM_GUILDS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	guild	guilds_claim_limit	int	GUILDS_CLAIM_LIMIT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	guild	guild_buff_crafting	ushort	GUILD_BUFF_CRAFTING	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	guild	guild_buff_xp	ushort	GUILD_BUFF_XP	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	guild	guild_buff_rp	ushort	GUILD_BUFF_RP	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	guild	guild_buff_bp	ushort	GUILD_BUFF_BP	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	guild	guild_buff_artifact_xp	ushort	GUILD_BUFF_ARTIFACT_XP	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	guild	guild_buff_masterlevel_xp	ushort	GUILD_BUFF_MASTERLEVEL_XP	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	guild	guild_merit_on_dragon_kill	ushort	GUILD_MERIT_ON_DRAGON_KILL	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	guild	guild_banner_lost_time	ushort	GUILD_BANNER_LOST_TIME	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	craft	crafting_adjust_product_price	bool	CRAFTING_ADJUST_PRODUCT_PRICE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	craft	crafting_secondary_sellback_percent	double	CRAFTING_SECONDARYCRAFT_SELLBACK_PERCENT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	craft	crafting_sellback_percent	int	CRAFTING_SELLBACK_PERCENT	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	craft	crafting_speed	double	CRAFTING_SPEED	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	craft	capital_city_crafting_skill_gain_bonus	int	CAPITAL_CITY_CRAFTING_SKILL_GAIN_BONUS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	craft	capital_city_crafting_speed_bonus	double	CAPITAL_CITY_CRAFTING_SPEED_BONUS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	craft	allow_craft_norealm_items	bool	ALLOW_CRAFT_NOREALM_ITEMS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	craft	crafting_max_skills	bool	CRAFTING_MAX_SKILLS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	salvage	use_salvage_per_realm	bool	USE_SALVAGE_PER_REALM	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	salvage	use_new_salvage	bool	USE_NEW_SALVAGE	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	account	allow_auto_account_creation	bool	ALLOW_AUTO_ACCOUNT_CREATION	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	account	time_between_account_creation	int	TIME_BETWEEN_ACCOUNT_CREATION	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	account	time_between_account_creation_sameip	int	TIME_BETWEEN_ACCOUNT_CREATION_SAMEIP	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	account	total_accounts_allowed_sameip	int	TOTAL_ACCOUNTS_ALLOWED_SAMEIP	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+db_property	account	backup_deleted_characters	bool	BACKUP_DELETED_CHARACTERS	GameServer/serverproperty/ServerProperties.cs	declaration; effective values and live mutability unverified
+command_attribute	commands/admincommands	&account	Admin		GameServer/commands/admincommands/Account.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/admincommands	&benchmark	Admin		GameServer/commands/admincommands/BenchmarkCommand.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/admincommands	&freeze	Admin		GameServer/commands/admincommands/Freeze.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/admincommands	&refresh	Admin		GameServer/commands/admincommands/RefreshCommand.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/admincommands	&Reload	Admin		GameServer/commands/admincommands/Reload.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/admincommands	&shutdown	Admin		GameServer/commands/admincommands/Shutdown.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/admincommands	&code	Admin		GameServer/commands/admincommands/code.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/admincommands	&plvl	Admin		GameServer/commands/admincommands/plvl.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/admincommands	&serverproperties	Admin		GameServer/commands/admincommands/serverproperties.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&addhookpoint	GM		GameServer/commands/gmcommands/AddHookPoint.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&announce	GM		GameServer/commands/gmcommands/Announce.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&ban	GM		GameServer/commands/gmcommands/Ban.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&clientlist	GM		GameServer/commands/gmcommands/ClientList.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&faction	GM		GameServer/commands/gmcommands/Faction.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&GMinfo	GM		GameServer/commands/gmcommands/GMinfo.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&instance	GM		GameServer/commands/gmcommands/Instance.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&keepcomponent	GM		GameServer/commands/gmcommands/KeepComponent.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&minorelic	GM		GameServer/commands/gmcommands/Minorelic.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&player	GM		GameServer/commands/gmcommands/Player.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&removehouse	GM		GameServer/commands/gmcommands/Removehouse.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&ServerReboot	GM		GameServer/commands/gmcommands/ServerReboot.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&team | &te	GM		GameServer/commands/gmcommands/Team.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&teleport	GM		GameServer/commands/gmcommands/Teleport.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&addbind	GM		GameServer/commands/gmcommands/addbind.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&area	GM		GameServer/commands/gmcommands/area.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&blink	GM		GameServer/commands/gmcommands/blink.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&cast	GM		GameServer/commands/gmcommands/cast.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&crafting	GM		GameServer/commands/gmcommands/crafting.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&debug	GM		GameServer/commands/gmcommands/debug.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	]jump	GM		GameServer/commands/gmcommands/debugjump.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&door	GM		GameServer/commands/gmcommands/door.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&gmappeal | &gmhelp	GM		GameServer/commands/gmcommands/gmappeal.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&gmrelic	GM		GameServer/commands/gmcommands/gmrelic.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&gmrelicpad	GM		GameServer/commands/gmcommands/gmrelicpad.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&gmstealth	GM		GameServer/commands/gmcommands/gmstealth.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&harm	GM		GameServer/commands/gmcommands/harm.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&heal	GM		GameServer/commands/gmcommands/heal.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&item	GM		GameServer/commands/gmcommands/item.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&jump	GM		GameServer/commands/gmcommands/jump.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&keep	GM		GameServer/commands/gmcommands/keep.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&keepguard	GM		GameServer/commands/gmcommands/keepguard.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&kick | &k	GM		GameServer/commands/gmcommands/kick.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&merchant	GM		GameServer/commands/gmcommands/merchant.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&mob	GM		GameServer/commands/gmcommands/mob.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&morph	GM		GameServer/commands/gmcommands/morph.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&mountgm	GM		GameServer/commands/gmcommands/mountgm.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&mute	GM		GameServer/commands/gmcommands/mute.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&npc	GM		GameServer/commands/gmcommands/npc.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&object	GM		GameServer/commands/gmcommands/object.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&path	GM		GameServer/commands/gmcommands/path.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&resetability	GM		GameServer/commands/gmcommands/resetability.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&siegeweapon	GM		GameServer/commands/gmcommands/siegeweapon.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&speed	GM		GameServer/commands/gmcommands/speed.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&titlegm	GM		GameServer/commands/gmcommands/titlegm.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&translate	GM		GameServer/commands/gmcommands/translate.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&walk	GM		GameServer/commands/gmcommands/walk.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&stop	GM		GameServer/commands/gmcommands/walk.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&weather	GM		GameServer/commands/gmcommands/weather.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/gmcommands	&zone	GM		GameServer/commands/gmcommands/zone.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&boat | &boatcommand	Player		GameServer/commands/playercommands/Boat.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&formation	Player		GameServer/commands/playercommands/Formation.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&groundassist	Player		GameServer/commands/playercommands/GroundAssist.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&lfg	Player		GameServer/commands/playercommands/LFG.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&search	Player		GameServer/commands/playercommands/QuestCommands.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&repair	Player		GameServer/commands/playercommands/Repair.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&viewreports	Player		GameServer/commands/playercommands/ViewReports.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&advice	Player		GameServer/commands/playercommands/advice.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&advisor	Player		GameServer/commands/playercommands/advisor.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&afk	Player		GameServer/commands/playercommands/afk.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&appeal	Player		GameServer/commands/playercommands/appeal.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&reportbug	Player		GameServer/commands/playercommands/appeal.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&reportharass	Player		GameServer/commands/playercommands/appeal.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&reporttos	Player		GameServer/commands/playercommands/appeal.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&reportstuck	Player		GameServer/commands/playercommands/appeal.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&appea	Player		GameServer/commands/playercommands/appeal.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&assist	Player		GameServer/commands/playercommands/assist.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&autoloot	Player		GameServer/commands/playercommands/autoloot.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&autosplit	Player		GameServer/commands/playercommands/autosplit.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&battlechat | &bc	Player		GameServer/commands/playercommands/battlegroup.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&battlegroup | &bg	Player		GameServer/commands/playercommands/battlegroup.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&bind	Player		GameServer/commands/playercommands/bind.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&boot	Player		GameServer/commands/playercommands/boot.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&bountyrent	Player		GameServer/commands/playercommands/bountyrent.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&broadcast | &b	Player		GameServer/commands/playercommands/broadcast.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&cancelstyle	Player		GameServer/commands/playercommands/cancelstyle.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&chat | &c	Player		GameServer/commands/playercommands/chatgroup.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&chatgroup | &cg	Player		GameServer/commands/playercommands/chatgroup.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&checkappeal	Player		GameServer/commands/playercommands/checkappeal.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&cloak	Player		GameServer/commands/playercommands/cloak.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&cmdhelp	Player		GameServer/commands/playercommands/cmdhelp.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&deal	Player		GameServer/commands/playercommands/deal.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&disband	Player		GameServer/commands/playercommands/disband.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&discard	Player		GameServer/commands/playercommands/discard.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&dismount	Player		GameServer/commands/playercommands/dismount.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&dropmr	Player		GameServer/commands/playercommands/dropmr.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&duel	Player		GameServer/commands/playercommands/duel.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&email	Player		GameServer/commands/playercommands/email.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&emote | &em | &e	Player		GameServer/commands/playercommands/emote.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&bang	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&beckon	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&beg	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&blush	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&bow	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&charge	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&cheer	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&clap	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&cry	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&curtsey	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&dance	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&dismiss	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&flex	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&hug	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&induct	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&kiss	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&laugh	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&military	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&no	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&point	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&ponder	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&present	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&raise	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&rude	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&salute	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&shrug	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&slap	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&slit	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&surrender	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&taunt	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&victory	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&wave	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&yes	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&sweat	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&stagger	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&yawn	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&doh	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&confuse	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&shiver	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&rofl	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&mememe	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&worship	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&drink	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&angry	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&lookfar	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&smile	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&stench	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&howl	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&diabolical	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&brandish	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&startled	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&talk	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&monty	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&loco	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&cower	Player		GameServer/commands/playercommands/emotes.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&facegloc	Player		GameServer/commands/playercommands/facegloc.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&faceloc	Player		GameServer/commands/playercommands/faceloc.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&filter	Player		GameServer/commands/playercommands/filter.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&freelevel	Player		GameServer/commands/playercommands/freelevel.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&friend	Player		GameServer/commands/playercommands/friend.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&gloc	Player		GameServer/commands/playercommands/gloc.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&group | &g	Player		GameServer/commands/playercommands/group.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&gtrange	Player		GameServer/commands/playercommands/gtrange.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&gc | &guildcommand	Player		GameServer/commands/playercommands/guild.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&gu | &guild	Player		GameServer/commands/playercommands/guildchat.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&o | &osend	Player		GameServer/commands/playercommands/guildchat.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&as | &asend	Player		GameServer/commands/playercommands/guildchat.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&held	Player		GameServer/commands/playercommands/held.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&helm	Player		GameServer/commands/playercommands/helm.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&hood	Player		GameServer/commands/playercommands/hood.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&horse	Player		GameServer/commands/playercommands/horse.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&house	Player		GameServer/commands/playercommands/house.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&houseface	Player		GameServer/commands/playercommands/houseface.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&housefriend	Player		GameServer/commands/playercommands/housefriend.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&housepoints	Player		GameServer/commands/playercommands/housepoints.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&ignore	Player		GameServer/commands/playercommands/ignore.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&invite	Player		GameServer/commands/playercommands/invite.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&knock	Player		GameServer/commands/playercommands/knock.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&language	Player		GameServer/commands/playercommands/language.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&lastname	Player		GameServer/commands/playercommands/lastname.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&level	Player		GameServer/commands/playercommands/level.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&makeleader	Player		GameServer/commands/playercommands/makeleader.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&namemount	Player		GameServer/commands/playercommands/namemount.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&news	Player		GameServer/commands/playercommands/news.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&nohelp	Player		GameServer/commands/playercommands/nohelp.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&Noqueue	Player		GameServer/commands/playercommands/noqueue.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&password	Player		GameServer/commands/playercommands/password.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&played	Player		GameServer/commands/playercommands/played.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&pray	Player		GameServer/commands/playercommands/pray.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&quest | &quests	Player		GameServer/commands/playercommands/quest.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&quit | &q	Player		GameServer/commands/playercommands/quit.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&random	Player		GameServer/commands/playercommands/random.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&range	Player		GameServer/commands/playercommands/range.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&realm	Player		GameServer/commands/playercommands/realm.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&rearrange	Player		GameServer/commands/playercommands/rearrange.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&region | &reg	Player		GameServer/commands/playercommands/region.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&release | &rel	Player		GameServer/commands/playercommands/release.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&relics | &relic	Player		GameServer/commands/playercommands/relic.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&report	Player		GameServer/commands/playercommands/report.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&respec	Player		GameServer/commands/playercommands/respec.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&roleplay	Player		GameServer/commands/playercommands/roleplay.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&roll	Player		GameServer/commands/playercommands/roll.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&rp	Player		GameServer/commands/playercommands/rp.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&safety	Player		GameServer/commands/playercommands/safety.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&salvage	Player		GameServer/commands/playercommands/salvage.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&say | &s	Player		GameServer/commands/playercommands/say.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&sell	Player		GameServer/commands/playercommands/sell.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&send | &tell | &t	Player		GameServer/commands/playercommands/send.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&settitle	Player		GameServer/commands/playercommands/settitle.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&setwho	Player		GameServer/commands/playercommands/setwho.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&show	Player		GameServer/commands/playercommands/show.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&shuffle	Player		GameServer/commands/playercommands/shuffle.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&spacing	Player		GameServer/commands/playercommands/spacing.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&sprint	Player		GameServer/commands/playercommands/sprint.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&stand	Player		GameServer/commands/playercommands/stand.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&sit | &rest	Player		GameServer/commands/playercommands/stand.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&stats	Player		GameServer/commands/playercommands/stats.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&statsanon	Player		GameServer/commands/playercommands/statsanon.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&stuck	Player		GameServer/commands/playercommands/stuck.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&summon	Player		GameServer/commands/playercommands/summon.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&target	Player		GameServer/commands/playercommands/target.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&task	Player		GameServer/commands/playercommands/task.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&time	Player		GameServer/commands/playercommands/time.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&trade	Player		GameServer/commands/playercommands/trade.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&train | &trainline | &trainskill	Player		GameServer/commands/playercommands/train.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&vault	Player		GameServer/commands/playercommands/vault.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&webdisplay	Player		GameServer/commands/playercommands/webdisplay.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&where	Player		GameServer/commands/playercommands/where.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&whisper | &whis	Player		GameServer/commands/playercommands/whisper.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&who	Player		GameServer/commands/playercommands/who.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&xp	Player		GameServer/commands/playercommands/xp.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/playercommands	&yell | &y	Player		GameServer/commands/playercommands/yell.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	GameServerScripts/commands	&switch	Player		GameServerScripts/commands/SwitchCommandHandler.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	commands/player	&anonymous	Player		GameServerScripts/commands/player/anonymous.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	GameServerScripts/commands	&serverinfo	Player		GameServerScripts/commands/serverinfo.cs	literal declared names including aliases; registration/runtime authority unverified
+command_attribute	GameServerScripts/commands	&version	Player		GameServerScripts/commands/version.cs	literal declared names including aliases; registration/runtime authority unverified
+db_model	tables	Ability	DataTable	DBAbility	DOLDatabase/Tables/Ability.cs	declaration; not a certified deployed schema
+db_model	tables	Account	DataTable	Account	DOLDatabase/Tables/Account.cs	declaration; not a certified deployed schema
+db_model	tables	AccountXCustomParam	DataTable	AccountXCustomParam	DOLDatabase/Tables/Account.cs	declaration; not a certified deployed schema
+db_model	tables	Appeal	DataTable	DBAppeal	DOLDatabase/Tables/Appeal.cs	declaration; not a certified deployed schema
+db_model	tables	Area	DataTable	DBArea	DOLDatabase/Tables/Area.cs	declaration; not a certified deployed schema
+db_model	tables	Artifact	DataTable	Artifact	DOLDatabase/Tables/Artifact.cs	declaration; not a certified deployed schema
+db_model	tables	ArtifactBonus	DataTable	ArtifactBonus	DOLDatabase/Tables/ArtifactBonus.cs	declaration; not a certified deployed schema
+db_model	tables	ArtifactXItem	DataTable	ArtifactXItem	DOLDatabase/Tables/ArtifactXItem.cs	declaration; not a certified deployed schema
+db_model	tables	AuditEntry	DataTable	AuditEntry	DOLDatabase/Tables/AuditEntry.cs	declaration; not a certified deployed schema
+db_model	tables	Ban	DataTable	DBBannedAccount	DOLDatabase/Tables/Ban.cs	declaration; not a certified deployed schema
+db_model	tables	Battleground	DataTable	Battleground	DOLDatabase/Tables/Battleground.cs	declaration; not a certified deployed schema
+db_model	tables	BindPoint	DataTable	BindPoint	DOLDatabase/Tables/BindPoint.cs	declaration; not a certified deployed schema
+db_model	tables	BugReport	DataTable	BugReport	DOLDatabase/Tables/BugReport.cs	declaration; not a certified deployed schema
+db_model	tables	CharacterXDataQuest	DataTable	CharacterXDataQuest	DOLDatabase/Tables/CharacterXDataQuest.cs	declaration; not a certified deployed schema
+db_model	tables	CharacterXMasterLevel	DataTable	DBCharacterXMasterLevel	DOLDatabase/Tables/CharacterXMasterLevel.cs	declaration; not a certified deployed schema
+db_model	tables	CharacterXOneTimeDrop	DataTable	CharacterXOneTimeDrop	DOLDatabase/Tables/CharacterXOneTimeDrop.cs	declaration; not a certified deployed schema
+db_model	tables	CharacterXRewardQuest	DataTable	CharacterXRewardQuest	DOLDatabase/Tables/CharacterXRewardQuest.cs	declaration; not a certified deployed schema
+db_model	tables	ClassXRealmAbility	DataTable	ClassXRealmAbility	DOLDatabase/Tables/ClassXRealmAbility.cs	declaration; not a certified deployed schema
+db_model	tables	ClassXSpecialization	DataTable	ClassXSpecialization	DOLDatabase/Tables/ClassXSpecialization.cs	declaration; not a certified deployed schema
+db_model	tables	CraftedItem	DataTable	DBCraftedItem	DOLDatabase/Tables/CraftedItem.cs	declaration; not a certified deployed schema
+db_model	tables	CraftedXItem	DataTable	DBCraftedXItem	DOLDatabase/Tables/CraftedXItem.cs	declaration; not a certified deployed schema
+db_model	tables	DataQuest	DataTable	DBDataQuest	DOLDatabase/Tables/DataQuest.cs	declaration; not a certified deployed schema
+db_model	tables	RewardQuest	DataTable	DBRewardQuest	DOLDatabase/Tables/DataQuestRewardQuest.cs	declaration; not a certified deployed schema
+db_model	tables	CharacterClass	DataTable	DBCharacterClass	DOLDatabase/Tables/DBCharacterClass.cs	declaration; not a certified deployed schema
+db_model	tables	DBHouse	DataTable	DBHouse	DOLDatabase/Tables/DBHouse.cs	declaration; not a certified deployed schema
+db_model	tables	DBHouseCharsXPerms	DataTable	DBHouseCharsXPerms	DOLDatabase/Tables/DBHouseCharsXPerms.cs	declaration; not a certified deployed schema
+db_model	tables	DBIndoorItem	DataTable	DBHouseIndoorItem	DOLDatabase/Tables/DBHouseIndoorItem.cs	declaration; not a certified deployed schema
+db_model	tables	DBOutdoorItem	DataTable	DBHouseOutdoorItem	DOLDatabase/Tables/DBHouseOutdoorItem.cs	declaration; not a certified deployed schema
+db_model	tables	DBHousePermissions	DataTable	DBHousePermissions	DOLDatabase/Tables/DBHousePermissions.cs	declaration; not a certified deployed schema
+db_model	tables	DOLCharacters	DataTable	DOLCharacters	DOLDatabase/Tables/DOLCharacters.cs	declaration; not a certified deployed schema
+db_model	tables	DOLCharactersXCustomParam	DataTable	DOLCharactersXCustomParam	DOLDatabase/Tables/DOLCharacters.cs	declaration; not a certified deployed schema
+db_model	tables	DOLCharactersBackup	DataTable	DOLCharactersBackup	DOLDatabase/Tables/DOLCharactersBackup.cs	declaration; not a certified deployed schema
+db_model	tables	DOLCharactersBackupXCustomParam	DataTable	DOLCharactersBackupXCustomParam	DOLDatabase/Tables/DOLCharactersBackup.cs	declaration; not a certified deployed schema
+db_model	tables	Door	DataTable	DBDoor	DOLDatabase/Tables/Door.cs	declaration; not a certified deployed schema
+db_model	tables	DropTemplateXItemTemplate	DataTable	DropTemplateXItemTemplate	DOLDatabase/Tables/DropTemplateXItemTemplate.cs	declaration; not a certified deployed schema
+db_model	tables	Faction	DataTable	DBFaction	DOLDatabase/Tables/Faction.cs	declaration; not a certified deployed schema
+db_model	tables	FactionAggroLevel	DataTable	DBFactionAggroLevel	DOLDatabase/Tables/FactionAggroLevel.cs	declaration; not a certified deployed schema
+db_model	tables	Guild	DataTable	DBGuild	DOLDatabase/Tables/Guild.cs	declaration; not a certified deployed schema
+db_model	tables	GuildAlliance	DataTable	DBAlliance	DOLDatabase/Tables/GuildAlliance.cs	declaration; not a certified deployed schema
+db_model	tables	GuildRank	DataTable	DBRank	DOLDatabase/Tables/GuildRank.cs	declaration; not a certified deployed schema
+db_model	tables	househookpointoffset	DataTable	HouseHookpointOffset	DOLDatabase/Tables/HouseHookpointOffset.cs	declaration; not a certified deployed schema
+db_model	tables	househookpointitem	DataTable	DBHouseHookpointItem	DOLDatabase/Tables/HousepointItem.cs	declaration; not a certified deployed schema
+db_model	tables	HouseConsignmentMerchant	DataTable	HouseConsignmentMerchant	DOLDatabase/Tables/HousingConsignmentMerchant.cs	declaration; not a certified deployed schema
+db_model	tables	InstanceXElement	DataTable	DBInstanceXElement	DOLDatabase/Tables/InstanceXElement.cs	declaration; not a certified deployed schema
+db_model	tables	Inventory	DataTable	InventoryItem	DOLDatabase/Tables/Inventory.cs	declaration; not a certified deployed schema
+db_model	tables	ItemTemplate	DataTable	ItemTemplate	DOLDatabase/Tables/ItemTemplate.cs	declaration; not a certified deployed schema
+db_model	tables	ItemUnique	DataTable	ItemUnique	DOLDatabase/Tables/ItemUnique.cs	declaration; not a certified deployed schema
+db_model	tables	Keep	DataTable	DBKeep	DOLDatabase/Tables/Keep.cs	declaration; not a certified deployed schema
+db_model	tables	KeepCaptureLog	DataTable	KeepCaptureLog	DOLDatabase/Tables/KeepCaptureLog.cs	declaration; not a certified deployed schema
+db_model	tables	KeepComponent	DataTable	DBKeepComponent	DOLDatabase/Tables/KeepComponent.cs	declaration; not a certified deployed schema
+db_model	tables	KeepHookPoint	DataTable	DBKeepHookPoint	DOLDatabase/Tables/KeepHookPoint.cs	declaration; not a certified deployed schema
+db_model	tables	KeepHookPointItem	DataTable	DBKeepHookPointItem	DOLDatabase/Tables/KeepHookPointItem.cs	declaration; not a certified deployed schema
+db_model	tables	KeepPosition	DataTable	DBKeepPosition	DOLDatabase/Tables/KeepPosition.cs	declaration; not a certified deployed schema
+db_model	tables	LanguageArea	DataTable	DBLanguageArea	DOLDatabase/Tables/LanguageArea.cs	declaration; not a certified deployed schema
+db_model_source	tables	LanguageDoor.cs	no matched direct DataTable declaration		DOLDatabase/Tables/LanguageDoor.cs	inheritance/registration not resolved
+db_model	tables	LanguageGameObject	DataTable	DBLanguageGameObject	DOLDatabase/Tables/LanguageGameObject.cs	declaration; not a certified deployed schema
+db_model_source	tables	LanguageItem.cs	no matched direct DataTable declaration		DOLDatabase/Tables/LanguageItem.cs	inheritance/registration not resolved
+db_model	tables	LanguageNPC	DataTable	DBLanguageNPC	DOLDatabase/Tables/LanguageNPC.cs	declaration; not a certified deployed schema
+db_model	tables	LanguageSystem	DataTable	DBLanguageSystem	DOLDatabase/Tables/LanguageSystem.cs	declaration; not a certified deployed schema
+db_model	tables	LanguageZone	DataTable	DBLanguageZone	DOLDatabase/Tables/LanguageZone.cs	declaration; not a certified deployed schema
+db_model	tables	LineXSpell	DataTable	DBLineXSpell	DOLDatabase/Tables/LineXSpell.cs	declaration; not a certified deployed schema
+db_model	tables	LinkedFaction	DataTable	DBLinkedFaction	DOLDatabase/Tables/LinkedFaction.cs	declaration; not a certified deployed schema
+db_model	tables	LootGenerator	DataTable	LootGenerator	DOLDatabase/Tables/LootGenerator.cs	declaration; not a certified deployed schema
+db_model	tables	LootOTD	DataTable	LootOTD	DOLDatabase/Tables/LootOTD.cs	declaration; not a certified deployed schema
+db_model	tables	LootTemplate	DataTable	LootTemplate	DOLDatabase/Tables/LootTemplate.cs	declaration; not a certified deployed schema
+db_model	tables	MerchantItem	DataTable	MerchantItem	DOLDatabase/Tables/MerchantItem.cs	declaration; not a certified deployed schema
+db_model	tables	Minotaurrelic	DataTable	DBMinotaurRelic	DOLDatabase/Tables/MinotaurRelic.cs	declaration; not a certified deployed schema
+db_model	tables	Mob	DataTable	Mob	DOLDatabase/Tables/Mob.cs	declaration; not a certified deployed schema
+db_model	tables	MobDropTemplate	DataTable	MobDropTemplate	DOLDatabase/Tables/MobDropTemplate.cs	declaration; not a certified deployed schema
+db_model	tables	MobXAmbientBehaviour	DataTable	MobXAmbientBehaviour	DOLDatabase/Tables/MobXAmbientBehaviour.cs	declaration; not a certified deployed schema
+db_model	tables	MobXLootTemplate	DataTable	MobXLootTemplate	DOLDatabase/Tables/MobXLootTemplate.cs	declaration; not a certified deployed schema
+db_model	tables	News	DataTable	DBNews	DOLDatabase/Tables/News.cs	declaration; not a certified deployed schema
+db_model	tables	NPCEquipment	DataTable	NPCEquipment	DOLDatabase/Tables/NPCEquipment.cs	declaration; not a certified deployed schema
+db_model	tables	NpcTemplate	DataTable	DBNpcTemplate	DOLDatabase/Tables/NpcTemplate.cs	declaration; not a certified deployed schema
+db_model	tables	Path	DataTable	DBPath	DOLDatabase/Tables/Path.cs	declaration; not a certified deployed schema
+db_model	tables	PathPoints	DataTable	DBPathPoint	DOLDatabase/Tables/PathPoints.cs	declaration; not a certified deployed schema
+db_model	tables	PlayerBoats	DataTable	DBBoat	DOLDatabase/Tables/PlayerBoats.cs	declaration; not a certified deployed schema
+db_model	tables	PlayerXEffect	DataTable	PlayerXEffect	DOLDatabase/Tables/PlayerXEffect.cs	declaration; not a certified deployed schema
+db_model	tables	PvPKillsLog	DataTable	PvPKillsLog	DOLDatabase/Tables/PvPKillsLog.cs	declaration; not a certified deployed schema
+db_model	tables	Quest	DataTable	DBQuest	DOLDatabase/Tables/Quest.cs	declaration; not a certified deployed schema
+db_model	tables	Race	DataTable	Race	DOLDatabase/Tables/Race.cs	declaration; not a certified deployed schema
+db_model	tables	Regions	DataTable	DBRegions	DOLDatabase/Tables/Regions.cs	declaration; not a certified deployed schema
+db_model	tables	Relic	DataTable	DBRelic	DOLDatabase/Tables/Relic.cs	declaration; not a certified deployed schema
+db_model	tables	Salvage	DataTable	DBSalvage	DOLDatabase/Tables/Salvage.cs	declaration; not a certified deployed schema
+db_model	tables	SalvageYield	DataTable	SalvageYield	DOLDatabase/Tables/SalvageYield.cs	declaration; not a certified deployed schema
+db_model	tables	serverproperty_category	DataTable	ServerPropertyCategory	DOLDatabase/Tables/ServerProperty_Category.cs	declaration; not a certified deployed schema
+db_model	tables	ServerProperty	DataTable	ServerProperty	DOLDatabase/Tables/ServerProperty.cs	declaration; not a certified deployed schema
+db_model	tables	serverstats	DataTable	ServerStats	DOLDatabase/Tables/ServerStats.cs	declaration; not a certified deployed schema
+db_model	tables	SinglePermission	DataTable	DBSinglePermission	DOLDatabase/Tables/SinglePermission.cs	declaration; not a certified deployed schema
+db_model	tables	Specialization	DataTable	DBSpecialization	DOLDatabase/Tables/Specialization.cs	declaration; not a certified deployed schema
+db_model	tables	SpecXAbility	DataTable	DBSpecXAbility	DOLDatabase/Tables/SpecXAbility.cs	declaration; not a certified deployed schema
+db_model	tables	Spell	DataTable	DBSpell	DOLDatabase/Tables/Spell.cs	declaration; not a certified deployed schema
+db_model	tables	SpellXCustomValues	DataTable	DBSpellXCustomValues	DOLDatabase/Tables/Spell.cs	declaration; not a certified deployed schema
+db_model	tables	SpellLine	DataTable	DBSpellLine	DOLDatabase/Tables/SpellLine.cs	declaration; not a certified deployed schema
+db_model	tables	Style	DataTable	DBStyle	DOLDatabase/Tables/Style.cs	declaration; not a certified deployed schema
+db_model	tables	StyleXSpell	DataTable	DBStyleXSpell	DOLDatabase/Tables/StyleXSpell.cs	declaration; not a certified deployed schema
+db_model	tables	Task	DataTable	DBTask	DOLDatabase/Tables/Task.cs	declaration; not a certified deployed schema
+db_model	tables	Teleport	DataTable	Teleport	DOLDatabase/Tables/Teleport.cs	declaration; not a certified deployed schema
+db_model	tables	WorldObject	DataTable	WorldObject	DOLDatabase/Tables/WorldObject.cs	declaration; not a certified deployed schema
+db_model	tables	ZonePoint	DataTable	ZonePoint	DOLDatabase/Tables/ZonePoint.cs	declaration; not a certified deployed schema
+db_model	tables	Zones	DataTable	Zones	DOLDatabase/Tables/Zones.cs	declaration; not a certified deployed schema
+xml_config	Server	IP	read+write		DOLBase/Config/BaseServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	Port	read+write		DOLBase/Config/BaseServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	RegionIP	read+write		DOLBase/Config/BaseServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	RegionPort	read+write		DOLBase/Config/BaseServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	UdpIP	read+write		DOLBase/Config/BaseServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	UdpPort	read+write		DOLBase/Config/BaseServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	EnableUPnP	read+write		DOLBase/Config/BaseServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	DetectRegionIP	read+write		DOLBase/Config/BaseServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	LogConfigFile	read+write		GameServer/GameServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	ScriptCompilationTarget	read+write		GameServer/GameServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	ScriptAssemblies	read+write		GameServer/GameServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	EnableCompilation	read+write		GameServer/GameServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	AutoAccountCreation	read+write		GameServer/GameServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	GameType	read+write		GameServer/GameServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	ServerName	read+write		GameServer/GameServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	ServerNameShort	read+write		GameServer/GameServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	CheatLoggerName	read+write		GameServer/GameServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	GMActionLoggerName	read+write		GameServer/GameServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	InvalidNamesFile	read+write		GameServer/GameServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	DBType	read+write		GameServer/GameServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	DBConnectionString	read+write		GameServer/GameServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	DBAutosave	read+write		GameServer/GameServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	DBAutosaveInterval	read+write		GameServer/GameServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	MaxClientCount	read		GameServer/GameServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	CpuCount	read		GameServer/GameServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	CpuUse	read+write		GameServer/GameServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	UDPOutIP	read+write		GameServer/GameServerConfiguration.cs	literal active reader/writer; not effective values
+xml_config	Server	UDPOutPort	read+write		GameServer/GameServerConfiguration.cs	literal active reader/writer; not effective values
