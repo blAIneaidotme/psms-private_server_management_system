@@ -1,0 +1,663 @@
+profile	kind	identifier	flags_or_authority_lead	source_member	source_path	source_line_lead	note
+1fx/1fxmod	sample_config_key	Owner	seta		trunk/Config.cfg	1	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	Clan	seta		trunk/Config.cfg	7	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	ClanURL	seta		trunk/Config.cfg	8	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	HostedBy	seta		trunk/Config.cfg	9	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	sv_hostname	seta		trunk/Config.cfg	10	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	rconpassword	seta		trunk/Config.cfg	14	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	sv_maxclients	seta		trunk/Config.cfg	15	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	sv_allowAnonymous	seta		trunk/Config.cfg	16	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	sv_allowDownload	seta		trunk/Config.cfg	17	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_password	seta		trunk/Config.cfg	18	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_maxIPConnections	seta		trunk/Config.cfg	19	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	scorelimit	seta		trunk/Config.cfg	20	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	timelimit	seta		trunk/Config.cfg	22	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_friendlyFire	seta		trunk/Config.cfg	23	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_respawnInterval	seta		trunk/Config.cfg	24	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_respawnInvulnerability	seta		trunk/Config.cfg	25	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_followEnemy	seta		trunk/Config.cfg	26	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_timeouttospec	seta		trunk/Config.cfg	27	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_instaGib	seta		trunk/Config.cfg	28	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_publicIPs	seta		trunk/Config.cfg	29	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_preferSubnets	seta		trunk/Config.cfg	30	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_allowVote	seta		trunk/Config.cfg	31	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_callvote	seta		trunk/Config.cfg	33	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_voteDuration	seta		trunk/Config.cfg	34	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_failedVoteDelay	seta		trunk/Config.cfg	35	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_gravity	seta		trunk/Config.cfg	36	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_speed	seta		trunk/Config.cfg	38	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_roundtimelimit	seta		trunk/Config.cfg	39	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_allowThirdPerson	seta		trunk/Config.cfg	40	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_gametype	seta		trunk/Config.cfg	41	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	dmflags	seta		trunk/Config.cfg	42	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_pickupsDisbled	seta		trunk/Config.cfg	43	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_caserun	seta		trunk/Config.cfg	44	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	availableWeapons	seta		trunk/Config.cfg	45	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	hideSeek_Weapons	seta		trunk/Config.cfg	47	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	hideSeek_Nades	seta		trunk/Config.cfg	70	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	hideSeek_Extra	seta		trunk/Config.cfg	75	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_RpgStyle	seta		trunk/Config.cfg	81	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	hideSeek_roundstartdelay	seta		trunk/Config.cfg	89	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	hideseek_ExtendedRoundStats	seta		trunk/Config.cfg	90	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_weaponModFlags	seta		trunk/Config.cfg	91	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_enableTeamCmds	seta		trunk/Config.cfg	93	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_aliasCheck	seta		trunk/Config.cfg	99	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_aliasCount	seta		trunk/Config.cfg	104	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_noHighFps	seta		trunk/Config.cfg	108	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_useNoLower	seta		trunk/Config.cfg	110	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_useNoRoof	seta		trunk/Config.cfg	112	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_useNoMiddle	seta		trunk/Config.cfg	113	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_useNoWhole	seta		trunk/Config.cfg	114	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_autoEvenTeams	seta		trunk/Config.cfg	115	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_checkCountry	seta		trunk/Config.cfg	117	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_disableNades	seta		trunk/Config.cfg	118	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_dropLocationMessage	seta		trunk/Config.cfg	119	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_twist	seta		trunk/Config.cfg	120	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_plant	seta		trunk/Config.cfg	129	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_pop	seta		trunk/Config.cfg	130	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_burn	seta		trunk/Config.cfg	131	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_mute	seta		trunk/Config.cfg	132	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_strip	seta		trunk/Config.cfg	133	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_eventeams	seta		trunk/Config.cfg	134	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_runover	seta		trunk/Config.cfg	135	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_kick	seta		trunk/Config.cfg	136	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_flash	seta		trunk/Config.cfg	137	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_uppercut	seta		trunk/Config.cfg	138	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_addbadmin	seta		trunk/Config.cfg	139	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_swapteams	seta		trunk/Config.cfg	140	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_lock	seta		trunk/Config.cfg	141	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_broadcast	seta		trunk/Config.cfg	142	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_forcevote	seta		trunk/Config.cfg	143	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_pause	seta		trunk/Config.cfg	144	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_shuffleteams	seta		trunk/Config.cfg	145	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_clanvsall	seta		trunk/Config.cfg	146	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_forceteam	seta		trunk/Config.cfg	147	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_addadmin	seta		trunk/Config.cfg	148	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_ban	seta		trunk/Config.cfg	149	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_removeadmin	seta		trunk/Config.cfg	150	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_respawn	seta		trunk/Config.cfg	151	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_mapswitch	seta		trunk/Config.cfg	152	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_nosection	seta		trunk/Config.cfg	153	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_nades	seta		trunk/Config.cfg	154	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_sl	seta		trunk/Config.cfg	155	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_tl	seta		trunk/Config.cfg	156	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_ri	seta		trunk/Config.cfg	157	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_damage	seta		trunk/Config.cfg	158	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_gr	seta		trunk/Config.cfg	159	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_clan	seta		trunk/Config.cfg	160	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_cm	seta		trunk/Config.cfg	161	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_3rd	seta		trunk/Config.cfg	162	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_adminlist	seta		trunk/Config.cfg	163	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_adminremove	seta		trunk/Config.cfg	164	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_ff	seta		trunk/Config.cfg	165	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_rename	seta		trunk/Config.cfg	166	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_subnetban	seta		trunk/Config.cfg	167	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_addsadmin	seta		trunk/Config.cfg	168	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_adminSpec	seta		trunk/Config.cfg	169	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_enableCustomCommands	seta		trunk/Config.cfg	171	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_shortCommandStyle	seta		trunk/Config.cfg	172	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_passwordAdmins	seta		trunk/Config.cfg	173	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_colors	seta		trunk/Config.cfg	175	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_badminprefix	seta		trunk/Config.cfg	179	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_adminprefix	seta		trunk/Config.cfg	181	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_sadminprefix	seta		trunk/Config.cfg	182	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_rconprefix	seta		trunk/Config.cfg	183	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_acprefix	seta		trunk/Config.cfg	184	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_scprefix	seta		trunk/Config.cfg	185	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_caprefix	seta		trunk/Config.cfg	186	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_ccprefix	seta		trunk/Config.cfg	187	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_ctprefix	seta		trunk/Config.cfg	188	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_starprefix	seta		trunk/Config.cfg	189	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_specteamprefix	seta		trunk/Config.cfg	190	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_redteamprefix	seta		trunk/Config.cfg	191	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_blueteamprefix	seta		trunk/Config.cfg	193	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_hiderteamprefix	seta		trunk/Config.cfg	194	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_seekerteamprefix	seta		trunk/Config.cfg	196	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_humanteamprefix	seta		trunk/Config.cfg	197	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_zombieteamprefix	seta		trunk/Config.cfg	199	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_motd1	seta		trunk/Config.cfg	200	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_motd2	seta		trunk/Config.cfg	204	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_motd3	seta		trunk/Config.cfg	205	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_motd4	seta		trunk/Config.cfg	206	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_motd5	seta		trunk/Config.cfg	207	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_motd6	seta		trunk/Config.cfg	208	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_enableServerMsgs	seta		trunk/Config.cfg	209	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_enableTips	seta		trunk/Config.cfg	211	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_msgInterval	seta		trunk/Config.cfg	212	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_msgDelay	seta		trunk/Config.cfg	213	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_message1	seta		trunk/Config.cfg	214	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_message2	seta		trunk/Config.cfg	215	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_message3	seta		trunk/Config.cfg	216	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_message4	seta		trunk/Config.cfg	217	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_message5	seta		trunk/Config.cfg	218	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_matchLockSpec	seta		trunk/Config.cfg	219	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_matchRounds	seta		trunk/Config.cfg	223	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_matchSwapTeams	seta		trunk/Config.cfg	224	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_matchTimeLimit	seta		trunk/Config.cfg	225	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_matchScoreLimit	seta		trunk/Config.cfg	226	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_matchDisableEvents	seta		trunk/Config.cfg	227	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_customCommandsFile	seta		trunk/Config.cfg	228	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_tipsFile	seta		trunk/Config.cfg	234	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_customWeaponFile	seta		trunk/Config.cfg	235	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_logSpecialChat	seta		trunk/Config.cfg	236	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_logExtra	seta		trunk/Config.cfg	240	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_specialChatSound	seta		trunk/Config.cfg	241	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_DoSPatch	set		trunk/Config.cfg	242	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	Owner	seta		trunk/AllCmds.cfg	1	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	Clan	seta		trunk/AllCmds.cfg	7	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	ClanURL	seta		trunk/AllCmds.cfg	8	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	HostedBy	seta		trunk/AllCmds.cfg	9	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	sv_maxPing	seta		trunk/AllCmds.cfg	11	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	sv_minPing	seta		trunk/AllCmds.cfg	15	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_doWarmup	seta		trunk/AllCmds.cfg	16	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_warmup	seta		trunk/AllCmds.cfg	17	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_maxIPConnections	seta		trunk/AllCmds.cfg	18	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	sv_hostname	seta		trunk/AllCmds.cfg	19	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	rconpassword	seta		trunk/AllCmds.cfg	21	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	sv_maxclients	seta		trunk/AllCmds.cfg	22	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_maxGameClients	seta		trunk/AllCmds.cfg	23	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	sv_privateClients	seta		trunk/AllCmds.cfg	24	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	sv_privatePassword	seta		trunk/AllCmds.cfg	25	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	sv_allowAnonymous	seta		trunk/AllCmds.cfg	26	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_password	seta		trunk/AllCmds.cfg	27	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	scorelimit	seta		trunk/AllCmds.cfg	28	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	timelimit	seta		trunk/AllCmds.cfg	30	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	sv_floodprotect	seta		trunk/AllCmds.cfg	31	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_friendlyFire	seta		trunk/AllCmds.cfg	32	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_respawnInterval	seta		trunk/AllCmds.cfg	33	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_respawnInvulnerability	seta		trunk/AllCmds.cfg	34	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_forceFollow	seta		trunk/AllCmds.cfg	35	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_followEnemy	seta		trunk/AllCmds.cfg	36	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_timeouttospec	seta		trunk/AllCmds.cfg	37	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_instaGib	seta		trunk/AllCmds.cfg	38	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_publicIPs	seta		trunk/AllCmds.cfg	39	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_preferSubnets	seta		trunk/AllCmds.cfg	40	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_allowVote	seta		trunk/AllCmds.cfg	41	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_voteDuration	seta		trunk/AllCmds.cfg	43	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_gravity	seta		trunk/AllCmds.cfg	44	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_speed	seta		trunk/AllCmds.cfg	46	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_knockback	seta		trunk/AllCmds.cfg	47	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_roundtimelimit	seta		trunk/AllCmds.cfg	48	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_allowThirdPerson	seta		trunk/AllCmds.cfg	49	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_gametype	seta		trunk/AllCmds.cfg	50	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	dmflags	seta		trunk/AllCmds.cfg	52	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	availableWeapons	seta		trunk/AllCmds.cfg	65	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	hideSeek_Weapons	seta		trunk/AllCmds.cfg	76	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	hideSeek_Nades	seta		trunk/AllCmds.cfg	101	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	hideSeek_Extra	seta		trunk/AllCmds.cfg	114	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_RpgStyle	seta		trunk/AllCmds.cfg	128	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_boxAttempts	seta		trunk/AllCmds.cfg	143	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_cageAttempts	seta		trunk/AllCmds.cfg	144	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	hideSeek_roundstartdelay	seta		trunk/AllCmds.cfg	145	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_weaponModFlags	seta		trunk/AllCmds.cfg	146	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_enableTeamCmds	seta		trunk/AllCmds.cfg	148	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_aliasCheck	seta		trunk/AllCmds.cfg	155	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_aliasCount	seta		trunk/AllCmds.cfg	161	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_noHighFps	seta		trunk/AllCmds.cfg	168	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_useNoLower	seta		trunk/AllCmds.cfg	170	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_autoNoLower	seta		trunk/AllCmds.cfg	172	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_useNoRoof	seta		trunk/AllCmds.cfg	173	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_autoEvenTeams	seta		trunk/AllCmds.cfg	174	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_checkCountry	seta		trunk/AllCmds.cfg	175	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_disableNades	seta		trunk/AllCmds.cfg	176	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_dropLocationMessage	seta		trunk/AllCmds.cfg	177	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_voiceFloodCount	seta		trunk/AllCmds.cfg	178	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_voiceFloodPenalty	seta		trunk/AllCmds.cfg	180	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_twist	seta		trunk/AllCmds.cfg	181	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_plant	seta		trunk/AllCmds.cfg	192	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_pop	seta		trunk/AllCmds.cfg	193	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_burn	seta		trunk/AllCmds.cfg	194	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_mute	seta		trunk/AllCmds.cfg	195	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_strip	seta		trunk/AllCmds.cfg	196	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_eventeams	seta		trunk/AllCmds.cfg	197	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_runover	seta		trunk/AllCmds.cfg	198	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_kick	seta		trunk/AllCmds.cfg	199	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_flash	seta		trunk/AllCmds.cfg	200	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_uppercut	seta		trunk/AllCmds.cfg	201	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_addbadmin	seta		trunk/AllCmds.cfg	202	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_swapteams	seta		trunk/AllCmds.cfg	203	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_lock	seta		trunk/AllCmds.cfg	204	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_broadcast	seta		trunk/AllCmds.cfg	205	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_forcevote	seta		trunk/AllCmds.cfg	206	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_pause	seta		trunk/AllCmds.cfg	207	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_shuffleteams	seta		trunk/AllCmds.cfg	208	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_clanvsall	seta		trunk/AllCmds.cfg	209	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_forceteam	seta		trunk/AllCmds.cfg	210	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_addadmin	seta		trunk/AllCmds.cfg	211	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_ban	seta		trunk/AllCmds.cfg	212	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_removeadmin	seta		trunk/AllCmds.cfg	213	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_respawn	seta		trunk/AllCmds.cfg	214	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_mapswitch	seta		trunk/AllCmds.cfg	215	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_nolower	seta		trunk/AllCmds.cfg	216	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_noroof	seta		trunk/AllCmds.cfg	217	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_nades	seta		trunk/AllCmds.cfg	218	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_sl	seta		trunk/AllCmds.cfg	219	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_tl	seta		trunk/AllCmds.cfg	220	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_ri	seta		trunk/AllCmds.cfg	221	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_damage	seta		trunk/AllCmds.cfg	222	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_gr	seta		trunk/AllCmds.cfg	223	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_clan	seta		trunk/AllCmds.cfg	224	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_cm	seta		trunk/AllCmds.cfg	225	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_3rd	seta		trunk/AllCmds.cfg	226	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_cm	seta		trunk/AllCmds.cfg	227	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_adminlist	seta		trunk/AllCmds.cfg	228	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_adminremove	seta		trunk/AllCmds.cfg	229	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_subnetban	seta		trunk/AllCmds.cfg	230	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_addsadmin	seta		trunk/AllCmds.cfg	231	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_adminSpec	seta		trunk/AllCmds.cfg	232	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_enableAdminLog	seta		trunk/AllCmds.cfg	234	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_enableCustomCommands	seta		trunk/AllCmds.cfg	235	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_shortCommandStyle	seta		trunk/AllCmds.cfg	236	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_passwordAdmins	seta		trunk/AllCmds.cfg	237	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_badminPass	seta		trunk/AllCmds.cfg	239	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_adminPass	seta		trunk/AllCmds.cfg	241	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_sadminPass	seta		trunk/AllCmds.cfg	242	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_color1	seta		trunk/AllCmds.cfg	243	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_color2	seta		trunk/AllCmds.cfg	253	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_color3	seta		trunk/AllCmds.cfg	254	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_color4	seta		trunk/AllCmds.cfg	255	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_color5	seta		trunk/AllCmds.cfg	256	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_color6	seta		trunk/AllCmds.cfg	257	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_badminprefix	seta		trunk/AllCmds.cfg	258	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_adminprefix	seta		trunk/AllCmds.cfg	260	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_sadminprefix	seta		trunk/AllCmds.cfg	261	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_rconprefix	seta		trunk/AllCmds.cfg	262	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_acprefix	seta		trunk/AllCmds.cfg	263	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_scprefix	seta		trunk/AllCmds.cfg	264	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_caprefix	seta		trunk/AllCmds.cfg	265	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_ccprefix	seta		trunk/AllCmds.cfg	266	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_ctprefix	seta		trunk/AllCmds.cfg	267	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_starprefix	seta		trunk/AllCmds.cfg	268	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_redteamprefix	seta		trunk/AllCmds.cfg	269	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_blueteamprefix	seta		trunk/AllCmds.cfg	271	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_hiderteamprefix	seta		trunk/AllCmds.cfg	272	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_seekerteamprefix	seta		trunk/AllCmds.cfg	274	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_humanteamprefix	seta		trunk/AllCmds.cfg	275	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_zombieteamprefix	seta		trunk/AllCmds.cfg	277	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	server_specteamprefix	seta		trunk/AllCmds.cfg	278	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_log	seta		trunk/AllCmds.cfg	310	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_adminlog	seta		trunk/AllCmds.cfg	316	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_adminfile	seta		trunk/AllCmds.cfg	317	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_clanfile	seta		trunk/AllCmds.cfg	318	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_banfile	seta		trunk/AllCmds.cfg	319	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_customCommandsFile	seta		trunk/AllCmds.cfg	320	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_tipsFile	seta		trunk/AllCmds.cfg	321	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_customWeaponFile	seta		trunk/AllCmds.cfg	322	sample key; not native validation; historical/reference files may be stale
+1fx/1fxmod	sample_config_key	g_logSpecialChat	seta		trunk/AllCmds.cfg	323	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	net_ip	seta		misc/s2pserver.cfg	1	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	net_goldPort	seta		misc/s2pserver.cfg	9	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	net_silverPort	seta		misc/s2pserver.cfg	12	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	net_demoPort	seta		misc/s2pserver.cfg	13	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	net_multiprotocol	seta		misc/s2pserver.cfg	14	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	net_runninglegacy	seta		misc/s2pserver.cfg	18	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_gameModernABI	seta		misc/s2pserver.cfg	19	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	vm_game	set		misc/s2pserver.cfg	20	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	vm_gametype	set		misc/s2pserver.cfg	21	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_hostname	seta		misc/s2pserver.cfg	22	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	rconpassword	seta		misc/s2pserver.cfg	26	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_maxClients	seta		misc/s2pserver.cfg	27	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_maxIPConnections	seta		misc/s2pserver.cfg	28	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_reconnectlimit	seta		misc/s2pserver.cfg	29	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_floodProtect	seta		misc/s2pserver.cfg	30	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_fps	set		misc/s2pserver.cfg	31	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_minPing	seta		misc/s2pserver.cfg	33	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_maxPing	seta		misc/s2pserver.cfg	35	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_minRate	seta		misc/s2pserver.cfg	36	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_maxRate	seta		misc/s2pserver.cfg	38	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_allowDownload	seta		misc/s2pserver.cfg	39	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_dlRate	seta		misc/s2pserver.cfg	41	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_smartDownload	seta		misc/s2pserver.cfg	42	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_smartAdditionalPaksGold	seta		misc/s2pserver.cfg	43	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_smartAdditionalPaksSilver	seta		misc/s2pserver.cfg	44	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_pure	set		misc/s2pserver.cfg	45	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_silverClientMod	seta		misc/s2pserver.cfg	47	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_goldClientMod	seta		misc/s2pserver.cfg	49	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	com_zoneMegs	seta		misc/s2pserver.cfg	50	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	com_hunkMegs	seta		misc/s2pserver.cfg	52	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_mapcycle	seta		misc/s2pserver.cfg	53	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	timelimit	seta		misc/s2pserver.cfg	55	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	scorelimit	seta		misc/s2pserver.cfg	57	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	dmflags	seta		misc/s2pserver.cfg	58	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	g_gametype	seta		misc/s2pserver.cfg	59	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	g_spoofGametype	seta		misc/s2pserver.cfg	60	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	g_publicGametype	seta		misc/s2pserver.cfg	61	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	sv_useLegacyNades	seta		misc/s2pserver.cfg	62	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	com_gracefulErrors	seta		misc/s2pserver.cfg	64	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	com_ansiColor	seta		misc/s2pserver.cfg	66	sample key; not native validation; historical/reference files may be stale
+JannoEsko/sof2plus-engine	sample_config_key	logfile	seta		misc/s2pserver.cfg	67	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	net_ip	seta		1fx/s2pserver.cfg	1	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	net_goldPort	seta		1fx/s2pserver.cfg	12	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	net_silverPort	seta		1fx/s2pserver.cfg	15	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	net_multiprotocol	seta		1fx/s2pserver.cfg	16	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	net_runninglegacy	seta		1fx/s2pserver.cfg	20	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	sv_gameModernABI	seta		1fx/s2pserver.cfg	21	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	vm_game	set		1fx/s2pserver.cfg	22	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	vm_gametype	set		1fx/s2pserver.cfg	23	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	sv_silverClientMod	seta		1fx/s2pserver.cfg	24	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	sv_goldClientMod	seta		1fx/s2pserver.cfg	28	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	sv_useLegacyNades	seta		1fx/s2pserver.cfg	29	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_enforce1fxAdditions	seta		1fx/s2pserver.cfg	33	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	sv_hostname	seta		1fx/s2pserver.cfg	34	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	rconpassword	seta		1fx/s2pserver.cfg	38	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_password	seta		1fx/s2pserver.cfg	39	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_motd	seta		1fx/s2pserver.cfg	40	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	sv_maxClients	seta		1fx/s2pserver.cfg	41	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_maxGameClients	seta		1fx/s2pserver.cfg	45	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	sv_maxIPConnections	seta		1fx/s2pserver.cfg	46	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	sv_reconnectlimit	seta		1fx/s2pserver.cfg	47	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	sv_floodProtect	seta		1fx/s2pserver.cfg	48	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	sv_minPing	seta		1fx/s2pserver.cfg	49	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	sv_maxPing	seta		1fx/s2pserver.cfg	50	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	sv_minRate	seta		1fx/s2pserver.cfg	51	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	sv_maxRate	seta		1fx/s2pserver.cfg	52	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	sv_pure	set		1fx/s2pserver.cfg	53	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	sv_allowDownload	seta		1fx/s2pserver.cfg	57	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	sv_dlRate	seta		1fx/s2pserver.cfg	58	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	sv_smartDownload	seta		1fx/s2pserver.cfg	59	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	sv_smartAdditionalPaksGold	seta		1fx/s2pserver.cfg	60	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	sv_smartAdditionalPaksSilver	seta		1fx/s2pserver.cfg	61	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	sv_fps	set		1fx/s2pserver.cfg	62	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	com_gracefulErrors	seta		1fx/s2pserver.cfg	67	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	com_ansiColor	seta		1fx/s2pserver.cfg	68	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	com_zoneMegs	seta		1fx/s2pserver.cfg	69	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	com_hunkMegs	seta		1fx/s2pserver.cfg	70	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_speed	seta		1fx/s2pserver.cfg	71	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_gravity	seta		1fx/s2pserver.cfg	75	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_knockback	seta		1fx/s2pserver.cfg	76	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_leanType	seta		1fx/s2pserver.cfg	77	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_waterSpeedDecrement	seta		1fx/s2pserver.cfg	78	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_waterSpeedTime	seta		1fx/s2pserver.cfg	79	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_ladderType	seta		1fx/s2pserver.cfg	80	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_friendlyFire	seta		1fx/s2pserver.cfg	81	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_refreshCooldown	seta		1fx/s2pserver.cfg	85	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_smoothClients	seta		1fx/s2pserver.cfg	86	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_noHighFps	seta		1fx/s2pserver.cfg	87	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_allowThirdPerson	seta		1fx/s2pserver.cfg	88	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	timelimit	seta		1fx/s2pserver.cfg	89	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	scorelimit	seta		1fx/s2pserver.cfg	90	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	dmflags	seta		1fx/s2pserver.cfg	91	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_gametype	seta		1fx/s2pserver.cfg	92	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_recoilRatio	seta		1fx/s2pserver.cfg	93	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_inaccuracyRatio	seta		1fx/s2pserver.cfg	101	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	ac_allowcross	seta		1fx/s2pserver.cfg	102	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	ac_norecoil	seta		1fx/s2pserver.cfg	106	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_inviewFile	seta		1fx/s2pserver.cfg	107	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_weaponFile	seta		1fx/s2pserver.cfg	111	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_available	seta		1fx/s2pserver.cfg	112	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_accessoriesStates	seta		1fx/s2pserver.cfg	114	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_pickupsDisabled	seta		1fx/s2pserver.cfg	141	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_weaponrespawn	seta		1fx/s2pserver.cfg	144	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_backpackrespawn	seta		1fx/s2pserver.cfg	145	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_followEnemy	seta		1fx/s2pserver.cfg	146	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_forceFollow	seta		1fx/s2pserver.cfg	150	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_timeouttospec	seta		1fx/s2pserver.cfg	151	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_inactivity	seta		1fx/s2pserver.cfg	152	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_respawnInvulnerability	seta		1fx/s2pserver.cfg	153	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_respawnInterval	seta		1fx/s2pserver.cfg	157	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_forcerespawn	seta		1fx/s2pserver.cfg	158	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_roundstartdelay	seta		1fx/s2pserver.cfg	159	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_roundtimelimit	seta		1fx/s2pserver.cfg	160	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_doWarmup	seta		1fx/s2pserver.cfg	161	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_warmup	seta		1fx/s2pserver.cfg	162	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_suddenDeath	seta		1fx/s2pserver.cfg	163	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_roundjointime	seta		1fx/s2pserver.cfg	164	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_autoEvenTeams	seta		1fx/s2pserver.cfg	165	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_teamForceBalance	seta		1fx/s2pserver.cfg	169	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_teamAutoJoin	seta		1fx/s2pserver.cfg	170	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_suicidePenalty	seta		1fx/s2pserver.cfg	171	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_teamkillDamageForgive	seta		1fx/s2pserver.cfg	175	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_teamkillDamageMax	seta		1fx/s2pserver.cfg	176	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_teamkillPenalty	seta		1fx/s2pserver.cfg	177	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_teamkillNoExcuseTime	seta		1fx/s2pserver.cfg	178	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_teamkillNoExcuseMultiplier	seta		1fx/s2pserver.cfg	179	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_voiceFloodPenalty	seta		1fx/s2pserver.cfg	180	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_voiceFloodCount	seta		1fx/s2pserver.cfg	182	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_useAutoSections	seta		1fx/s2pserver.cfg	183	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_useNoLower	seta		1fx/s2pserver.cfg	194	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_useNoRoof	seta		1fx/s2pserver.cfg	196	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_useNoMiddle	seta		1fx/s2pserver.cfg	197	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_useNoWhole	seta		1fx/s2pserver.cfg	198	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	match_bestOf	seta		1fx/s2pserver.cfg	199	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	match_scorelimit	seta		1fx/s2pserver.cfg	205	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	match_timelimit	seta		1fx/s2pserver.cfg	206	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	match_lockspecs	seta		1fx/s2pserver.cfg	207	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	match_doublerounds	seta		1fx/s2pserver.cfg	208	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	match_followEnemy	seta		1fx/s2pserver.cfg	209	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_mvchatCheckSoundFiles	seta		1fx/s2pserver.cfg	210	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_serverColors	seta		1fx/s2pserver.cfg	212	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_subnetOctets	seta		1fx/s2pserver.cfg	214	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_logThroughSocket	seta		1fx/s2pserver.cfg	216	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_sockIp	seta		1fx/s2pserver.cfg	239	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_sockPort	seta		1fx/s2pserver.cfg	240	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_sockIdentifier	seta		1fx/s2pserver.cfg	241	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	logfile	seta		1fx/s2pserver.cfg	242	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_logToFile	seta		1fx/s2pserver.cfg	244	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_log	seta		1fx/s2pserver.cfg	245	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_logHits	seta		1fx/s2pserver.cfg	246	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_logSync	seta		1fx/s2pserver.cfg	247	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_logToDatabase	seta		1fx/s2pserver.cfg	248	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_dbLogRetention	seta		1fx/s2pserver.cfg	254	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_maxAliases	seta		1fx/s2pserver.cfg	255	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_useCountryDb	seta		1fx/s2pserver.cfg	257	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_useCountryAPI	seta		1fx/s2pserver.cfg	272	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_iphubAPIKey	seta		1fx/s2pserver.cfg	274	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_vpnAutoKick	seta		1fx/s2pserver.cfg	275	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_countryAging	seta		1fx/s2pserver.cfg	276	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_motd1	seta		1fx/s2pserver.cfg	278	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_motd2	seta		1fx/s2pserver.cfg	286	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_motd3	seta		1fx/s2pserver.cfg	287	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_motd4	seta		1fx/s2pserver.cfg	288	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_motd5	seta		1fx/s2pserver.cfg	289	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_automatedMessages	seta		1fx/s2pserver.cfg	290	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_automsgPeriodicity	seta		1fx/s2pserver.cfg	294	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_autotipsPeriodicity	seta		1fx/s2pserver.cfg	295	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_automsg1	seta		1fx/s2pserver.cfg	296	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_automsg2	seta		1fx/s2pserver.cfg	298	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_automsg3	seta		1fx/s2pserver.cfg	299	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_automsg4	seta		1fx/s2pserver.cfg	300	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_automsg5	seta		1fx/s2pserver.cfg	301	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_automsg6	seta		1fx/s2pserver.cfg	302	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_anticamp	seta		1fx/s2pserver.cfg	303	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_anticampType	seta		1fx/s2pserver.cfg	310	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_anticampRadius	seta		1fx/s2pserver.cfg	311	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_anticampTime	seta		1fx/s2pserver.cfg	312	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_badminPrefix	seta		1fx/s2pserver.cfg	313	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_adminPrefix	seta		1fx/s2pserver.cfg	317	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_sadminPrefix	seta		1fx/s2pserver.cfg	318	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_hadminPrefix	seta		1fx/s2pserver.cfg	319	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_rconPrefix	seta		1fx/s2pserver.cfg	320	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_adminlist	seta		1fx/s2pserver.cfg	321	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_badmin	seta		1fx/s2pserver.cfg	329	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_admin	seta		1fx/s2pserver.cfg	330	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_sadmin	seta		1fx/s2pserver.cfg	331	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_hadmin	seta		1fx/s2pserver.cfg	332	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_scorelimit	seta		1fx/s2pserver.cfg	333	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_timelimit	seta		1fx/s2pserver.cfg	334	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_swapteams	seta		1fx/s2pserver.cfg	335	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_compmode	seta		1fx/s2pserver.cfg	336	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_plant	seta		1fx/s2pserver.cfg	337	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_roundtimelimit	seta		1fx/s2pserver.cfg	338	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_runover	seta		1fx/s2pserver.cfg	339	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_rollercoaster	seta		1fx/s2pserver.cfg	340	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_respawn	seta		1fx/s2pserver.cfg	341	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_mapswitch	seta		1fx/s2pserver.cfg	342	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_strip	seta		1fx/s2pserver.cfg	343	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_forceteam	seta		1fx/s2pserver.cfg	344	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_blockseek	seta		1fx/s2pserver.cfg	345	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_nosection	seta		1fx/s2pserver.cfg	346	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_shuffleteams	seta		1fx/s2pserver.cfg	347	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_nades	seta		1fx/s2pserver.cfg	348	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_respawninterval	seta		1fx/s2pserver.cfg	349	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_damage	seta		1fx/s2pserver.cfg	350	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_gtrestart	seta		1fx/s2pserver.cfg	351	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_clan	seta		1fx/s2pserver.cfg	352	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_ban	seta		1fx/s2pserver.cfg	353	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_broadcast	seta		1fx/s2pserver.cfg	354	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_subnetban	seta		1fx/s2pserver.cfg	355	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_eventeams	seta		1fx/s2pserver.cfg	356	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_clanvsall	seta		1fx/s2pserver.cfg	357	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_lock	seta		1fx/s2pserver.cfg	358	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_flash	seta		1fx/s2pserver.cfg	359	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_forcevote	seta		1fx/s2pserver.cfg	360	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_pause	seta		1fx/s2pserver.cfg	361	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_burn	seta		1fx/s2pserver.cfg	362	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_kick	seta		1fx/s2pserver.cfg	363	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_mute	seta		1fx/s2pserver.cfg	364	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_friendlyFire	seta		1fx/s2pserver.cfg	365	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_rename	seta		1fx/s2pserver.cfg	366	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_3rd	seta		1fx/s2pserver.cfg	367	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_toggleweapon	seta		1fx/s2pserver.cfg	368	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_anticamp	seta		1fx/s2pserver.cfg	369	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_pop	seta		1fx/s2pserver.cfg	370	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_uppercut	seta		1fx/s2pserver.cfg	371	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	a_followEnemy	seta		1fx/s2pserver.cfg	372	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_allowVote	seta		1fx/s2pserver.cfg	373	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_failedVoteDelay	seta		1fx/s2pserver.cfg	377	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_voteDuration	seta		1fx/s2pserver.cfg	378	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	vote_successThreshold	seta		1fx/s2pserver.cfg	379	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	vote_map	seta		1fx/s2pserver.cfg	380	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	vote_kick	seta		1fx/s2pserver.cfg	387	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	vote_timelimit	seta		1fx/s2pserver.cfg	388	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	vote_scorelimit	seta		1fx/s2pserver.cfg	389	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	vote_teams	seta		1fx/s2pserver.cfg	390	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	vote_mute	seta		1fx/s2pserver.cfg	391	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	vote_poll	seta		1fx/s2pserver.cfg	392	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	gt_simpleScoring	seta		1fx/s2pserver.cfg	393	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	gt_blueTeamColored	seta		1fx/s2pserver.cfg	397	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	gt_redTeamColored	seta		1fx/s2pserver.cfg	401	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	gt_hiderTeamColored	seta		1fx/s2pserver.cfg	402	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	gt_seekerTeamColored	seta		1fx/s2pserver.cfg	404	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	gt_zombieTeamColored	seta		1fx/s2pserver.cfg	405	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	gt_humanTeamColored	seta		1fx/s2pserver.cfg	407	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	gt_propTeamColored	seta		1fx/s2pserver.cfg	408	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	gt_hunterTeamColored	seta		1fx/s2pserver.cfg	410	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	csinf_roundWinByCaptureCash	seta		1fx/s2pserver.cfg	411	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	csinf_roundLoseBase	seta		1fx/s2pserver.cfg	415	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	csinf_roundWinCash	seta		1fx/s2pserver.cfg	416	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	csinf_roundLoseBonus	seta		1fx/s2pserver.cfg	417	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	csinf_briefcaseCapBonus	seta		1fx/s2pserver.cfg	418	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	csinf_roundLoseWhileSurviving	seta		1fx/s2pserver.cfg	419	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	csinf_suicidePenalty	seta		1fx/s2pserver.cfg	420	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	csinf_maxCash	seta		1fx/s2pserver.cfg	421	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	csinf_minCash	seta		1fx/s2pserver.cfg	422	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	csinf_friendlyKill	seta		1fx/s2pserver.cfg	423	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	csinf_killBonus	seta		1fx/s2pserver.cfg	424	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	csinf_startingCash	seta		1fx/s2pserver.cfg	425	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	gt_flagReturnTime	seta		1fx/s2pserver.cfg	426	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	gt_allowFlagReturns	seta		1fx/s2pserver.cfg	430	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	gt_flagCaptureType	seta		1fx/s2pserver.cfg	431	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	gt_bombFuseTime	seta		1fx/s2pserver.cfg	432	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	gt_bombDefuseTime	seta		1fx/s2pserver.cfg	436	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	gt_bombPlantTime	seta		1fx/s2pserver.cfg	437	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	hideSeek_Extra	seta		1fx/s2pserver.cfg	438	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	hideSeek_Nades	seta		1fx/s2pserver.cfg	441	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	hideSeek_Weapons	seta		1fx/s2pserver.cfg	449	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	hideSeek_randomFireNade	seta		1fx/s2pserver.cfg	455	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	hideSeek_roundstartdelay	seta		1fx/s2pserver.cfg	462	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_boxAttempts	seta		1fx/s2pserver.cfg	463	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_cageAttempts	seta		1fx/s2pserver.cfg	465	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_rpgBoost	seta		1fx/s2pserver.cfg	466	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_mm1Style	seta		1fx/s2pserver.cfg	467	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_rpgRemove	seta		1fx/s2pserver.cfg	468	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_hsgiveknife	seta		1fx/s2pserver.cfg	469	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_rpgSpeedDrain	seta		1fx/s2pserver.cfg	470	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_rpgSpeedDrainSec	seta		1fx/s2pserver.cfg	471	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_stunSpeedDecrement	seta		1fx/s2pserver.cfg	472	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_stunSpeedIncrement	seta		1fx/s2pserver.cfg	474	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_fireSpeedDecrement	seta		1fx/s2pserver.cfg	475	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_rpgSpeedIncrement	seta		1fx/s2pserver.cfg	476	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_stunSpeedTime	seta		1fx/s2pserver.cfg	477	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_fireSpeedTime	seta		1fx/s2pserver.cfg	478	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_BurnEffect	seta		1fx/s2pserver.cfg	479	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_EnableKnifeBox	seta		1fx/s2pserver.cfg	481	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	g_hnsStatAging	seta		1fx/s2pserver.cfg	482	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	hnz_rewards	seta		1fx/s2pserver.cfg	484	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	hnz_airstrikeAttempts	seta		1fx/s2pserver.cfg	488	sample key; not native validation; historical/reference files may be stale
+JannoEsko/1fxplus	sample_config_key	hnz_airstrikeAmmo	seta		1fx/s2pserver.cfg	489	sample key; not native validation; historical/reference files may be stale
+GameServerManagers/LinuxGSM	wrapper_assignment	ip	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	12	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	port	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	13	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	defaultmap	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	14	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	startparameters	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	17	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	extraparams	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	21	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	stats	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	29	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	displayip	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	35	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	postalert	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	38	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	statusalert	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	41	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	discordalert	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	44	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	discordwebhook	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	45	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	emailalert	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	48	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	email	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	49	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	emailfrom	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	50	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	gotifyalert	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	53	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	gotifytoken	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	54	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	gotifywebhook	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	55	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	iftttalert	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	58	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	ifttttoken	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	59	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	iftttevent	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	60	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	ntfyalert	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	63	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	ntfytopic	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	64	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	ntfyserver	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	65	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	ntfytoken	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	66	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	ntfyusername	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	67	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	ntfypassword	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	68	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	ntfypriority	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	69	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	ntfytags	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	70	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	matrixalert	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	73	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	matrixhomeserver	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	74	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	matrixtoken	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	75	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	matrixroom	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	76	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	pushbulletalert	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	79	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	pushbullettoken	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	80	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	channeltag	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	81	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	pushoveralert	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	84	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	pushovertoken	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	85	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	pushoveruserkey	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	86	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	rocketchatalert	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	89	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	rocketchatwebhook	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	90	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	slackalert	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	93	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	slackwebhook	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	94	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	telegramapi	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	99	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	telegramalert	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	100	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	telegramtoken	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	101	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	telegramchatid	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	102	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	telegramthreadid	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	103	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	telegramsilentnotification	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	104	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	curlcustomstring	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	105	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	stoponlyifnoplayers	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	108	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	stoponlyifnoplayersallcommands	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	109	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	warnplayerstimer	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	114	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	maxbackups	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	117	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	maxbackupdays	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	118	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	stoponbackup	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	119	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	consolelogging	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	122	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	logdays	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	123	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	querydelay	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	127	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	ansi	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	130	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	sleeptime	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	135	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	stopmode	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	149	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	querymode	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	157	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	querytype	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	158	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	consoleverbose	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	161	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	consoleinteract	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	162	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	gamename	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	166	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	engine	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	167	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	glibc	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	168	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	systemdir	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	174	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	executabledir	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	175	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	executable	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	176	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	servercfgdir	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	177	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	servercfg	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	178	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	servercfgdefault	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	179	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	servercfgfullpath	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	180	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	backupdir	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	183	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	gamelogdir	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	187	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	lgsmlogdir	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	188	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	consolelogdir	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	189	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	lgsmlog	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	190	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	consolelog	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	191	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	alertlog	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	192	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	postdetailslog	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	193	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	lgsmlogdate	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	196	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	consolelogdate	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	197	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	logtimestamp	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	200	wrapper setting, not native cvar
+GameServerManagers/LinuxGSM	wrapper_assignment	logtimestampformat	shell		lgsm/config-default/config-lgsm/sof2server/_default.cfg	201	wrapper setting, not native cvar

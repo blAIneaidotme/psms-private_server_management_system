@@ -1,0 +1,481 @@
+profile	kind	identifier	flags_or_authority_lead	source_member	source_path	source_line_lead	note
+JannoEsko/sof2plus-engine	engine_command	cmdlist	console registration	Cmd_List_f	code/qcommon/cmd.c	894	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	exec	console registration	Cmd_Exec_f	code/qcommon/cmd.c	895	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	execq	console registration	Cmd_Exec_f	code/qcommon/cmd.c	896	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	vstr	console registration	Cmd_Vstr_f	code/qcommon/cmd.c	899	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	echo	console registration	Cmd_Echo_f	code/qcommon/cmd.c	901	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	wait	console registration	Cmd_Wait_f	code/qcommon/cmd.c	902	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	meminfo	console registration	Com_Meminfo_f	code/qcommon/common.c	1702	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	zonelog	console registration	Z_LogHeap	code/qcommon/common.c	1704	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	hunklog	console registration	Hunk_Log	code/qcommon/common.c	1707	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	hunksmalllog	console registration	Hunk_SmallLog	code/qcommon/common.c	1708	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	setenv	console registration	Com_Setenv_f	code/qcommon/common.c	2729	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	error	console registration	Com_Error_f	code/qcommon/common.c	2732	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	crash	console registration	Com_Crash_f	code/qcommon/common.c	2733	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	freeze	console registration	Com_Freeze_f	code/qcommon/common.c	2734	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	qvmptrs	console registration	qvmPtr_show	code/qcommon/common.c	2736	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	quit	console registration	Com_Quit_f	code/qcommon/common.c	2737	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	changeVectors	console registration	MSG_ReportChangeVectors_f	code/qcommon/common.c	2738	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	writeconfig	console registration	Com_WriteConfig_f	code/qcommon/common.c	2739	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	game_restart	console registration	Com_GameRestart_f	code/qcommon/common.c	2741	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	delayed_cmd	console registration	Cbuf_DelayedCommand_f	code/qcommon/common.c	2742	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	print	console registration	Cvar_Print_f	code/qcommon/cvar.c	1508	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	toggle	console registration	Cvar_Toggle_f	code/qcommon/cvar.c	1509	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	set	console registration	Cvar_Set_f	code/qcommon/cvar.c	1511	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	sets	console registration	Cvar_Set_f	code/qcommon/cvar.c	1513	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	setu	console registration	Cvar_Set_f	code/qcommon/cvar.c	1515	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	seta	console registration	Cvar_Set_f	code/qcommon/cvar.c	1517	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	reset	console registration	Cvar_Reset_f	code/qcommon/cvar.c	1519	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	unset	console registration	Cvar_Unset_f	code/qcommon/cvar.c	1521	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	cvarlist	console registration	Cvar_List_f	code/qcommon/cvar.c	1524	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	cvar_modified	console registration	Cvar_ListModified_f	code/qcommon/cvar.c	1525	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	cvar_restart	console registration	Cvar_Restart_f	code/qcommon/cvar.c	1526	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	path	console registration	FS_Path_f	code/qcommon/files.c	3399	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	dir	console registration	FS_Dir_f	code/qcommon/files.c	3400	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	fdir	console registration	FS_NewDir_f	code/qcommon/files.c	3401	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	touchFile	console registration	FS_TouchFile_f	code/qcommon/files.c	3402	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	which	console registration	FS_Which_f	code/qcommon/files.c	3403	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	net_restart	console registration	NET_Restart_f	code/qcommon/net_ip.c	2027	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	vminfo	console registration	VM_VmInfo_f	code/qcommon/vm.c	61	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	vmprofile	console registration	VM_VmProfile_f	code/qcommon/vm.c	65	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	heartbeat	console registration	SV_Heartbeat_f	code/server/sv_ccmds.c	1650	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	kick	console registration	SV_Kick_f	code/server/sv_ccmds.c	1651	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	kickbots	console registration	SV_KickBots_f	code/server/sv_ccmds.c	1652	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	kickall	console registration	SV_KickAll_f	code/server/sv_ccmds.c	1653	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	kicknum	console registration	SV_KickNum_f	code/server/sv_ccmds.c	1654	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	clientkick	console registration	SV_KickNum_f	code/server/sv_ccmds.c	1655	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	status	console registration	SV_Status_f	code/server/sv_ccmds.c	1656	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	serverinfo	console registration	SV_Serverinfo_f	code/server/sv_ccmds.c	1657	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	systeminfo	console registration	SV_Systeminfo_f	code/server/sv_ccmds.c	1658	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	dumpuser	console registration	SV_DumpUser_f	code/server/sv_ccmds.c	1659	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	map_restart	console registration	SV_MapRestart_f	code/server/sv_ccmds.c	1660	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	sectorlist	console registration	SV_SectorList_f	code/server/sv_ccmds.c	1661	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	map	console registration	SV_Map_f	code/server/sv_ccmds.c	1662	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	devmap	console registration	SV_Map_f	code/server/sv_ccmds.c	1665	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	spmap	console registration	SV_Map_f	code/server/sv_ccmds.c	1667	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	spdevmap	console registration	SV_Map_f	code/server/sv_ccmds.c	1669	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	altmap	console registration	SV_Map_f	code/server/sv_ccmds.c	1671	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	mapcycle	console registration	SV_Mapcycle_f	code/server/sv_ccmds.c	1674	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	killserver	console registration	SV_KillServer_f	code/server/sv_ccmds.c	1675	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	consay	console registration	SV_ConSay_f	code/server/sv_ccmds.c	1677	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	contell	console registration	SV_ConTell_f	code/server/sv_ccmds.c	1678	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	consayto	console registration	SV_ConSayto_f	code/server/sv_ccmds.c	1679	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	rehashbans	console registration	SV_RehashBans_f	code/server/sv_ccmds.c	1683	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	listbans	console registration	SV_ListBans_f	code/server/sv_ccmds.c	1684	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	banaddr	console registration	SV_BanAddr_f	code/server/sv_ccmds.c	1685	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	exceptaddr	console registration	SV_ExceptAddr_f	code/server/sv_ccmds.c	1686	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	bandel	console registration	SV_BanDel_f	code/server/sv_ccmds.c	1687	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	exceptdel	console registration	SV_ExceptDel_f	code/server/sv_ccmds.c	1688	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	flushbans	console registration	SV_FlushBans_f	code/server/sv_ccmds.c	1689	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	dumpcvars	console registration	Cvar_DumpCvars	code/server/sv_ccmds.c	1690	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	demo_record	console registration	SV_DemoRecord_f	code/server/sv_demo.c	2117	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	demo_play	console registration	SV_DemoPlay_f	code/server/sv_demo.c	2118	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	demo_stop	console registration	SV_DemoStop_f	code/server/sv_demo.c	2119	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_command	in_restart	console registration	Sys_In_Restart_f	code/sys/sys_main.c	342	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	cmdlist	console registration	Cmd_List_f	code/qcommon/cmd.c	861	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	exec	console registration	Cmd_Exec_f	code/qcommon/cmd.c	862	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	execq	console registration	Cmd_Exec_f	code/qcommon/cmd.c	863	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	vstr	console registration	Cmd_Vstr_f	code/qcommon/cmd.c	866	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	echo	console registration	Cmd_Echo_f	code/qcommon/cmd.c	868	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	wait	console registration	Cmd_Wait_f	code/qcommon/cmd.c	869	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	meminfo	console registration	Com_Meminfo_f	code/qcommon/common.c	1610	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	zonelog	console registration	Z_LogHeap	code/qcommon/common.c	1612	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	hunklog	console registration	Hunk_Log	code/qcommon/common.c	1615	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	hunksmalllog	console registration	Hunk_SmallLog	code/qcommon/common.c	1616	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	setenv	console registration	Com_Setenv_f	code/qcommon/common.c	2617	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	error	console registration	Com_Error_f	code/qcommon/common.c	2620	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	crash	console registration	Com_Crash_f	code/qcommon/common.c	2621	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	freeze	console registration	Com_Freeze_f	code/qcommon/common.c	2622	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	quit	console registration	Com_Quit_f	code/qcommon/common.c	2624	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	changeVectors	console registration	MSG_ReportChangeVectors_f	code/qcommon/common.c	2625	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	writeconfig	console registration	Com_WriteConfig_f	code/qcommon/common.c	2626	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	game_restart	console registration	Com_GameRestart_f	code/qcommon/common.c	2628	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	print	console registration	Cvar_Print_f	code/qcommon/cvar.c	1445	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	toggle	console registration	Cvar_Toggle_f	code/qcommon/cvar.c	1446	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	set	console registration	Cvar_Set_f	code/qcommon/cvar.c	1448	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	sets	console registration	Cvar_Set_f	code/qcommon/cvar.c	1450	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	setu	console registration	Cvar_Set_f	code/qcommon/cvar.c	1452	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	seta	console registration	Cvar_Set_f	code/qcommon/cvar.c	1454	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	reset	console registration	Cvar_Reset_f	code/qcommon/cvar.c	1456	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	unset	console registration	Cvar_Unset_f	code/qcommon/cvar.c	1458	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	cvarlist	console registration	Cvar_List_f	code/qcommon/cvar.c	1461	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	cvar_modified	console registration	Cvar_ListModified_f	code/qcommon/cvar.c	1462	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	cvar_restart	console registration	Cvar_Restart_f	code/qcommon/cvar.c	1463	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	path	console registration	FS_Path_f	code/qcommon/files.c	3326	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	dir	console registration	FS_Dir_f	code/qcommon/files.c	3327	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	fdir	console registration	FS_NewDir_f	code/qcommon/files.c	3328	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	touchFile	console registration	FS_TouchFile_f	code/qcommon/files.c	3329	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	which	console registration	FS_Which_f	code/qcommon/files.c	3330	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	net_restart	console registration	NET_Restart_f	code/qcommon/net_ip.c	1589	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	vminfo	console registration	VM_VmInfo_f	code/qcommon/vm.c	60	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	heartbeat	console registration	SV_Heartbeat_f	code/server/sv_ccmds.c	1512	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	kick	console registration	SV_Kick_f	code/server/sv_ccmds.c	1513	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	kickbots	console registration	SV_KickBots_f	code/server/sv_ccmds.c	1514	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	kickall	console registration	SV_KickAll_f	code/server/sv_ccmds.c	1515	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	kicknum	console registration	SV_KickNum_f	code/server/sv_ccmds.c	1516	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	clientkick	console registration	SV_KickNum_f	code/server/sv_ccmds.c	1517	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	status	console registration	SV_Status_f	code/server/sv_ccmds.c	1518	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	serverinfo	console registration	SV_Serverinfo_f	code/server/sv_ccmds.c	1519	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	systeminfo	console registration	SV_Systeminfo_f	code/server/sv_ccmds.c	1520	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	dumpuser	console registration	SV_DumpUser_f	code/server/sv_ccmds.c	1521	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	map_restart	console registration	SV_MapRestart_f	code/server/sv_ccmds.c	1522	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	sectorlist	console registration	SV_SectorList_f	code/server/sv_ccmds.c	1523	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	map	console registration	SV_Map_f	code/server/sv_ccmds.c	1524	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	devmap	console registration	SV_Map_f	code/server/sv_ccmds.c	1527	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	spmap	console registration	SV_Map_f	code/server/sv_ccmds.c	1529	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	spdevmap	console registration	SV_Map_f	code/server/sv_ccmds.c	1531	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	mapcycle	console registration	SV_Mapcycle_f	code/server/sv_ccmds.c	1534	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	killserver	console registration	SV_KillServer_f	code/server/sv_ccmds.c	1535	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	say	console registration	SV_ConSay_f	code/server/sv_ccmds.c	1537	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	tell	console registration	SV_ConTell_f	code/server/sv_ccmds.c	1538	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	sayto	console registration	SV_ConSayto_f	code/server/sv_ccmds.c	1539	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	rehashbans	console registration	SV_RehashBans_f	code/server/sv_ccmds.c	1543	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	listbans	console registration	SV_ListBans_f	code/server/sv_ccmds.c	1544	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	banaddr	console registration	SV_BanAddr_f	code/server/sv_ccmds.c	1545	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	exceptaddr	console registration	SV_ExceptAddr_f	code/server/sv_ccmds.c	1546	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	bandel	console registration	SV_BanDel_f	code/server/sv_ccmds.c	1547	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	exceptdel	console registration	SV_ExceptDel_f	code/server/sv_ccmds.c	1548	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	flushbans	console registration	SV_FlushBans_f	code/server/sv_ccmds.c	1549	literal registration; execution authority and availability not tested
+sof2plus/sof2plus-engine	engine_command	in_restart	console registration	Sys_In_Restart_f	code/sys/sys_main.c	334	literal registration; execution authority and availability not tested
+JannoEsko/sof2plus-engine	engine_cvar	cm_noAreas	CVAR_CHEAT	Cvar_Get	code/qcommon/cm_load.c	704	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	cm_noCurves	CVAR_CHEAT	Cvar_Get	code/qcommon/cm_load.c	705	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	cm_playerCurveClip	CVAR_ARCHIVE|CVAR_CHEAT	Cvar_Get	code/qcommon/cm_load.c	706	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	r_debugSurfaceUpdate	0	Cvar_Get	code/qcommon/cm_patch.c	1329	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	r_debugSurfaceUpdate	0	Cvar_Get	code/qcommon/cm_patch.c	1516	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	r_debugSurface	0	Cvar_Get	code/qcommon/cm_patch.c	1667	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	cm_debugSize	0	Cvar_Get	code/qcommon/cm_patch.c	1683	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_zoneMegs	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	1557	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_hunkMegs	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	1674	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	journal	CVAR_INIT	Cvar_Get	code/qcommon/common.c	2032	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	developer	CVAR_TEMP	Cvar_Get	code/qcommon/common.c	2713	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	developer	CVAR_TEMP	Cvar_Get	code/qcommon/common.c	2715	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_basegame	CVAR_INIT	Cvar_Get	code/qcommon/common.c	2721	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_homepath	CVAR_INIT|CVAR_PROTECTED	Cvar_Get	code/qcommon/common.c	2722	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	dedicated	CVAR_INIT	Cvar_Get	code/qcommon/common.c	2751	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	dedicated	CVAR_LATCH	Cvar_Get	code/qcommon/common.c	2754	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_altivec	CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	2767	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_maxfps	CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	2768	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_blood	CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	2769	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	logfile	CVAR_TEMP	Cvar_Get	code/qcommon/common.c	2771	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	timescale	CVAR_CHEAT | CVAR_SYSTEMINFO	Cvar_Get	code/qcommon/common.c	2773	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	fixedtime	CVAR_CHEAT	Cvar_Get	code/qcommon/common.c	2774	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_showtrace	CVAR_CHEAT	Cvar_Get	code/qcommon/common.c	2775	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_speeds	0	Cvar_Get	code/qcommon/common.c	2776	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	timedemo	CVAR_CHEAT	Cvar_Get	code/qcommon/common.c	2777	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_cameraMode	CVAR_CHEAT	Cvar_Get	code/qcommon/common.c	2778	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	cl_paused	CVAR_ROM	Cvar_Get	code/qcommon/common.c	2780	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_paused	CVAR_ROM	Cvar_Get	code/qcommon/common.c	2781	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	cl_packetdelay	CVAR_CHEAT	Cvar_Get	code/qcommon/common.c	2782	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_packetdelay	CVAR_CHEAT	Cvar_Get	code/qcommon/common.c	2783	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_running	CVAR_ROM	Cvar_Get	code/qcommon/common.c	2784	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	cl_running	CVAR_ROM	Cvar_Get	code/qcommon/common.c	2785	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_buildScript	0	Cvar_Get	code/qcommon/common.c	2786	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_ansiColor	CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	2787	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_unfocused	CVAR_ROM	Cvar_Get	code/qcommon/common.c	2789	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_maxfpsUnfocused	CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	2790	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_minimized	CVAR_ROM	Cvar_Get	code/qcommon/common.c	2791	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_maxfpsMinimized	CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	2792	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_abnormalExit	CVAR_ROM	Cvar_Get	code/qcommon/common.c	2793	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_busyWait	CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	2794	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_errorMessage	CVAR_ROM | CVAR_NORESTART	Cvar_Get	code/qcommon/common.c	2795	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_gracefulErrors	CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	2797	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_introplayed	CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	2800	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	version	CVAR_ROM | CVAR_SERVERINFO	Cvar_Get	code/qcommon/common.c	2804	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_gamename	CVAR_SERVERINFO | CVAR_INIT	Cvar_Get	code/qcommon/common.c	2805	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	protocol	CVAR_SERVERINFO	Cvar_Get	code/qcommon/common.c	2807	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_useLegacyNades	CVAR_ARCHIVE | CVAR_LATCH	Cvar_Get	code/qcommon/common.c	2808	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	g_publicGametype	CVAR_LATCH	Cvar_Get	code/qcommon/common.c	2812	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	g_spoofGametype	CVAR_ARCHIVE | CVAR_LATCH	Cvar_Get	code/qcommon/common.c	2813	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_goldClientMod	CVAR_ARCHIVE | CVAR_LATCH	Cvar_Get	code/qcommon/common.c	2814	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_silverClientMod	CVAR_ARCHIVE | CVAR_LATCH	Cvar_Get	code/qcommon/common.c	2815	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_gameModernABI	CVAR_ARCHIVE | CVAR_LATCH	Cvar_Get	code/qcommon/common.c	2819	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_gameModernABI	CVAR_ARCHIVE | CVAR_LATCH	Cvar_Get	code/qcommon/common.c	2821	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	con_autochat	CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	2826	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	com_pipefile	CVAR_ARCHIVE|CVAR_LATCH	Cvar_Get	code/qcommon/common.c	2885	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	dedicated	0	Cvar_Get	code/qcommon/common.c	3206	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_cheats	CVAR_ROM | CVAR_SYSTEMINFO	Cvar_Get	code/qcommon/cvar.c	1506	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	fs_debug	0	Cvar_Get	code/qcommon/files.c	3302	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	fs_basepath	CVAR_INIT|CVAR_PROTECTED	Cvar_Get	code/qcommon/files.c	3303	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	fs_basegame	CVAR_INIT	Cvar_Get	code/qcommon/files.c	3304	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	fs_useDefaultHomePath	CVAR_INIT | CVAR_PROTECTED	Cvar_Get	code/qcommon/files.c	3306	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	fs_homepath	CVAR_INIT|CVAR_PROTECTED	Cvar_Get	code/qcommon/files.c	3315	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	fs_game	CVAR_INIT|CVAR_SYSTEMINFO	Cvar_Get	code/qcommon/files.c	3316	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	fs_gogpath	CVAR_INIT|CVAR_PROTECTED	Cvar_Get	code/qcommon/files.c	3340	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	fs_steampath	CVAR_INIT|CVAR_PROTECTED	Cvar_Get	code/qcommon/files.c	3344	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	fs_apppath	CVAR_INIT|CVAR_PROTECTED	Cvar_Get	code/qcommon/files.c	3354	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	showpackets	CVAR_TEMP	Cvar_Get	code/qcommon/net_chan.c	74	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	showdrop	CVAR_TEMP	Cvar_Get	code/qcommon/net_chan.c	75	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_qport	CVAR_INIT	Cvar_Get	code/qcommon/net_chan.c	76	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_enabled	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/net_ip.c	1776	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_enabled	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/net_ip.c	1780	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_ip	CVAR_LATCH	Cvar_Get	code/qcommon/net_ip.c	1785	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_ip6	CVAR_LATCH	Cvar_Get	code/qcommon/net_ip.c	1789	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_goldPort	CVAR_LATCH	Cvar_Get	code/qcommon/net_ip.c	1793	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_goldPort6	CVAR_LATCH	Cvar_Get	code/qcommon/net_ip.c	1797	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_multiprotocol	CVAR_ARCHIVE | CVAR_LATCH	Cvar_Get	code/qcommon/net_ip.c	1803	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_runningLegacy	CVAR_ARCHIVE | CVAR_LATCH	Cvar_Get	code/qcommon/net_ip.c	1807	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_silverPort	CVAR_LATCH	Cvar_Get	code/qcommon/net_ip.c	1811	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_silverPort6	CVAR_LATCH	Cvar_Get	code/qcommon/net_ip.c	1815	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_runningDemo	CVAR_INTERNAL | CVAR_ROM	Cvar_Get	code/qcommon/net_ip.c	1820	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_runningDemo	CVAR_INTERNAL | CVAR_ROM	Cvar_Get	code/qcommon/net_ip.c	1822	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_demoPort	CVAR_LATCH	Cvar_Get	code/qcommon/net_ip.c	1828	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_demoPort6	CVAR_LATCH	Cvar_Get	code/qcommon/net_ip.c	1832	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_mcast6addr	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/net_ip.c	1852	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_mcast6iface	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/net_ip.c	1857	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_mcast6iface	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/net_ip.c	1859	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_socksEnabled	CVAR_ARCHIVE | CVAR_INIT	Cvar_Get	code/qcommon/net_ip.c	1864	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_socksServer	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/net_ip.c	1883	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_socksPort	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/net_ip.c	1887	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_socksUsername	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/net_ip.c	1891	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_socksPassword	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/net_ip.c	1895	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	net_dropsim	CVAR_TEMP	Cvar_Get	code/qcommon/net_ip.c	1899	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	vm_gametype	CVAR_ARCHIVE	Cvar_Get	code/qcommon/vm.c	62	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	vm_game	CVAR_ARCHIVE	Cvar_Get	code/qcommon/vm.c	63	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_debug	0	Cvar_Get	code/server/sv_bot.c	117	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_reachability	0	Cvar_Get	code/server/sv_bot.c	121	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_groundonly	0	Cvar_Get	code/server/sv_bot.c	123	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_highlightarea	0	Cvar_Get	code/server/sv_bot.c	125	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_enable	0	Cvar_Get	code/server/sv_bot.c	498	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_developer	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	499	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_debug	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	500	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_maxdebugpolys	0	Cvar_Get	code/server/sv_bot.c	501	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_groundonly	0	Cvar_Get	code/server/sv_bot.c	502	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_reachability	0	Cvar_Get	code/server/sv_bot.c	503	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_visualizejumppads	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	504	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_forceclustering	0	Cvar_Get	code/server/sv_bot.c	505	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_forcereachability	0	Cvar_Get	code/server/sv_bot.c	506	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_forcewrite	0	Cvar_Get	code/server/sv_bot.c	507	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_aasoptimize	0	Cvar_Get	code/server/sv_bot.c	508	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_saveroutingcache	0	Cvar_Get	code/server/sv_bot.c	509	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_thinktime	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	510	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_reloadcharacters	0	Cvar_Get	code/server/sv_bot.c	511	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_testichat	0	Cvar_Get	code/server/sv_bot.c	512	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_testrchat	0	Cvar_Get	code/server/sv_bot.c	513	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_testsolid	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	514	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_testclusters	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	515	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_fastchat	0	Cvar_Get	code/server/sv_bot.c	516	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_nochat	0	Cvar_Get	code/server/sv_bot.c	517	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_pause	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	518	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_report	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	519	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_grapple	0	Cvar_Get	code/server/sv_bot.c	520	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_rocketjump	0	Cvar_Get	code/server/sv_bot.c	521	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_challenge	0	Cvar_Get	code/server/sv_bot.c	522	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_minplayers	0	Cvar_Get	code/server/sv_bot.c	523	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_interbreedchar	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	524	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_interbreedbots	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	525	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_interbreedcycle	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	526	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_interbreedwrite	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	527	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	g_gametype	CVAR_SERVERINFO | CVAR_USERINFO | CVAR_LATCH	Cvar_Get	code/server/sv_ccmds.c	174	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	bot_enable	CVAR_LATCH	Cvar_Get	code/server/sv_game.c	2208	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_maxclients	0	Cvar_Get	code/server/sv_init.c	342	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	g_publicGametype	CVAR_LATCH	Cvar_Get	code/server/sv_init.c	625	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	g_spoofGametype	CVAR_ARCHIVE | CVAR_LATCH	Cvar_Get	code/server/sv_init.c	626	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_goldClientMod	CVAR_ARCHIVE | CVAR_LATCH	Cvar_Get	code/server/sv_init.c	627	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_silverClientMod	CVAR_ARCHIVE | CVAR_LATCH	Cvar_Get	code/server/sv_init.c	628	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_gameModernABI	CVAR_ARCHIVE | CVAR_LATCH	Cvar_Get	code/server/sv_init.c	630	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_gameModernABI	CVAR_ARCHIVE | CVAR_LATCH	Cvar_Get	code/server/sv_init.c	632	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_smartDownload	CVAR_ARCHIVE | CVAR_LATCH	Cvar_Get	code/server/sv_init.c	737	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_smartAdditionalPaksGold	CVAR_ARCHIVE | CVAR_LATCH	Cvar_Get	code/server/sv_init.c	738	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_smartAdditionalPaksSilver	CVAR_ARCHIVE | CVAR_LATCH	Cvar_Get	code/server/sv_init.c	739	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	dmflags	CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	891	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	fraglimit	CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	892	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	timelimit	CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	893	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	g_gametype	CVAR_SERVERINFO | CVAR_LATCH	Cvar_Get	code/server/sv_init.c	894	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	g_publicGametype	CVAR_LATCH	Cvar_Get	code/server/sv_init.c	895	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	g_spoofGametype	CVAR_ARCHIVE | CVAR_LATCH	Cvar_Get	code/server/sv_init.c	896	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_keywords	CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	897	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	mapname	CVAR_SERVERINFO | CVAR_ROM	Cvar_Get	code/server/sv_init.c	898	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_privateClients	CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	899	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_hostname	CVAR_SERVERINFO | CVAR_ARCHIVE	Cvar_Get	code/server/sv_init.c	900	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_maxclients	CVAR_SERVERINFO | CVAR_LATCH	Cvar_Get	code/server/sv_init.c	901	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_minRate	CVAR_ARCHIVE | CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	903	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_maxRate	CVAR_ARCHIVE | CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	904	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_dlRate	CVAR_ARCHIVE | CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	905	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_minPing	CVAR_ARCHIVE | CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	906	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_maxPing	CVAR_ARCHIVE | CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	907	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_floodProtect	CVAR_ARCHIVE | CVAR_SERVERINFO | CVAR_INIT	Cvar_Get	code/server/sv_init.c	908	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_maxIPConnections	CVAR_ARCHIVE	Cvar_Get	code/server/sv_init.c	909	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_cheats	CVAR_SYSTEMINFO | CVAR_ROM	Cvar_Get	code/server/sv_init.c	912	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_serverid	CVAR_SYSTEMINFO | CVAR_ROM	Cvar_Get	code/server/sv_init.c	913	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_pure	CVAR_SYSTEMINFO	Cvar_Get	code/server/sv_init.c	914	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_paks	CVAR_SYSTEMINFO | CVAR_ROM	Cvar_Get	code/server/sv_init.c	916	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_pakNames	CVAR_SYSTEMINFO | CVAR_ROM	Cvar_Get	code/server/sv_init.c	917	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_referencedPaks	CVAR_SYSTEMINFO | CVAR_ROM	Cvar_Get	code/server/sv_init.c	918	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_referencedPakNames	CVAR_SYSTEMINFO | CVAR_ROM	Cvar_Get	code/server/sv_init.c	919	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	rconPassword	CVAR_TEMP	Cvar_Get	code/server/sv_init.c	922	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_privatePassword	CVAR_TEMP	Cvar_Get	code/server/sv_init.c	923	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_fps	CVAR_TEMP	Cvar_Get	code/server/sv_init.c	924	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_timeout	CVAR_TEMP	Cvar_Get	code/server/sv_init.c	925	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_zombietime	CVAR_TEMP	Cvar_Get	code/server/sv_init.c	926	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	nextmap	CVAR_TEMP	Cvar_Get	code/server/sv_init.c	927	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_allowDownload	CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	929	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_dlURL	CVAR_SERVERINFO | CVAR_ARCHIVE	Cvar_Get	code/server/sv_init.c	930	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_master1	0	Cvar_Get	code/server/sv_init.c	932	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_master2	0	Cvar_Get	code/server/sv_init.c	933	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_reconnectlimit	0	Cvar_Get	code/server/sv_init.c	937	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_showloss	0	Cvar_Get	code/server/sv_init.c	938	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_padPackets	0	Cvar_Get	code/server/sv_init.c	939	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_killserver	0	Cvar_Get	code/server/sv_init.c	940	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_mapChecksum	CVAR_ROM	Cvar_Get	code/server/sv_init.c	941	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_mapcycle	CVAR_ARCHIVE	Cvar_Get	code/server/sv_init.c	942	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_lanForceRate	CVAR_ARCHIVE	Cvar_Get	code/server/sv_init.c	943	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_banFile	CVAR_ARCHIVE	Cvar_Get	code/server/sv_init.c	944	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_altmap	CVAR_ROM	Cvar_Get	code/server/sv_init.c	946	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_demoState	0	Cvar_Get	code/server/sv_init.c	949	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_democlients	0	Cvar_Get	code/server/sv_init.c	950	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_autoDemo	CVAR_ARCHIVE	Cvar_Get	code/server/sv_init.c	951	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_demoTolerant	CVAR_ARCHIVE	Cvar_Get	code/server/sv_init.c	952	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_demoRecordAnonymous	CVAR_ARCHIVE	Cvar_Get	code/server/sv_init.c	953	literal registration call; conditional branches retained
+JannoEsko/sof2plus-engine	engine_cvar	sv_demoFreeze	CVAR_TEMP	Cvar_Get	code/server/sv_init.c	954	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	cm_noAreas	CVAR_CHEAT	Cvar_Get	code/qcommon/cm_load.c	669	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	cm_noCurves	CVAR_CHEAT	Cvar_Get	code/qcommon/cm_load.c	670	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	cm_playerCurveClip	CVAR_ARCHIVE|CVAR_CHEAT	Cvar_Get	code/qcommon/cm_load.c	671	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	r_debugSurfaceUpdate	0	Cvar_Get	code/qcommon/cm_patch.c	1329	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	r_debugSurfaceUpdate	0	Cvar_Get	code/qcommon/cm_patch.c	1516	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	r_debugSurface	0	Cvar_Get	code/qcommon/cm_patch.c	1667	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	cm_debugSize	0	Cvar_Get	code/qcommon/cm_patch.c	1683	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_zoneMegs	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	1469	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_hunkMegs	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	1582	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	journal	CVAR_INIT	Cvar_Get	code/qcommon/common.c	1940	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	developer	CVAR_TEMP	Cvar_Get	code/qcommon/common.c	2601	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	developer	CVAR_TEMP	Cvar_Get	code/qcommon/common.c	2603	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_basegame	CVAR_INIT	Cvar_Get	code/qcommon/common.c	2609	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_homepath	CVAR_INIT|CVAR_PROTECTED	Cvar_Get	code/qcommon/common.c	2610	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	dedicated	CVAR_INIT	Cvar_Get	code/qcommon/common.c	2637	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	dedicated	CVAR_LATCH	Cvar_Get	code/qcommon/common.c	2640	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_altivec	CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	2653	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_maxfps	CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	2654	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_blood	CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	2655	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	logfile	CVAR_TEMP	Cvar_Get	code/qcommon/common.c	2657	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	timescale	CVAR_CHEAT | CVAR_SYSTEMINFO	Cvar_Get	code/qcommon/common.c	2659	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	fixedtime	CVAR_CHEAT	Cvar_Get	code/qcommon/common.c	2660	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_showtrace	CVAR_CHEAT	Cvar_Get	code/qcommon/common.c	2661	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_speeds	0	Cvar_Get	code/qcommon/common.c	2662	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	timedemo	CVAR_CHEAT	Cvar_Get	code/qcommon/common.c	2663	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_cameraMode	CVAR_CHEAT	Cvar_Get	code/qcommon/common.c	2664	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	cl_paused	CVAR_ROM	Cvar_Get	code/qcommon/common.c	2666	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_paused	CVAR_ROM	Cvar_Get	code/qcommon/common.c	2667	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	cl_packetdelay	CVAR_CHEAT	Cvar_Get	code/qcommon/common.c	2668	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_packetdelay	CVAR_CHEAT	Cvar_Get	code/qcommon/common.c	2669	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_running	CVAR_ROM	Cvar_Get	code/qcommon/common.c	2670	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	cl_running	CVAR_ROM	Cvar_Get	code/qcommon/common.c	2671	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_buildScript	0	Cvar_Get	code/qcommon/common.c	2672	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_ansiColor	CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	2673	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_unfocused	CVAR_ROM	Cvar_Get	code/qcommon/common.c	2675	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_maxfpsUnfocused	CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	2676	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_minimized	CVAR_ROM	Cvar_Get	code/qcommon/common.c	2677	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_maxfpsMinimized	CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	2678	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_abnormalExit	CVAR_ROM	Cvar_Get	code/qcommon/common.c	2679	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_busyWait	CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	2680	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_errorMessage	CVAR_ROM | CVAR_NORESTART	Cvar_Get	code/qcommon/common.c	2681	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_introplayed	CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	2684	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	version	CVAR_ROM | CVAR_SERVERINFO	Cvar_Get	code/qcommon/common.c	2688	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_gamename	CVAR_SERVERINFO | CVAR_INIT	Cvar_Get	code/qcommon/common.c	2689	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	protocol	CVAR_SERVERINFO | CVAR_INIT	Cvar_Get	code/qcommon/common.c	2690	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	con_autochat	CVAR_ARCHIVE	Cvar_Get	code/qcommon/common.c	2704	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	com_pipefile	CVAR_ARCHIVE|CVAR_LATCH	Cvar_Get	code/qcommon/common.c	2760	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	dedicated	0	Cvar_Get	code/qcommon/common.c	3081	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_cheats	CVAR_ROM | CVAR_SYSTEMINFO	Cvar_Get	code/qcommon/cvar.c	1443	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	fs_debug	0	Cvar_Get	code/qcommon/files.c	3235	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	fs_basepath	CVAR_INIT|CVAR_PROTECTED	Cvar_Get	code/qcommon/files.c	3236	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	fs_basegame	CVAR_INIT	Cvar_Get	code/qcommon/files.c	3237	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	fs_homepath	CVAR_INIT|CVAR_PROTECTED	Cvar_Get	code/qcommon/files.c	3242	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	fs_game	CVAR_INIT|CVAR_SYSTEMINFO	Cvar_Get	code/qcommon/files.c	3243	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	fs_gogpath	CVAR_INIT|CVAR_PROTECTED	Cvar_Get	code/qcommon/files.c	3267	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	fs_steampath	CVAR_INIT|CVAR_PROTECTED	Cvar_Get	code/qcommon/files.c	3271	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	fs_apppath	CVAR_INIT|CVAR_PROTECTED	Cvar_Get	code/qcommon/files.c	3281	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	showpackets	CVAR_TEMP	Cvar_Get	code/qcommon/net_chan.c	74	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	showdrop	CVAR_TEMP	Cvar_Get	code/qcommon/net_chan.c	75	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	net_qport	CVAR_INIT	Cvar_Get	code/qcommon/net_chan.c	76	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	net_enabled	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/net_ip.c	1423	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	net_enabled	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/net_ip.c	1427	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	net_ip	CVAR_LATCH	Cvar_Get	code/qcommon/net_ip.c	1432	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	net_ip6	CVAR_LATCH	Cvar_Get	code/qcommon/net_ip.c	1436	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	net_port	CVAR_LATCH	Cvar_Get	code/qcommon/net_ip.c	1440	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	net_port6	CVAR_LATCH	Cvar_Get	code/qcommon/net_ip.c	1444	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	net_mcast6addr	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/net_ip.c	1449	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	net_mcast6iface	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/net_ip.c	1454	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	net_mcast6iface	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/net_ip.c	1456	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	net_socksEnabled	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/net_ip.c	1461	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	net_socksServer	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/net_ip.c	1465	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	net_socksPort	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/net_ip.c	1469	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	net_socksUsername	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/net_ip.c	1473	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	net_socksPassword	CVAR_LATCH | CVAR_ARCHIVE	Cvar_Get	code/qcommon/net_ip.c	1477	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	net_dropsim	CVAR_TEMP	Cvar_Get	code/qcommon/net_ip.c	1481	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_debug	0	Cvar_Get	code/server/sv_bot.c	104	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_reachability	0	Cvar_Get	code/server/sv_bot.c	108	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_groundonly	0	Cvar_Get	code/server/sv_bot.c	110	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_highlightarea	0	Cvar_Get	code/server/sv_bot.c	112	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_enable	0	Cvar_Get	code/server/sv_bot.c	485	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_developer	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	486	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_debug	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	487	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_maxdebugpolys	0	Cvar_Get	code/server/sv_bot.c	488	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_groundonly	0	Cvar_Get	code/server/sv_bot.c	489	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_reachability	0	Cvar_Get	code/server/sv_bot.c	490	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_visualizejumppads	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	491	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_forceclustering	0	Cvar_Get	code/server/sv_bot.c	492	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_forcereachability	0	Cvar_Get	code/server/sv_bot.c	493	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_forcewrite	0	Cvar_Get	code/server/sv_bot.c	494	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_aasoptimize	0	Cvar_Get	code/server/sv_bot.c	495	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_saveroutingcache	0	Cvar_Get	code/server/sv_bot.c	496	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_thinktime	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	497	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_reloadcharacters	0	Cvar_Get	code/server/sv_bot.c	498	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_testichat	0	Cvar_Get	code/server/sv_bot.c	499	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_testrchat	0	Cvar_Get	code/server/sv_bot.c	500	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_testsolid	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	501	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_testclusters	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	502	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_fastchat	0	Cvar_Get	code/server/sv_bot.c	503	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_nochat	0	Cvar_Get	code/server/sv_bot.c	504	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_pause	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	505	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_report	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	506	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_grapple	0	Cvar_Get	code/server/sv_bot.c	507	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_rocketjump	0	Cvar_Get	code/server/sv_bot.c	508	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_challenge	0	Cvar_Get	code/server/sv_bot.c	509	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_minplayers	0	Cvar_Get	code/server/sv_bot.c	510	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_interbreedchar	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	511	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_interbreedbots	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	512	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_interbreedcycle	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	513	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_interbreedwrite	CVAR_CHEAT	Cvar_Get	code/server/sv_bot.c	514	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	g_gametype	CVAR_SERVERINFO | CVAR_USERINFO | CVAR_LATCH	Cvar_Get	code/server/sv_ccmds.c	174	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	bot_enable	CVAR_LATCH	Cvar_Get	code/server/sv_game.c	1053	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_maxclients	0	Cvar_Get	code/server/sv_init.c	244	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	dmflags	CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	660	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	fraglimit	CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	661	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	timelimit	CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	662	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	g_gametype	CVAR_SERVERINFO | CVAR_LATCH	Cvar_Get	code/server/sv_init.c	663	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_keywords	CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	664	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	mapname	CVAR_SERVERINFO | CVAR_ROM	Cvar_Get	code/server/sv_init.c	665	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_privateClients	CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	666	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_hostname	CVAR_SERVERINFO | CVAR_ARCHIVE	Cvar_Get	code/server/sv_init.c	667	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_maxclients	CVAR_SERVERINFO | CVAR_LATCH	Cvar_Get	code/server/sv_init.c	668	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_minRate	CVAR_ARCHIVE | CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	670	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_maxRate	CVAR_ARCHIVE | CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	671	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_dlRate	CVAR_ARCHIVE | CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	672	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_minPing	CVAR_ARCHIVE | CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	673	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_maxPing	CVAR_ARCHIVE | CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	674	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_floodProtect	CVAR_ARCHIVE | CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	675	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_cheats	CVAR_SYSTEMINFO | CVAR_ROM	Cvar_Get	code/server/sv_init.c	678	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_serverid	CVAR_SYSTEMINFO | CVAR_ROM	Cvar_Get	code/server/sv_init.c	679	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_pure	CVAR_SYSTEMINFO	Cvar_Get	code/server/sv_init.c	680	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_paks	CVAR_SYSTEMINFO | CVAR_ROM	Cvar_Get	code/server/sv_init.c	682	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_pakNames	CVAR_SYSTEMINFO | CVAR_ROM	Cvar_Get	code/server/sv_init.c	683	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_referencedPaks	CVAR_SYSTEMINFO | CVAR_ROM	Cvar_Get	code/server/sv_init.c	684	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_referencedPakNames	CVAR_SYSTEMINFO | CVAR_ROM	Cvar_Get	code/server/sv_init.c	685	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	rconPassword	CVAR_TEMP	Cvar_Get	code/server/sv_init.c	688	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_privatePassword	CVAR_TEMP	Cvar_Get	code/server/sv_init.c	689	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_fps	CVAR_TEMP	Cvar_Get	code/server/sv_init.c	690	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_timeout	CVAR_TEMP	Cvar_Get	code/server/sv_init.c	691	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_zombietime	CVAR_TEMP	Cvar_Get	code/server/sv_init.c	692	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	nextmap	CVAR_TEMP	Cvar_Get	code/server/sv_init.c	693	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_allowDownload	CVAR_SERVERINFO	Cvar_Get	code/server/sv_init.c	695	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_dlURL	CVAR_SERVERINFO | CVAR_ARCHIVE	Cvar_Get	code/server/sv_init.c	696	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_master1	0	Cvar_Get	code/server/sv_init.c	698	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_master2	0	Cvar_Get	code/server/sv_init.c	699	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_reconnectlimit	0	Cvar_Get	code/server/sv_init.c	703	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_showloss	0	Cvar_Get	code/server/sv_init.c	704	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_padPackets	0	Cvar_Get	code/server/sv_init.c	705	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_killserver	0	Cvar_Get	code/server/sv_init.c	706	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_mapChecksum	CVAR_ROM	Cvar_Get	code/server/sv_init.c	707	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_mapcycle	CVAR_ARCHIVE	Cvar_Get	code/server/sv_init.c	708	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_lanForceRate	CVAR_ARCHIVE	Cvar_Get	code/server/sv_init.c	709	literal registration call; conditional branches retained
+sof2plus/sof2plus-engine	engine_cvar	sv_banFile	CVAR_ARCHIVE	Cvar_Get	code/server/sv_init.c	710	literal registration call; conditional branches retained

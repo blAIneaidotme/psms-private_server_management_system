@@ -1,0 +1,787 @@
+profile	kind	identifier	flags_or_authority_lead	source_member	source_path	source_line_lead	note
+1fx/1fxmod	game_cvar_table	sv_cheats	0	g_cheats	trunk/game/g_main.c	395	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_clientMod	CVAR_LATCH | CVAR_ARCHIVE	g_clientMod	trunk/game/g_main.c	402	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_restarted	CVAR_ROM	g_restarted	trunk/game/g_main.c	407	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	sv_fps	CVAR_ROM	g_fps	trunk/game/g_main.c	410	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_enableHash	CVAR_ROM	g_enableHash	trunk/game/g_main.c	411	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_gametype	CVAR_SERVERINFO | CVAR_LATCH	g_gametype	trunk/game/g_main.c	414	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	sv_maxclients	CVAR_SERVERINFO | CVAR_CHEAT | CVAR_ARCHIVE	g_maxclients	trunk/game/g_main.c	416	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_maxGameClients	CVAR_SERVERINFO | CVAR_LATCH | CVAR_ARCHIVE	g_maxGameClients	trunk/game/g_main.c	417	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	dmflags	CVAR_SERVERINFO | CVAR_ARCHIVE	g_dmflags	trunk/game/g_main.c	419	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	scorelimit	CVAR_SERVERINFO | CVAR_ARCHIVE | CVAR_NORESTART	g_scorelimit	trunk/game/g_main.c	421	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	fraglimit	CVAR_SERVERINFO | CVAR_ARCHIVE | CVAR_NORESTART	g_scorelimit	trunk/game/g_main.c	423	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	timelimit	CVAR_SERVERINFO | CVAR_ARCHIVE | CVAR_NORESTART	g_timelimit	trunk/game/g_main.c	425	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_minRate	CVAR_ARCHIVE	g_minRate	trunk/game/g_main.c	427	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_respawnInterval	CVAR_ARCHIVE	g_respawnInterval	trunk/game/g_main.c	429	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_respawnInvulnerability	CVAR_ARCHIVE	g_respawnInvulnerability	trunk/game/g_main.c	430	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_synchronousClients	CVAR_SYSTEMINFO	g_synchronousClients	trunk/game/g_main.c	432	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_friendlyFire	CVAR_SERVERINFO|CVAR_ARCHIVE	g_friendlyFire	trunk/game/g_main.c	434	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_teamAutoJoin	CVAR_ARCHIVE	g_teamAutoJoin	trunk/game/g_main.c	436	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_teamForceBalance	CVAR_ARCHIVE	g_teamForceBalance	trunk/game/g_main.c	437	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_warmup	CVAR_ARCHIVE	g_warmup	trunk/game/g_main.c	439	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_doWarmup	0	g_doWarmup	trunk/game/g_main.c	440	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_log	CVAR_ARCHIVE	g_log	trunk/game/g_main.c	441	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_logSync	CVAR_ARCHIVE	g_logSync	trunk/game/g_main.c	442	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_logHits	CVAR_ARCHIVE	g_logHits	trunk/game/g_main.c	443	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_logExtra	CVAR_ARCHIVE	g_logExtra	trunk/game/g_main.c	444	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_password	CVAR_USERINFO	g_password	trunk/game/g_main.c	446	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_banIPs	CVAR_ARCHIVE	g_banIPs	trunk/game/g_main.c	448	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_filterBan	CVAR_ARCHIVE	g_filterBan	trunk/game/g_main.c	449	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_needpass	CVAR_SERVERINFO | CVAR_ROM	g_needpass	trunk/game/g_main.c	451	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	dedicated	0	g_dedicated	trunk/game/g_main.c	453	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_speed	0	g_speed	trunk/game/g_main.c	456	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_speed	0	g_speed	trunk/game/g_main.c	458	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_gravity	0	g_gravity	trunk/game/g_main.c	460	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_knockback	0	g_knockback	trunk/game/g_main.c	461	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_weaponrespawn	0	g_weaponRespawn	trunk/game/g_main.c	462	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_backpackrespawn	0	g_backpackRespawn	trunk/game/g_main.c	463	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_forcerespawn	0	g_forcerespawn	trunk/game/g_main.c	464	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_inactivity	CVAR_ARCHIVE	g_inactivity	trunk/game/g_main.c	465	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_debugMove	0	g_debugMove	trunk/game/g_main.c	466	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_debugDamage	0	g_debugDamage	trunk/game/g_main.c	467	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_debugAlloc	0	g_debugAlloc	trunk/game/g_main.c	468	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_motd	0	g_motd	trunk/game/g_main.c	469	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_allowVote	CVAR_ARCHIVE	g_allowVote	trunk/game/g_main.c	471	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_voteDuration	CVAR_ARCHIVE	g_voteDuration	trunk/game/g_main.c	472	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_failedVoteDelay	CVAR_ARCHIVE	g_failedVoteDelay	trunk/game/g_main.c	473	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_callvote	CVAR_ARCHIVE	g_callvote	trunk/game/g_main.c	474	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_listEntity	0	g_listEntity	trunk/game/g_main.c	475	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_smoothClients	0	g_smoothClients	trunk/game/g_main.c	477	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	pmove_fixed	CVAR_SYSTEMINFO	pmove_fixed	trunk/game/g_main.c	478	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	pmove_msec	CVAR_SYSTEMINFO	pmove_msec	trunk/game/g_main.c	479	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_rankings	0	g_rankings	trunk/game/g_main.c	481	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_ctfClassic	CVAR_ARCHIVE	g_ctfClassic	trunk/game/g_main.c	483	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_tdmUseTeamSpawns	CVAR_ARCHIVE | CVAR_LATCH	g_tdmUseTeamSpawns	trunk/game/g_main.c	484	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	RMG	0	RMG	trunk/game/g_main.c	486	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_debugRMG	0	g_debugRMG	trunk/game/g_main.c	487	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_timeouttospec	CVAR_ARCHIVE	g_timeouttospec	trunk/game/g_main.c	489	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_roundtimelimit	CVAR_ARCHIVE	g_roundtimelimit	trunk/game/g_main.c	490	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_timeextension	CVAR_ARCHIVE	g_timeextension	trunk/game/g_main.c	491	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_timeextensionmultiplier	0	g_timeextensionmultiplier	trunk/game/g_main.c	493	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_roundstartdelay	CVAR_ARCHIVE	g_roundstartdelay	trunk/game/g_main.c	496	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	hideSeek_roundstartdelay	CVAR_ARCHIVE	hideSeek_roundstartdelay	trunk/game/g_main.c	497	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_available	CVAR_SERVERINFO | CVAR_INTERNAL | CVAR_ROM	g_availableWeapons	trunk/game/g_main.c	500	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	hideSeek_availableWeapons	CVAR_INTERNAL | CVAR_ROM	hideSeek_availableWeapons	trunk/game/g_main.c	501	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_availableWeapons	CVAR_SERVERINFO | CVAR_INTERNAL | CVAR_ROM	g_availableWeaponsOutfitting	trunk/game/g_main.c	506	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_availableWeaponsReal	CVAR_INTERNAL | CVAR_ROM	g_availableWeapons	trunk/game/g_main.c	507	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	hideSeek_availableWeapons	CVAR_INTERNAL | CVAR_ROM	hideSeek_availableWeapons	trunk/game/g_main.c	508	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_availableWeapons	CVAR_SERVERINFO | CVAR_INTERNAL | CVAR_ROM	g_availableWeapons	trunk/game/g_main.c	511	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	hideSeek_availableWeapons	CVAR_INTERNAL | CVAR_ROM	hideSeek_availableWeapons	trunk/game/g_main.c	512	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	availableWeapons	CVAR_ARCHIVE|CVAR_LATCH	availableWeapons	trunk/game/g_main.c	514	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_disableNades	CVAR_ARCHIVE|CVAR_LATCH	g_disableNades	trunk/game/g_main.c	517	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_disableNades	CVAR_ARCHIVE|CVAR_LATCH	g_disableNades	trunk/game/g_main.c	520	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_forceFollow	CVAR_ARCHIVE	g_forceFollow	trunk/game/g_main.c	523	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_followEnemy	CVAR_ARCHIVE	g_followEnemy	trunk/game/g_main.c	524	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	sv_mapcycle	CVAR_ARCHIVE	g_mapcycle	trunk/game/g_main.c	526	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_pickupsDisabled	CVAR_ARCHIVE|CVAR_LATCH	g_pickupsDisabled	trunk/game/g_main.c	529	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_pickupsDisabled	CVAR_ARCHIVE|CVAR_LATCH|CVAR_SERVERINFO	g_pickupsDisabled	trunk/game/g_main.c	532	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_enableM203	CVAR_ARCHIVE|CVAR_LATCH	g_enableM203	trunk/game/g_main.c	534	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_suicidePenalty	CVAR_ARCHIVE	g_suicidePenalty	trunk/game/g_main.c	536	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_voiceFloodCount	CVAR_ARCHIVE	g_voiceFloodCount	trunk/game/g_main.c	538	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_voiceFloodPenalty	CVAR_ARCHIVE	g_voiceFloodPenalty	trunk/game/g_main.c	539	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_teamkillPenalty	CVAR_ARCHIVE	g_teamkillPenalty	trunk/game/g_main.c	541	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_teamkillDamageMax	CVAR_ARCHIVE	g_teamkillDamageMax	trunk/game/g_main.c	543	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_teamkillDamageForgive	CVAR_ARCHIVE	g_teamkillDamageForgive	trunk/game/g_main.c	545	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_motd1	CVAR_ARCHIVE	server_motd1	trunk/game/g_main.c	548	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_motd2	CVAR_ARCHIVE	server_motd2	trunk/game/g_main.c	549	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_motd3	CVAR_ARCHIVE	server_motd3	trunk/game/g_main.c	550	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_motd4	CVAR_ARCHIVE	server_motd4	trunk/game/g_main.c	551	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_motd5	CVAR_ARCHIVE	server_motd5	trunk/game/g_main.c	552	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_motd6	CVAR_ARCHIVE	server_motd6	trunk/game/g_main.c	553	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_kick	CVAR_ARCHIVE	g_kick	trunk/game/g_main.c	556	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_badmin	CVAR_ARCHIVE	g_badmin	trunk/game/g_main.c	557	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_admin	CVAR_ARCHIVE	g_admin	trunk/game/g_main.c	558	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_sadmin	CVAR_ARCHIVE	g_sadmin	trunk/game/g_main.c	559	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_ban	CVAR_ARCHIVE	g_ban	trunk/game/g_main.c	560	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_broadcast	CVAR_ARCHIVE	g_broadcast	trunk/game/g_main.c	561	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_subnetban	CVAR_ARCHIVE	g_subnetban	trunk/game/g_main.c	562	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_uppercut	CVAR_ARCHIVE	g_uppercut	trunk/game/g_main.c	563	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_runover	CVAR_ARCHIVE	g_runover	trunk/game/g_main.c	564	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_respawn	CVAR_ARCHIVE	g_respawn	trunk/game/g_main.c	565	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_mapswitch	CVAR_ARCHIVE	g_mapswitch	trunk/game/g_main.c	566	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_flash	CVAR_ARCHIVE	g_flash	trunk/game/g_main.c	567	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_plant	CVAR_ARCHIVE	g_plant	trunk/game/g_main.c	568	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_pop	CVAR_ARCHIVE	g_pop	trunk/game/g_main.c	569	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_burn	CVAR_ARCHIVE	g_burn	trunk/game/g_main.c	570	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_mute	CVAR_ARCHIVE	g_mute	trunk/game/g_main.c	571	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_strip	CVAR_ARCHIVE	g_strip	trunk/game/g_main.c	572	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_eventeams	CVAR_ARCHIVE	g_eventeams	trunk/game/g_main.c	573	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_forceteam	CVAR_ARCHIVE	g_forceteam	trunk/game/g_main.c	574	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_nosection	CVAR_ARCHIVE	g_nosection	trunk/game/g_main.c	575	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_nades	CVAR_ARCHIVE	g_nades	trunk/game/g_main.c	576	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_sl	CVAR_ARCHIVE	g_sl	trunk/game/g_main.c	577	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_tl	CVAR_ARCHIVE	g_tl	trunk/game/g_main.c	578	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_ri	CVAR_ARCHIVE	g_ri	trunk/game/g_main.c	579	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_gr	CVAR_ARCHIVE	g_gr	trunk/game/g_main.c	580	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_clanvsall	CVAR_ARCHIVE	g_clanvsall	trunk/game/g_main.c	581	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_swapteams	CVAR_ARCHIVE	g_swapteams	trunk/game/g_main.c	582	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_lock	CVAR_ARCHIVE	g_lock	trunk/game/g_main.c	583	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_clan	CVAR_ARCHIVE	g_clan	trunk/game/g_main.c	584	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_damage	CVAR_ARCHIVE	g_damage	trunk/game/g_main.c	585	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_3rd	CVAR_ARCHIVE	g_3rd	trunk/game/g_main.c	587	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_cm	CVAR_ARCHIVE	g_cm	trunk/game/g_main.c	589	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_forcevote	CVAR_ARCHIVE	g_forcevote	trunk/game/g_main.c	590	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_pause	CVAR_ARCHIVE	g_pause	trunk/game/g_main.c	591	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_adminlist	CVAR_ARCHIVE	g_adminlist	trunk/game/g_main.c	592	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_shuffleteams	CVAR_ARCHIVE	g_shuffleteams	trunk/game/g_main.c	593	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_ff	CVAR_ARCHIVE	g_ff	trunk/game/g_main.c	594	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_rename	CVAR_ARCHIVE	g_rename	trunk/game/g_main.c	595	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_toggleweapon	CVAR_ARCHIVE	g_toggleweapon	trunk/game/g_main.c	596	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_anticamp	CVAR_ARCHIVE	g_anticamp	trunk/game/g_main.c	597	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_endmap	CVAR_ARCHIVE	g_endmap	trunk/game/g_main.c	598	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_colors	CVAR_ARCHIVE	server_colors	trunk/game/g_main.c	600	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_badminprefix	CVAR_ARCHIVE	server_badminprefix	trunk/game/g_main.c	602	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_adminprefix	CVAR_ARCHIVE	server_adminprefix	trunk/game/g_main.c	603	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_sadminprefix	CVAR_ARCHIVE	server_sadminprefix	trunk/game/g_main.c	604	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_acprefix	CVAR_ARCHIVE	server_acprefix	trunk/game/g_main.c	605	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_scprefix	CVAR_ARCHIVE	server_scprefix	trunk/game/g_main.c	606	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_caprefix	CVAR_ARCHIVE	server_caprefix	trunk/game/g_main.c	607	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_ccprefix	CVAR_ARCHIVE	server_ccprefix	trunk/game/g_main.c	608	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_starprefix	CVAR_ARCHIVE	server_starprefix	trunk/game/g_main.c	609	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_ctprefix	CVAR_ARCHIVE	server_ctprefix	trunk/game/g_main.c	610	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_rconprefix	CVAR_ARCHIVE	server_rconprefix	trunk/game/g_main.c	611	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_specteamprefix	CVAR_ARCHIVE	server_specteamprefix	trunk/game/g_main.c	612	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_maxIPConnections	CVAR_ARCHIVE	g_maxIPConnections	trunk/game/g_main.c	614	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	Owner	CVAR_ARCHIVE	Owner	trunk/game/g_main.c	616	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	Clan	CVAR_ARCHIVE | CVAR_LOCK_RANGE	Clan	trunk/game/g_main.c	617	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	ClanURL	CVAR_ARCHIVE	ClanURL	trunk/game/g_main.c	618	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	HostedBy	CVAR_ARCHIVE	HostedBy	trunk/game/g_main.c	620	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_redteamprefix	CVAR_ARCHIVE	server_redteamprefix	trunk/game/g_main.c	622	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_blueteamprefix	CVAR_ARCHIVE	server_blueteamprefix	trunk/game/g_main.c	623	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_hiderteamprefix	CVAR_ARCHIVE	server_hiderteamprefix	trunk/game/g_main.c	624	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_seekerteamprefix	CVAR_ARCHIVE	server_seekerteamprefix	trunk/game/g_main.c	625	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_humanteamprefix	CVAR_ARCHIVE	server_humanteamprefix	trunk/game/g_main.c	626	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_zombieteamprefix	CVAR_ARCHIVE	server_zombieteamprefix	trunk/game/g_main.c	627	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_instaGib	CVAR_ARCHIVE	g_instaGib	trunk/game/g_main.c	628	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_compMode	CVAR_ROM|CVAR_INTERNAL	g_compMode	trunk/game/g_main.c	629	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_enableTeamCmds	CVAR_ARCHIVE	g_enableTeamCmds	trunk/game/g_main.c	630	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_refpassword	CVAR_ARCHIVE	g_refpassword	trunk/game/g_main.c	631	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_checkCountry	CVAR_ARCHIVE|CVAR_LATCH	g_checkCountry	trunk/game/g_main.c	632	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_autoEvenTeams	CVAR_ARCHIVE	g_autoEvenTeams	trunk/game/g_main.c	633	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_autoSwapTeams	CVAR_ARCHIVE	g_autoSwapTeams	trunk/game/g_main.c	634	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_useNoLower	CVAR_ARCHIVE|CVAR_LATCH	g_useNoLower	trunk/game/g_main.c	637	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_useNoRoof	CVAR_ARCHIVE|CVAR_LATCH	g_useNoRoof	trunk/game/g_main.c	638	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_useNoMiddle	CVAR_ARCHIVE|CVAR_LATCH	g_useNoMiddle	trunk/game/g_main.c	639	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_useNoWhole	CVAR_ARCHIVE|CVAR_LATCH	g_useNoWhole	trunk/game/g_main.c	640	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_enableServerMsgs	CVAR_ARCHIVE	server_enableServerMsgs	trunk/game/g_main.c	642	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_enableTips	CVAR_ARCHIVE	server_enableTips	trunk/game/g_main.c	643	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_msgInterval	CVAR_ARCHIVE	server_msgInterval	trunk/game/g_main.c	644	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_msgDelay	CVAR_ARCHIVE	server_msgDelay	trunk/game/g_main.c	645	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_message1	CVAR_ARCHIVE	server_message1	trunk/game/g_main.c	646	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_message2	CVAR_ARCHIVE	server_message2	trunk/game/g_main.c	647	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_message3	CVAR_ARCHIVE	server_message3	trunk/game/g_main.c	648	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_message4	CVAR_ARCHIVE	server_message4	trunk/game/g_main.c	649	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	server_message5	CVAR_ARCHIVE	server_message5	trunk/game/g_main.c	650	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_adminSpec	CVAR_ARCHIVE | CVAR_LATCH	g_adminSpec	trunk/game/g_main.c	653	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_matchLockSpec	CVAR_ARCHIVE	g_matchLockSpec	trunk/game/g_main.c	656	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_matchSwapTeams	CVAR_ARCHIVE	g_matchSwapTeams	trunk/game/g_main.c	657	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_matchTimeLimit	CVAR_ARCHIVE	g_matchTimeLimit	trunk/game/g_main.c	658	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_matchScoreLimit	CVAR_ARCHIVE	g_matchScoreLimit	trunk/game/g_main.c	659	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_matchDisableEvents	CVAR_ARCHIVE	g_matchDisableEvents	trunk/game/g_main.c	660	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_matchRounds	CVAR_ARCHIVE	g_matchRounds	trunk/game/g_main.c	661	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_matchDisablePubChat	CVAR_ARCHIVE	g_matchDisablePubChat	trunk/game/g_main.c	662	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_matchDisableTell	CVAR_ARCHIVE	g_matchDisableTell	trunk/game/g_main.c	663	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	cm_enabled	CVAR_ROM|CVAR_INTERNAL	cm_enabled	trunk/game/g_main.c	666	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	cm_sl	CVAR_ROM|CVAR_INTERNAL	cm_sl	trunk/game/g_main.c	667	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	cm_tl	CVAR_ROM|CVAR_INTERNAL	cm_tl	trunk/game/g_main.c	668	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	cm_slock	CVAR_ROM|CVAR_INTERNAL	cm_slock	trunk/game/g_main.c	669	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	cm_aswap	CVAR_ROM|CVAR_INTERNAL	cm_aswap	trunk/game/g_main.c	670	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	cm_dr	CVAR_ROM|CVAR_INTERNAL	cm_dr	trunk/game/g_main.c	671	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	cm_devents	CVAR_ROM|CVAR_INTERNAL	cm_devents	trunk/game/g_main.c	672	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	cm_oldsl	CVAR_ROM|CVAR_INTERNAL	cm_oldsl	trunk/game/g_main.c	673	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	cm_oldtl	CVAR_ROM|CVAR_INTERNAL	cm_oldtl	trunk/game/g_main.c	674	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	cm_sr	CVAR_ROM|CVAR_INTERNAL	cm_sr	trunk/game/g_main.c	675	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	cm_sb	CVAR_ROM|CVAR_INTERNAL	cm_sb	trunk/game/g_main.c	676	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_aliasCheck	CVAR_ARCHIVE	g_aliasCheck	trunk/game/g_main.c	679	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_aliasCount	CVAR_ARCHIVE	g_aliasCount	trunk/game/g_main.c	680	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_alternateMap	CVAR_ARCHIVE|CVAR_LATCH	g_alternateMap	trunk/game/g_main.c	709	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_developerMap	CVAR_ARCHIVE|CVAR_LATCH	g_developerMap	trunk/game/g_main.c	711	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_enableCustomCommands	CVAR_ARCHIVE	g_enableCustomCommands	trunk/game/g_main.c	714	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_customCommandsFile	CVAR_ARCHIVE	g_customCommandsFile	trunk/game/g_main.c	715	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_tipsFile	CVAR_ARCHIVE	g_tipsFile	trunk/game/g_main.c	716	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	hideSeek_Extra	CVAR_ARCHIVE|CVAR_LATCH	hideSeek_Extra	trunk/game/g_main.c	717	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	hideSeek_Nades	CVAR_ARCHIVE|CVAR_LATCH	hideSeek_Nades	trunk/game/g_main.c	718	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	hideSeek_Weapons	CVAR_ARCHIVE|CVAR_LATCH	hideSeek_Weapons	trunk/game/g_main.c	719	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	hideSeek_ExtendedRoundStats	CVAR_ARCHIVE	hideSeek_ExtendedRoundStats	trunk/game/g_main.c	720	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_enableAdminLog	CVAR_ARCHIVE	g_enableAdminLog	trunk/game/g_main.c	723	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_enableRconLog	CVAR_ARCHIVE	g_enableRconLog	trunk/game/g_main.c	724	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_adminlog	CVAR_ARCHIVE	g_adminlog	trunk/game/g_main.c	725	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_rconlog	CVAR_ARCHIVE	g_rconlog	trunk/game/g_main.c	726	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_loginlog	CVAR_ARCHIVE	g_loginlog	trunk/game/g_main.c	727	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_rpmEnt	CVAR_ARCHIVE	g_rpmEnt	trunk/game/g_main.c	730	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_passwordAdmins	CVAR_ARCHIVE|CVAR_LATCH	g_passwordAdmins	trunk/game/g_main.c	732	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_boxAttempts	CVAR_ARCHIVE	g_boxAttempts	trunk/game/g_main.c	734	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_cageAttempts	CVAR_ARCHIVE	g_cageAttempts	trunk/game/g_main.c	735	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_RpgStyle	CVAR_ARCHIVE	g_RpgStyle	trunk/game/g_main.c	736	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_noHighFps	CVAR_ARCHIVE	g_noHighFps	trunk/game/g_main.c	738	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_customWeaponFile	CVAR_ARCHIVE	g_customWeaponFile	trunk/game/g_main.c	741	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_objectiveLocations	CVAR_ARCHIVE	g_objectiveLocations	trunk/game/g_main.c	744	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_logSpecialChat	CVAR_ARCHIVE	g_logSpecialChat	trunk/game/g_main.c	747	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_specialChatSound	CVAR_ARCHIVE	g_specialChatSound	trunk/game/g_main.c	748	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_publicIPs	CVAR_ARCHIVE	g_publicIPs	trunk/game/g_main.c	751	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_preferSubnets	CVAR_ARCHIVE|CVAR_LATCH	g_preferSubnets	trunk/game/g_main.c	754	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_DoSPatch	CVAR_ROM	g_dosPatch	trunk/game/g_main.c	757	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_caserun	CVAR_ARCHIVE|CVAR_LATCH	g_caserun	trunk/game/g_main.c	760	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_enforceArenaCheck	CVAR_ARCHIVE	g_enforceArenaCheck	trunk/game/g_main.c	762	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_mvchatCheckSoundFiles	CVAR_ARCHIVE	g_mvchatCheckSoundFiles	trunk/game/g_main.c	765	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_camperAllowTime	CVAR_ARCHIVE	g_camperAllowTime	trunk/game/g_main.c	768	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_camperPunish	CVAR_ARCHIVE	g_camperPunish	trunk/game/g_main.c	769	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_camperRadius	CVAR_ARCHIVE	g_camperRadius	trunk/game/g_main.c	770	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_camperPunishment	CVAR_ARCHIVE	g_camperPunishment	trunk/game/g_main.c	771	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_camperSniper	CVAR_ARCHIVE	g_camperSniper	trunk/game/g_main.c	772	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	sql_aliasFlushCount	CVAR_ARCHIVE	sql_aliasFlushCount	trunk/game/g_main.c	775	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	sql_automaticBackup	CVAR_ARCHIVE	sql_automaticBackup	trunk/game/g_main.c	776	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_inviewDb	CVAR_ARCHIVE|CVAR_LATCH	g_inviewDb	trunk/game/g_main.c	777	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	sql_timeBench	CVAR_ARCHIVE	sql_timeBench	trunk/game/g_main.c	779	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	sql_timeBench	CVAR_ARCHIVE	sql_timeBench	trunk/game/g_main.c	781	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_checkTimeRemaining	CVAR_ARCHIVE	g_checkTimeRemaining	trunk/game/g_main.c	784	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	3d_fragWars	CVAR_ARCHIVE | CVAR_LATCH	boe_fragWars	trunk/game/g_main.c	789	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	3d_deadMonkey	CVAR_ARCHIVE | CVAR_LATCH	boe_deadMonkey	trunk/game/g_main.c	790	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_allowThirdPerson	CVAR_ARCHIVE | CVAR_SERVERINFO	g_allowthirdperson	trunk/game/g_main.c	794	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_enforce1fxAdditions	CVAR_ARCHIVE | CVAR_LATCH	g_enforce1fxAdditions	trunk/game/g_main.c	798	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_httpRefPaks	CVAR_ARCHIVE | CVAR_SYSTEMINFO	g_httpRefPaks	trunk/game/g_main.c	799	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_httpBaseURL	CVAR_ARCHIVE | CVAR_SYSTEMINFO	g_httpBaseURL	trunk/game/g_main.c	800	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_httpMaxSpeed	CVAR_ARCHIVE | CVAR_SYSTEMINFO	g_httpMaxSpeed	trunk/game/g_main.c	801	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_recoilRatio	CVAR_ARCHIVE | CVAR_SYSTEMINFO | CVAR_LATCH | CVAR_LOCK_RANGE	g_recoilRatio	trunk/game/g_main.c	802	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_table	g_inaccuracyRatio	CVAR_ARCHIVE | CVAR_SYSTEMINFO | CVAR_LATCH | CVAR_LOCK_RANGE	g_inaccuracyRatio	trunk/game/g_main.c	803	initializer declaration, compile-time variants retained
+1fx/1fxmod	game_cvar_call	current_gametype		&current_gametype	trunk/game/g_main.c	1258	direct literal registration; value expression not indexed
+1fx/1fxmod	game_cvar_call	sv_modVersion		NULL	trunk/game/g_main.c	1267	direct literal registration; value expression not indexed
+1fx/1fxmod	game_cvar_call	g_allowCustomTeams		NULL	trunk/game/g_main.c	1270	direct literal registration; value expression not indexed
+1fx/1fxmod	game_cvar_call	g_customRedName		NULL	trunk/game/g_main.c	1271	direct literal registration; value expression not indexed
+1fx/1fxmod	game_cvar_call	g_customBlueName		NULL	trunk/game/g_main.c	1272	direct literal registration; value expression not indexed
+1fx/1fxmod	game_cvar_call	g_autoMatchDemo		NULL	trunk/game/g_main.c	1275	direct literal registration; value expression not indexed
+1fx/1fxmod	game_cvar_call	inMatch		NULL	trunk/game/g_main.c	1276	direct literal registration; value expression not indexed
+1fx/1fxmod	game_cvar_call	modname		NULL	trunk/game/g_main.c	1286	direct literal registration; value expression not indexed
+1fx/1fxmod	game_cvar_call	nextmap		NULL	trunk/game/g_main.c	1697	direct literal registration; value expression not indexed
+1fx/1fxmod	admin_command	!adr | adminremove	minimumAdmLevel	adm_adminRemove	trunk/game/g_cmds.c	47	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!adl | adminlist	g_adminlist.integer	adm_adminList	trunk/game/g_cmds.c	48	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!al | adminlist	g_adminlist.integer	adm_adminList	trunk/game/g_cmds.c	49	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!ab | addbadmin	g_badmin.integer	adm_addAdmin	trunk/game/g_cmds.c	50	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!aa | addadmin	g_admin.integer	adm_addAdmin	trunk/game/g_cmds.c	51	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!as | addsadmin	g_sadmin.integer	adm_addAdmin	trunk/game/g_cmds.c	52	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!sl | scorelimit	g_sl.integer	adm_scoreLimit	trunk/game/g_cmds.c	53	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!tl | timelimit	g_tl.integer	adm_timeLimit	trunk/game/g_cmds.c	54	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!sw | swapteams	g_swapteams.integer	adm_swapTeams	trunk/game/g_cmds.c	55	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!rounds | rounds	g_cm.integer	adm_Rounds	trunk/game/g_cmds.c	56	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!pl | plant	g_plant.integer	adm_Plant	trunk/game/g_cmds.c	58	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!ro | runover	g_runover.integer	adm_Runover	trunk/game/g_cmds.c	59	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!r | respawn	g_respawn.integer	adm_Respawn	trunk/game/g_cmds.c	60	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!rs | respawn	g_respawn.integer	adm_Respawn	trunk/game/g_cmds.c	61	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!mr | maprestart	g_mapswitch.integer	adm_mapRestart	trunk/game/g_cmds.c	62	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!mr | map_restart	g_mapswitch.integer	adm_mapRestart	trunk/game/g_cmds.c	63	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!st | strip	g_strip.integer	adm_Strip	trunk/game/g_cmds.c	64	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!ra | removeadmin	minimumAdmLevel	adm_removeAdmin	trunk/game/g_cmds.c	65	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!ft | forceteam	g_forceteam.integer	adm_forceTeam	trunk/game/g_cmds.c	66	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!nl | nolower	g_nosection.integer	adm_noLower	trunk/game/g_cmds.c	67	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!nr | noroof	g_nosection.integer	adm_noRoof	trunk/game/g_cmds.c	68	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!nm | nomiddle	g_nosection.integer	adm_noMiddle	trunk/game/g_cmds.c	69	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!nw | nowhole	g_nosection.integer	adm_noWhole	trunk/game/g_cmds.c	70	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!sh | shuffleteams	g_shuffleteams.integer	adm_shuffleTeams	trunk/game/g_cmds.c	71	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!nn | nonades	g_nades.integer	adm_noNades	trunk/game/g_cmds.c	72	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!ri | respawninterval	g_ri.integer	adm_respawnInterval	trunk/game/g_cmds.c	73	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!rd | realdamage	g_damage.integer	adm_realDamage	trunk/game/g_cmds.c	74	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!nd | normaldamage	g_damage.integer	adm_normalDamage	trunk/game/g_cmds.c	75	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!gr | gametyperestart	g_gr.integer	adm_gametypeRestart	trunk/game/g_cmds.c	76	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!acl | addclan	g_clan.integer	adm_addClanMember	trunk/game/g_cmds.c	77	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!rc | removeclan	g_clan.integer	adm_removeClanMember	trunk/game/g_cmds.c	78	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!rcl | removeclanlist	g_clan.integer	adm_removeClanMemberFromList	trunk/game/g_cmds.c	79	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!clr | clanlistremove	g_clan.integer	adm_removeClanMemberFromList	trunk/game/g_cmds.c	80	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!cl | clanlist	g_clan.integer	adm_clanList	trunk/game/g_cmds.c	81	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!cm | compmode	g_cm.integer	adm_compMode	trunk/game/g_cmds.c	82	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!bl | banlist	g_ban.integer	adm_banList	trunk/game/g_cmds.c	83	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!ba | ban	g_ban.integer	adm_Ban	trunk/game/g_cmds.c	84	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!ub | unban	g_ban.integer	adm_Unban	trunk/game/g_cmds.c	85	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!uba | unban	g_ban.integer	adm_Unban	trunk/game/g_cmds.c	86	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!br | broadcast	g_broadcast.integer	adm_Broadcast	trunk/game/g_cmds.c	87	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!sbl | subnetbanlist	g_subnetban.integer	adm_subnetbanList	trunk/game/g_cmds.c	88	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!sb | subnetban	g_subnetban.integer	adm_subnetBan	trunk/game/g_cmds.c	89	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!sbu | subnetunban	g_subnetban.integer	adm_subnetUnban	trunk/game/g_cmds.c	90	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!su | subnetunban	g_subnetban.integer	adm_subnetUnban	trunk/game/g_cmds.c	91	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!et | eventeams	g_eventeams.integer	adm_evenTeams	trunk/game/g_cmds.c	92	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!cva | clanvsall	g_clanvsall.integer	adm_clanVsAll	trunk/game/g_cmds.c	93	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!l | lock	g_lock.integer	adm_lockTeam	trunk/game/g_cmds.c	94	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!fl | flash	g_flash.integer	adm_Flash	trunk/game/g_cmds.c	95	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!g | gametype	g_mapswitch.integer	adm_Gametype	trunk/game/g_cmds.c	96	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!gt | gametype	g_mapswitch.integer	adm_Gametype	trunk/game/g_cmds.c	97	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!map | map	g_mapswitch.integer	adm_Map	trunk/game/g_cmds.c	98	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!altmap | altmap	g_mapswitch.integer	adm_Map	trunk/game/g_cmds.c	99	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!devmap | devmap	g_mapswitch.integer	adm_Map	trunk/game/g_cmds.c	100	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!mc | mapcycle	g_mapswitch.integer	adm_mapCycle	trunk/game/g_cmds.c	101	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!pv | passvote	g_forcevote.integer	adm_passVote	trunk/game/g_cmds.c	102	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!cv | cancelvote	g_forcevote.integer	adm_cancelVote	trunk/game/g_cmds.c	103	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!pa | pause	g_pause.integer	adm_Pause	trunk/game/g_cmds.c	104	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!b | burn	g_burn.integer	adm_Burn	trunk/game/g_cmds.c	105	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!k | kick	g_kick.integer	adm_Kick	trunk/game/g_cmds.c	106	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!m | mute	g_mute.integer	adm_Mute	trunk/game/g_cmds.c	107	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!s | strip	g_strip.integer	adm_Strip	trunk/game/g_cmds.c	108	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!ff | friendlyfire	g_ff.integer	adm_friendlyFire	trunk/game/g_cmds.c	109	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!rn | rename	g_rename.integer	adm_Rename	trunk/game/g_cmds.c	110	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!swi | switch	g_forceteam.integer	adm_Switch	trunk/game/g_cmds.c	111	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!3rd | 3rd	g_3rd.integer	adm_Third	trunk/game/g_cmds.c	113	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!third | third	g_3rd.integer	adm_Third	trunk/game/g_cmds.c	114	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!wp | weapon	g_toggleweapon.integer	adm_toggleWeapon	trunk/game/g_cmds.c	116	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!aca | anticamp	g_anticamp.integer	adm_Anticamp	trunk/game/g_cmds.c	117	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!em | endmap	g_endmap.integer	adm_endMap	trunk/game/g_cmds.c	118	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!ml | maplist	g_mapswitch.integer	adm_mapList	trunk/game/g_cmds.c	119	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!p | pop	g_pop.integer	adm_Pop	trunk/game/g_cmds.c	122	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!e | explode	g_pop.integer	adm_Pop	trunk/game/g_cmds.c	124	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!u | uppercut	g_uppercut.integer	adm_Uppercut	trunk/game/g_cmds.c	127	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!uc | uppercut	g_uppercut.integer	adm_Uppercut	trunk/game/g_cmds.c	128	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	admin_command	!la | launch	g_uppercut.integer	adm_Uppercut	trunk/game/g_cmds.c	130	literal short and long names; authority variable/conditional rules, not certified
+1fx/1fxmod	game_dispatch_lead	say	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3332	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	say_team	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3344	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	tell	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3353	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	vsay_team	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3363	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	score	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3373	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	team	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3378	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	ignore	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3384	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	drop	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3397	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	dropitem	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3399	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	give	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3401	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	god	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3403	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	notarget	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3405	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	noclip	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3407	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	kill	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3409	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	levelshot	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3411	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	follow	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3413	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	follownext	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3415	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	followprev	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3417	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	where	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3419	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	callvote	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3421	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	vote	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3423	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	setviewpos	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3425	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	motd	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3428	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	adm	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3432	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	about	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3434	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	info	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3436	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	players	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3439	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	stats	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3441	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	tokens	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3462	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	dev	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3467	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	tmi	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3474	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	verified	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3477	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	uef	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3479	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	refresh	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3482	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	ready	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3484	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	tcmd	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3486	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	ref	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3488	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	howto	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3491	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	ca_verified	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3494	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	ghost	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3627	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	addbot	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3633	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	entitylist	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4019	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	addbot	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4027	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	botlist	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4033	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	addip	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4043	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	listip	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4058	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	gametype_restart	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4067	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	full	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4088	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	extendtime	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4093	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	sql_stats	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4100	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	clear	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4106	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	tell	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4112	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	1fxver	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4118	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	hash	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4132	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	mapcycle_s	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4138	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	exit	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4145	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	game_dispatch_lead	say	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4153	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_cvar_table	sv_cheats	0	g_cheats	trunk/game/g_main.c	394	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_clientMod	CVAR_LATCH | CVAR_ARCHIVE	g_clientMod	trunk/game/g_main.c	401	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_restarted	CVAR_ROM	g_restarted	trunk/game/g_main.c	406	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	sv_fps	CVAR_ROM	g_fps	trunk/game/g_main.c	409	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_enableHash	CVAR_ROM	g_enableHash	trunk/game/g_main.c	410	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_gametype	CVAR_SERVERINFO | CVAR_LATCH	g_gametype	trunk/game/g_main.c	413	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	sv_maxclients	CVAR_SERVERINFO | CVAR_CHEAT | CVAR_ARCHIVE	g_maxclients	trunk/game/g_main.c	415	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_maxGameClients	CVAR_SERVERINFO | CVAR_LATCH | CVAR_ARCHIVE	g_maxGameClients	trunk/game/g_main.c	416	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	dmflags	CVAR_SERVERINFO | CVAR_ARCHIVE	g_dmflags	trunk/game/g_main.c	418	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	scorelimit	CVAR_SERVERINFO | CVAR_ARCHIVE | CVAR_NORESTART	g_scorelimit	trunk/game/g_main.c	420	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	fraglimit	CVAR_SERVERINFO | CVAR_ARCHIVE | CVAR_NORESTART	g_scorelimit	trunk/game/g_main.c	422	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	timelimit	CVAR_SERVERINFO | CVAR_ARCHIVE | CVAR_NORESTART	g_timelimit	trunk/game/g_main.c	424	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_minRate	CVAR_ARCHIVE	g_minRate	trunk/game/g_main.c	426	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_respawnInterval	CVAR_ARCHIVE	g_respawnInterval	trunk/game/g_main.c	428	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_respawnInvulnerability	CVAR_ARCHIVE	g_respawnInvulnerability	trunk/game/g_main.c	429	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_synchronousClients	CVAR_SYSTEMINFO	g_synchronousClients	trunk/game/g_main.c	431	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_friendlyFire	CVAR_SERVERINFO|CVAR_ARCHIVE	g_friendlyFire	trunk/game/g_main.c	433	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_teamAutoJoin	CVAR_ARCHIVE	g_teamAutoJoin	trunk/game/g_main.c	435	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_teamForceBalance	CVAR_ARCHIVE	g_teamForceBalance	trunk/game/g_main.c	436	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_warmup	CVAR_ARCHIVE	g_warmup	trunk/game/g_main.c	438	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_doWarmup	0	g_doWarmup	trunk/game/g_main.c	439	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_log	CVAR_ARCHIVE	g_log	trunk/game/g_main.c	440	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_logSync	CVAR_ARCHIVE	g_logSync	trunk/game/g_main.c	441	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_logHits	CVAR_ARCHIVE	g_logHits	trunk/game/g_main.c	442	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_logExtra	CVAR_ARCHIVE	g_logExtra	trunk/game/g_main.c	443	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_password	CVAR_USERINFO	g_password	trunk/game/g_main.c	445	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_banIPs	CVAR_ARCHIVE	g_banIPs	trunk/game/g_main.c	447	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_filterBan	CVAR_ARCHIVE	g_filterBan	trunk/game/g_main.c	448	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_needpass	CVAR_SERVERINFO | CVAR_ROM	g_needpass	trunk/game/g_main.c	450	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	dedicated	0	g_dedicated	trunk/game/g_main.c	452	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_speed	0	g_speed	trunk/game/g_main.c	455	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_speed	0	g_speed	trunk/game/g_main.c	457	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_gravity	0	g_gravity	trunk/game/g_main.c	459	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_knockback	0	g_knockback	trunk/game/g_main.c	460	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_weaponrespawn	0	g_weaponRespawn	trunk/game/g_main.c	461	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_backpackrespawn	0	g_backpackRespawn	trunk/game/g_main.c	462	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_forcerespawn	0	g_forcerespawn	trunk/game/g_main.c	463	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_inactivity	CVAR_ARCHIVE	g_inactivity	trunk/game/g_main.c	464	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_debugMove	0	g_debugMove	trunk/game/g_main.c	465	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_debugDamage	0	g_debugDamage	trunk/game/g_main.c	466	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_debugAlloc	0	g_debugAlloc	trunk/game/g_main.c	467	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_motd	0	g_motd	trunk/game/g_main.c	468	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_allowVote	CVAR_ARCHIVE	g_allowVote	trunk/game/g_main.c	470	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_voteDuration	CVAR_ARCHIVE	g_voteDuration	trunk/game/g_main.c	471	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_failedVoteDelay	CVAR_ARCHIVE	g_failedVoteDelay	trunk/game/g_main.c	472	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_callvote	CVAR_ARCHIVE	g_callvote	trunk/game/g_main.c	473	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_listEntity	0	g_listEntity	trunk/game/g_main.c	474	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_smoothClients	0	g_smoothClients	trunk/game/g_main.c	476	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	pmove_fixed	CVAR_SYSTEMINFO	pmove_fixed	trunk/game/g_main.c	477	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	pmove_msec	CVAR_SYSTEMINFO	pmove_msec	trunk/game/g_main.c	478	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_rankings	0	g_rankings	trunk/game/g_main.c	480	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_ctfClassic	CVAR_ARCHIVE	g_ctfClassic	trunk/game/g_main.c	482	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_tdmUseTeamSpawns	CVAR_ARCHIVE | CVAR_LATCH	g_tdmUseTeamSpawns	trunk/game/g_main.c	483	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	RMG	0	RMG	trunk/game/g_main.c	485	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_debugRMG	0	g_debugRMG	trunk/game/g_main.c	486	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_timeouttospec	CVAR_ARCHIVE	g_timeouttospec	trunk/game/g_main.c	488	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_roundtimelimit	CVAR_ARCHIVE	g_roundtimelimit	trunk/game/g_main.c	489	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_timeextension	CVAR_ARCHIVE	g_timeextension	trunk/game/g_main.c	490	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_timeextensionmultiplier	0	g_timeextensionmultiplier	trunk/game/g_main.c	492	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_roundstartdelay	CVAR_ARCHIVE	g_roundstartdelay	trunk/game/g_main.c	495	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	hideSeek_roundstartdelay	CVAR_ARCHIVE	hideSeek_roundstartdelay	trunk/game/g_main.c	496	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_available	CVAR_SERVERINFO | CVAR_INTERNAL | CVAR_ROM	g_availableWeapons	trunk/game/g_main.c	499	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	hideSeek_availableWeapons	CVAR_INTERNAL | CVAR_ROM	hideSeek_availableWeapons	trunk/game/g_main.c	500	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_availableWeapons	CVAR_SERVERINFO | CVAR_INTERNAL | CVAR_ROM	g_availableWeaponsOutfitting	trunk/game/g_main.c	505	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_availableWeaponsReal	CVAR_INTERNAL | CVAR_ROM	g_availableWeapons	trunk/game/g_main.c	506	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	hideSeek_availableWeapons	CVAR_INTERNAL | CVAR_ROM	hideSeek_availableWeapons	trunk/game/g_main.c	507	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_availableWeapons	CVAR_SERVERINFO | CVAR_INTERNAL | CVAR_ROM	g_availableWeapons	trunk/game/g_main.c	510	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	hideSeek_availableWeapons	CVAR_INTERNAL | CVAR_ROM	hideSeek_availableWeapons	trunk/game/g_main.c	511	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	availableWeapons	CVAR_ARCHIVE|CVAR_LATCH	availableWeapons	trunk/game/g_main.c	513	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_disableNades	CVAR_ARCHIVE|CVAR_LATCH	g_disableNades	trunk/game/g_main.c	516	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_disableNades	CVAR_ARCHIVE|CVAR_LATCH	g_disableNades	trunk/game/g_main.c	519	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_forceFollow	CVAR_ARCHIVE	g_forceFollow	trunk/game/g_main.c	522	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_followEnemy	CVAR_ARCHIVE	g_followEnemy	trunk/game/g_main.c	523	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	sv_mapcycle	CVAR_ARCHIVE	g_mapcycle	trunk/game/g_main.c	525	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_pickupsDisabled	CVAR_ARCHIVE|CVAR_LATCH	g_pickupsDisabled	trunk/game/g_main.c	528	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_pickupsDisabled	CVAR_ARCHIVE|CVAR_LATCH|CVAR_SERVERINFO	g_pickupsDisabled	trunk/game/g_main.c	531	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_enableM203	CVAR_ARCHIVE|CVAR_LATCH	g_enableM203	trunk/game/g_main.c	533	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_suicidePenalty	CVAR_ARCHIVE	g_suicidePenalty	trunk/game/g_main.c	535	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_voiceFloodCount	CVAR_ARCHIVE	g_voiceFloodCount	trunk/game/g_main.c	537	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_voiceFloodPenalty	CVAR_ARCHIVE	g_voiceFloodPenalty	trunk/game/g_main.c	538	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_teamkillPenalty	CVAR_ARCHIVE	g_teamkillPenalty	trunk/game/g_main.c	540	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_teamkillDamageMax	CVAR_ARCHIVE	g_teamkillDamageMax	trunk/game/g_main.c	542	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_teamkillDamageForgive	CVAR_ARCHIVE	g_teamkillDamageForgive	trunk/game/g_main.c	544	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_motd1	CVAR_ARCHIVE	server_motd1	trunk/game/g_main.c	547	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_motd2	CVAR_ARCHIVE	server_motd2	trunk/game/g_main.c	548	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_motd3	CVAR_ARCHIVE	server_motd3	trunk/game/g_main.c	549	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_motd4	CVAR_ARCHIVE	server_motd4	trunk/game/g_main.c	550	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_motd5	CVAR_ARCHIVE	server_motd5	trunk/game/g_main.c	551	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_motd6	CVAR_ARCHIVE	server_motd6	trunk/game/g_main.c	552	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_kick	CVAR_ARCHIVE	g_kick	trunk/game/g_main.c	555	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_badmin	CVAR_ARCHIVE	g_badmin	trunk/game/g_main.c	556	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_admin	CVAR_ARCHIVE	g_admin	trunk/game/g_main.c	557	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_sadmin	CVAR_ARCHIVE	g_sadmin	trunk/game/g_main.c	558	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_ban	CVAR_ARCHIVE	g_ban	trunk/game/g_main.c	559	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_broadcast	CVAR_ARCHIVE	g_broadcast	trunk/game/g_main.c	560	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_subnetban	CVAR_ARCHIVE	g_subnetban	trunk/game/g_main.c	561	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_uppercut	CVAR_ARCHIVE	g_uppercut	trunk/game/g_main.c	562	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_runover	CVAR_ARCHIVE	g_runover	trunk/game/g_main.c	563	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_respawn	CVAR_ARCHIVE	g_respawn	trunk/game/g_main.c	564	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_mapswitch	CVAR_ARCHIVE	g_mapswitch	trunk/game/g_main.c	565	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_flash	CVAR_ARCHIVE	g_flash	trunk/game/g_main.c	566	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_plant	CVAR_ARCHIVE	g_plant	trunk/game/g_main.c	567	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_pop	CVAR_ARCHIVE	g_pop	trunk/game/g_main.c	568	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_burn	CVAR_ARCHIVE	g_burn	trunk/game/g_main.c	569	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_mute	CVAR_ARCHIVE	g_mute	trunk/game/g_main.c	570	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_strip	CVAR_ARCHIVE	g_strip	trunk/game/g_main.c	571	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_eventeams	CVAR_ARCHIVE	g_eventeams	trunk/game/g_main.c	572	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_forceteam	CVAR_ARCHIVE	g_forceteam	trunk/game/g_main.c	573	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_nosection	CVAR_ARCHIVE	g_nosection	trunk/game/g_main.c	574	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_nades	CVAR_ARCHIVE	g_nades	trunk/game/g_main.c	575	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_sl	CVAR_ARCHIVE	g_sl	trunk/game/g_main.c	576	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_tl	CVAR_ARCHIVE	g_tl	trunk/game/g_main.c	577	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_ri	CVAR_ARCHIVE	g_ri	trunk/game/g_main.c	578	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_gr	CVAR_ARCHIVE	g_gr	trunk/game/g_main.c	579	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_clanvsall	CVAR_ARCHIVE	g_clanvsall	trunk/game/g_main.c	580	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_swapteams	CVAR_ARCHIVE	g_swapteams	trunk/game/g_main.c	581	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_lock	CVAR_ARCHIVE	g_lock	trunk/game/g_main.c	582	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_clan	CVAR_ARCHIVE	g_clan	trunk/game/g_main.c	583	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_damage	CVAR_ARCHIVE	g_damage	trunk/game/g_main.c	584	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_3rd	CVAR_ARCHIVE	g_3rd	trunk/game/g_main.c	586	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_cm	CVAR_ARCHIVE	g_cm	trunk/game/g_main.c	588	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_forcevote	CVAR_ARCHIVE	g_forcevote	trunk/game/g_main.c	589	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_pause	CVAR_ARCHIVE	g_pause	trunk/game/g_main.c	590	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_adminlist	CVAR_ARCHIVE	g_adminlist	trunk/game/g_main.c	591	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_shuffleteams	CVAR_ARCHIVE	g_shuffleteams	trunk/game/g_main.c	592	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_ff	CVAR_ARCHIVE	g_ff	trunk/game/g_main.c	593	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_rename	CVAR_ARCHIVE	g_rename	trunk/game/g_main.c	594	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_toggleweapon	CVAR_ARCHIVE	g_toggleweapon	trunk/game/g_main.c	595	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_anticamp	CVAR_ARCHIVE	g_anticamp	trunk/game/g_main.c	596	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_endmap	CVAR_ARCHIVE	g_endmap	trunk/game/g_main.c	597	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_colors	CVAR_ARCHIVE	server_colors	trunk/game/g_main.c	599	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_badminprefix	CVAR_ARCHIVE	server_badminprefix	trunk/game/g_main.c	601	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_adminprefix	CVAR_ARCHIVE	server_adminprefix	trunk/game/g_main.c	602	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_sadminprefix	CVAR_ARCHIVE	server_sadminprefix	trunk/game/g_main.c	603	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_acprefix	CVAR_ARCHIVE	server_acprefix	trunk/game/g_main.c	604	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_scprefix	CVAR_ARCHIVE	server_scprefix	trunk/game/g_main.c	605	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_caprefix	CVAR_ARCHIVE	server_caprefix	trunk/game/g_main.c	606	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_ccprefix	CVAR_ARCHIVE	server_ccprefix	trunk/game/g_main.c	607	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_starprefix	CVAR_ARCHIVE	server_starprefix	trunk/game/g_main.c	608	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_ctprefix	CVAR_ARCHIVE	server_ctprefix	trunk/game/g_main.c	609	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_rconprefix	CVAR_ARCHIVE	server_rconprefix	trunk/game/g_main.c	610	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_specteamprefix	CVAR_ARCHIVE	server_specteamprefix	trunk/game/g_main.c	611	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_maxIPConnections	CVAR_ARCHIVE	g_maxIPConnections	trunk/game/g_main.c	613	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	Owner	CVAR_ARCHIVE	Owner	trunk/game/g_main.c	615	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	Clan	CVAR_ARCHIVE | CVAR_LOCK_RANGE	Clan	trunk/game/g_main.c	616	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	ClanURL	CVAR_ARCHIVE	ClanURL	trunk/game/g_main.c	617	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	HostedBy	CVAR_ARCHIVE	HostedBy	trunk/game/g_main.c	619	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_redteamprefix	CVAR_ARCHIVE	server_redteamprefix	trunk/game/g_main.c	621	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_blueteamprefix	CVAR_ARCHIVE	server_blueteamprefix	trunk/game/g_main.c	622	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_hiderteamprefix	CVAR_ARCHIVE	server_hiderteamprefix	trunk/game/g_main.c	623	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_seekerteamprefix	CVAR_ARCHIVE	server_seekerteamprefix	trunk/game/g_main.c	624	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_humanteamprefix	CVAR_ARCHIVE	server_humanteamprefix	trunk/game/g_main.c	625	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_zombieteamprefix	CVAR_ARCHIVE	server_zombieteamprefix	trunk/game/g_main.c	626	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_instaGib	CVAR_ARCHIVE	g_instaGib	trunk/game/g_main.c	627	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_compMode	CVAR_ROM|CVAR_INTERNAL	g_compMode	trunk/game/g_main.c	628	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_enableTeamCmds	CVAR_ARCHIVE	g_enableTeamCmds	trunk/game/g_main.c	629	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_refpassword	CVAR_ARCHIVE	g_refpassword	trunk/game/g_main.c	630	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_checkCountry	CVAR_ARCHIVE|CVAR_LATCH	g_checkCountry	trunk/game/g_main.c	631	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_autoEvenTeams	CVAR_ARCHIVE	g_autoEvenTeams	trunk/game/g_main.c	632	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_autoSwapTeams	CVAR_ARCHIVE	g_autoSwapTeams	trunk/game/g_main.c	633	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_useNoLower	CVAR_ARCHIVE|CVAR_LATCH	g_useNoLower	trunk/game/g_main.c	636	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_useNoRoof	CVAR_ARCHIVE|CVAR_LATCH	g_useNoRoof	trunk/game/g_main.c	637	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_useNoMiddle	CVAR_ARCHIVE|CVAR_LATCH	g_useNoMiddle	trunk/game/g_main.c	638	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_useNoWhole	CVAR_ARCHIVE|CVAR_LATCH	g_useNoWhole	trunk/game/g_main.c	639	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_enableServerMsgs	CVAR_ARCHIVE	server_enableServerMsgs	trunk/game/g_main.c	641	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_enableTips	CVAR_ARCHIVE	server_enableTips	trunk/game/g_main.c	642	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_msgInterval	CVAR_ARCHIVE	server_msgInterval	trunk/game/g_main.c	643	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_msgDelay	CVAR_ARCHIVE	server_msgDelay	trunk/game/g_main.c	644	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_message1	CVAR_ARCHIVE	server_message1	trunk/game/g_main.c	645	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_message2	CVAR_ARCHIVE	server_message2	trunk/game/g_main.c	646	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_message3	CVAR_ARCHIVE	server_message3	trunk/game/g_main.c	647	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_message4	CVAR_ARCHIVE	server_message4	trunk/game/g_main.c	648	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	server_message5	CVAR_ARCHIVE	server_message5	trunk/game/g_main.c	649	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_adminSpec	CVAR_ARCHIVE | CVAR_LATCH	g_adminSpec	trunk/game/g_main.c	652	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_matchLockSpec	CVAR_ARCHIVE	g_matchLockSpec	trunk/game/g_main.c	655	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_matchSwapTeams	CVAR_ARCHIVE	g_matchSwapTeams	trunk/game/g_main.c	656	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_matchTimeLimit	CVAR_ARCHIVE	g_matchTimeLimit	trunk/game/g_main.c	657	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_matchScoreLimit	CVAR_ARCHIVE	g_matchScoreLimit	trunk/game/g_main.c	658	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_matchDisableEvents	CVAR_ARCHIVE	g_matchDisableEvents	trunk/game/g_main.c	659	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_matchRounds	CVAR_ARCHIVE	g_matchRounds	trunk/game/g_main.c	660	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_matchDisablePubChat	CVAR_ARCHIVE	g_matchDisablePubChat	trunk/game/g_main.c	661	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_matchDisableTell	CVAR_ARCHIVE	g_matchDisableTell	trunk/game/g_main.c	662	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	cm_enabled	CVAR_ROM|CVAR_INTERNAL	cm_enabled	trunk/game/g_main.c	665	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	cm_sl	CVAR_ROM|CVAR_INTERNAL	cm_sl	trunk/game/g_main.c	666	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	cm_tl	CVAR_ROM|CVAR_INTERNAL	cm_tl	trunk/game/g_main.c	667	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	cm_slock	CVAR_ROM|CVAR_INTERNAL	cm_slock	trunk/game/g_main.c	668	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	cm_aswap	CVAR_ROM|CVAR_INTERNAL	cm_aswap	trunk/game/g_main.c	669	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	cm_dr	CVAR_ROM|CVAR_INTERNAL	cm_dr	trunk/game/g_main.c	670	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	cm_devents	CVAR_ROM|CVAR_INTERNAL	cm_devents	trunk/game/g_main.c	671	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	cm_oldsl	CVAR_ROM|CVAR_INTERNAL	cm_oldsl	trunk/game/g_main.c	672	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	cm_oldtl	CVAR_ROM|CVAR_INTERNAL	cm_oldtl	trunk/game/g_main.c	673	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	cm_sr	CVAR_ROM|CVAR_INTERNAL	cm_sr	trunk/game/g_main.c	674	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	cm_sb	CVAR_ROM|CVAR_INTERNAL	cm_sb	trunk/game/g_main.c	675	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_aliasCheck	CVAR_ARCHIVE	g_aliasCheck	trunk/game/g_main.c	678	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_aliasCount	CVAR_ARCHIVE	g_aliasCount	trunk/game/g_main.c	679	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_alternateMap	CVAR_ARCHIVE|CVAR_LATCH	g_alternateMap	trunk/game/g_main.c	708	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_developerMap	CVAR_ARCHIVE|CVAR_LATCH	g_developerMap	trunk/game/g_main.c	710	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_enableCustomCommands	CVAR_ARCHIVE	g_enableCustomCommands	trunk/game/g_main.c	713	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_customCommandsFile	CVAR_ARCHIVE	g_customCommandsFile	trunk/game/g_main.c	714	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_tipsFile	CVAR_ARCHIVE	g_tipsFile	trunk/game/g_main.c	715	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	hideSeek_Extra	CVAR_ARCHIVE|CVAR_LATCH	hideSeek_Extra	trunk/game/g_main.c	716	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	hideSeek_Nades	CVAR_ARCHIVE|CVAR_LATCH	hideSeek_Nades	trunk/game/g_main.c	717	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	hideSeek_Weapons	CVAR_ARCHIVE|CVAR_LATCH	hideSeek_Weapons	trunk/game/g_main.c	718	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	hideSeek_ExtendedRoundStats	CVAR_ARCHIVE	hideSeek_ExtendedRoundStats	trunk/game/g_main.c	719	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_enableAdminLog	CVAR_ARCHIVE	g_enableAdminLog	trunk/game/g_main.c	722	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_enableRconLog	CVAR_ARCHIVE	g_enableRconLog	trunk/game/g_main.c	723	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_adminlog	CVAR_ARCHIVE	g_adminlog	trunk/game/g_main.c	724	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_rconlog	CVAR_ARCHIVE	g_rconlog	trunk/game/g_main.c	725	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_loginlog	CVAR_ARCHIVE	g_loginlog	trunk/game/g_main.c	726	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_rpmEnt	CVAR_ARCHIVE	g_rpmEnt	trunk/game/g_main.c	729	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_passwordAdmins	CVAR_ARCHIVE|CVAR_LATCH	g_passwordAdmins	trunk/game/g_main.c	731	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_boxAttempts	CVAR_ARCHIVE	g_boxAttempts	trunk/game/g_main.c	733	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_cageAttempts	CVAR_ARCHIVE	g_cageAttempts	trunk/game/g_main.c	734	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_RpgStyle	CVAR_ARCHIVE	g_RpgStyle	trunk/game/g_main.c	735	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_noHighFps	CVAR_ARCHIVE	g_noHighFps	trunk/game/g_main.c	737	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_customWeaponFile	CVAR_ARCHIVE	g_customWeaponFile	trunk/game/g_main.c	740	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_objectiveLocations	CVAR_ARCHIVE	g_objectiveLocations	trunk/game/g_main.c	743	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_logSpecialChat	CVAR_ARCHIVE	g_logSpecialChat	trunk/game/g_main.c	746	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_specialChatSound	CVAR_ARCHIVE	g_specialChatSound	trunk/game/g_main.c	747	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_publicIPs	CVAR_ARCHIVE	g_publicIPs	trunk/game/g_main.c	750	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_preferSubnets	CVAR_ARCHIVE|CVAR_LATCH	g_preferSubnets	trunk/game/g_main.c	753	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_DoSPatch	CVAR_ROM	g_dosPatch	trunk/game/g_main.c	756	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_caserun	CVAR_ARCHIVE|CVAR_LATCH	g_caserun	trunk/game/g_main.c	759	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_enforceArenaCheck	CVAR_ARCHIVE	g_enforceArenaCheck	trunk/game/g_main.c	761	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_mvchatCheckSoundFiles	CVAR_ARCHIVE	g_mvchatCheckSoundFiles	trunk/game/g_main.c	764	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_camperAllowTime	CVAR_ARCHIVE	g_camperAllowTime	trunk/game/g_main.c	767	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_camperPunish	CVAR_ARCHIVE	g_camperPunish	trunk/game/g_main.c	768	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_camperRadius	CVAR_ARCHIVE	g_camperRadius	trunk/game/g_main.c	769	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_camperPunishment	CVAR_ARCHIVE	g_camperPunishment	trunk/game/g_main.c	770	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_camperSniper	CVAR_ARCHIVE	g_camperSniper	trunk/game/g_main.c	771	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	sql_aliasFlushCount	CVAR_ARCHIVE	sql_aliasFlushCount	trunk/game/g_main.c	774	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	sql_automaticBackup	CVAR_ARCHIVE	sql_automaticBackup	trunk/game/g_main.c	775	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_inviewDb	CVAR_ARCHIVE|CVAR_LATCH	g_inviewDb	trunk/game/g_main.c	776	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	sql_timeBench	CVAR_ARCHIVE	sql_timeBench	trunk/game/g_main.c	778	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	sql_timeBench	CVAR_ARCHIVE	sql_timeBench	trunk/game/g_main.c	780	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_checkTimeRemaining	CVAR_ARCHIVE	g_checkTimeRemaining	trunk/game/g_main.c	783	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	3d_fragWars	CVAR_ARCHIVE | CVAR_LATCH	boe_fragWars	trunk/game/g_main.c	788	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	3d_deadMonkey	CVAR_ARCHIVE | CVAR_LATCH	boe_deadMonkey	trunk/game/g_main.c	789	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_allowThirdPerson	CVAR_ARCHIVE | CVAR_SERVERINFO	g_allowthirdperson	trunk/game/g_main.c	793	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_enforce1fxAdditions	CVAR_ARCHIVE | CVAR_LATCH	g_enforce1fxAdditions	trunk/game/g_main.c	797	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_httpRefPaks	CVAR_ARCHIVE | CVAR_SYSTEMINFO	g_httpRefPaks	trunk/game/g_main.c	798	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_httpBaseURL	CVAR_ARCHIVE | CVAR_SYSTEMINFO	g_httpBaseURL	trunk/game/g_main.c	799	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_httpMaxSpeed	CVAR_ARCHIVE | CVAR_SYSTEMINFO	g_httpMaxSpeed	trunk/game/g_main.c	800	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_recoilRatio	CVAR_ARCHIVE | CVAR_SYSTEMINFO | CVAR_LATCH | CVAR_LOCK_RANGE	g_recoilRatio	trunk/game/g_main.c	801	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_table	g_inaccuracyRatio	CVAR_ARCHIVE | CVAR_SYSTEMINFO | CVAR_LATCH | CVAR_LOCK_RANGE	g_inaccuracyRatio	trunk/game/g_main.c	802	initializer declaration, compile-time variants retained
+JannoEsko/1fxmod-sof2plus	game_cvar_call	current_gametype		&current_gametype	trunk/game/g_main.c	1248	direct literal registration; value expression not indexed
+JannoEsko/1fxmod-sof2plus	game_cvar_call	sv_modVersion		NULL	trunk/game/g_main.c	1257	direct literal registration; value expression not indexed
+JannoEsko/1fxmod-sof2plus	game_cvar_call	g_allowCustomTeams		NULL	trunk/game/g_main.c	1260	direct literal registration; value expression not indexed
+JannoEsko/1fxmod-sof2plus	game_cvar_call	g_customRedName		NULL	trunk/game/g_main.c	1261	direct literal registration; value expression not indexed
+JannoEsko/1fxmod-sof2plus	game_cvar_call	g_customBlueName		NULL	trunk/game/g_main.c	1262	direct literal registration; value expression not indexed
+JannoEsko/1fxmod-sof2plus	game_cvar_call	g_autoMatchDemo		NULL	trunk/game/g_main.c	1265	direct literal registration; value expression not indexed
+JannoEsko/1fxmod-sof2plus	game_cvar_call	inMatch		NULL	trunk/game/g_main.c	1266	direct literal registration; value expression not indexed
+JannoEsko/1fxmod-sof2plus	game_cvar_call	modname		NULL	trunk/game/g_main.c	1276	direct literal registration; value expression not indexed
+JannoEsko/1fxmod-sof2plus	game_cvar_call	nextmap		NULL	trunk/game/g_main.c	1602	direct literal registration; value expression not indexed
+JannoEsko/1fxmod-sof2plus	admin_command	!adr | adminremove	minimumAdmLevel	adm_adminRemove	trunk/game/g_cmds.c	47	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!adl | adminlist	g_adminlist.integer	adm_adminList	trunk/game/g_cmds.c	48	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!al | adminlist	g_adminlist.integer	adm_adminList	trunk/game/g_cmds.c	49	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!ab | addbadmin	g_badmin.integer	adm_addAdmin	trunk/game/g_cmds.c	50	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!aa | addadmin	g_admin.integer	adm_addAdmin	trunk/game/g_cmds.c	51	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!as | addsadmin	g_sadmin.integer	adm_addAdmin	trunk/game/g_cmds.c	52	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!sl | scorelimit	g_sl.integer	adm_scoreLimit	trunk/game/g_cmds.c	53	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!tl | timelimit	g_tl.integer	adm_timeLimit	trunk/game/g_cmds.c	54	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!sw | swapteams	g_swapteams.integer	adm_swapTeams	trunk/game/g_cmds.c	55	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!rounds | rounds	g_cm.integer	adm_Rounds	trunk/game/g_cmds.c	56	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!pl | plant	g_plant.integer	adm_Plant	trunk/game/g_cmds.c	58	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!ro | runover	g_runover.integer	adm_Runover	trunk/game/g_cmds.c	59	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!r | respawn	g_respawn.integer	adm_Respawn	trunk/game/g_cmds.c	60	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!rs | respawn	g_respawn.integer	adm_Respawn	trunk/game/g_cmds.c	61	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!mr | maprestart	g_mapswitch.integer	adm_mapRestart	trunk/game/g_cmds.c	62	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!mr | map_restart	g_mapswitch.integer	adm_mapRestart	trunk/game/g_cmds.c	63	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!st | strip	g_strip.integer	adm_Strip	trunk/game/g_cmds.c	64	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!ra | removeadmin	minimumAdmLevel	adm_removeAdmin	trunk/game/g_cmds.c	65	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!ft | forceteam	g_forceteam.integer	adm_forceTeam	trunk/game/g_cmds.c	66	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!nl | nolower	g_nosection.integer	adm_noLower	trunk/game/g_cmds.c	67	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!nr | noroof	g_nosection.integer	adm_noRoof	trunk/game/g_cmds.c	68	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!nm | nomiddle	g_nosection.integer	adm_noMiddle	trunk/game/g_cmds.c	69	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!nw | nowhole	g_nosection.integer	adm_noWhole	trunk/game/g_cmds.c	70	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!sh | shuffleteams	g_shuffleteams.integer	adm_shuffleTeams	trunk/game/g_cmds.c	71	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!nn | nonades	g_nades.integer	adm_noNades	trunk/game/g_cmds.c	72	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!ri | respawninterval	g_ri.integer	adm_respawnInterval	trunk/game/g_cmds.c	73	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!rd | realdamage	g_damage.integer	adm_realDamage	trunk/game/g_cmds.c	74	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!nd | normaldamage	g_damage.integer	adm_normalDamage	trunk/game/g_cmds.c	75	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!gr | gametyperestart	g_gr.integer	adm_gametypeRestart	trunk/game/g_cmds.c	76	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!acl | addclan	g_clan.integer	adm_addClanMember	trunk/game/g_cmds.c	77	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!rc | removeclan	g_clan.integer	adm_removeClanMember	trunk/game/g_cmds.c	78	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!rcl | removeclanlist	g_clan.integer	adm_removeClanMemberFromList	trunk/game/g_cmds.c	79	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!clr | clanlistremove	g_clan.integer	adm_removeClanMemberFromList	trunk/game/g_cmds.c	80	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!cl | clanlist	g_clan.integer	adm_clanList	trunk/game/g_cmds.c	81	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!cm | compmode	g_cm.integer	adm_compMode	trunk/game/g_cmds.c	82	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!bl | banlist	g_ban.integer	adm_banList	trunk/game/g_cmds.c	83	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!ba | ban	g_ban.integer	adm_Ban	trunk/game/g_cmds.c	84	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!ub | unban	g_ban.integer	adm_Unban	trunk/game/g_cmds.c	85	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!uba | unban	g_ban.integer	adm_Unban	trunk/game/g_cmds.c	86	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!br | broadcast	g_broadcast.integer	adm_Broadcast	trunk/game/g_cmds.c	87	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!sbl | subnetbanlist	g_subnetban.integer	adm_subnetbanList	trunk/game/g_cmds.c	88	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!sb | subnetban	g_subnetban.integer	adm_subnetBan	trunk/game/g_cmds.c	89	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!sbu | subnetunban	g_subnetban.integer	adm_subnetUnban	trunk/game/g_cmds.c	90	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!su | subnetunban	g_subnetban.integer	adm_subnetUnban	trunk/game/g_cmds.c	91	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!et | eventeams	g_eventeams.integer	adm_evenTeams	trunk/game/g_cmds.c	92	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!cva | clanvsall	g_clanvsall.integer	adm_clanVsAll	trunk/game/g_cmds.c	93	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!l | lock	g_lock.integer	adm_lockTeam	trunk/game/g_cmds.c	94	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!fl | flash	g_flash.integer	adm_Flash	trunk/game/g_cmds.c	95	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!g | gametype	g_mapswitch.integer	adm_Gametype	trunk/game/g_cmds.c	96	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!gt | gametype	g_mapswitch.integer	adm_Gametype	trunk/game/g_cmds.c	97	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!map | map	g_mapswitch.integer	adm_Map	trunk/game/g_cmds.c	98	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!altmap | altmap	g_mapswitch.integer	adm_Map	trunk/game/g_cmds.c	99	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!devmap | devmap	g_mapswitch.integer	adm_Map	trunk/game/g_cmds.c	100	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!mc | mapcycle	g_mapswitch.integer	adm_mapCycle	trunk/game/g_cmds.c	101	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!pv | passvote	g_forcevote.integer	adm_passVote	trunk/game/g_cmds.c	102	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!cv | cancelvote	g_forcevote.integer	adm_cancelVote	trunk/game/g_cmds.c	103	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!pa | pause	g_pause.integer	adm_Pause	trunk/game/g_cmds.c	104	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!b | burn	g_burn.integer	adm_Burn	trunk/game/g_cmds.c	105	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!k | kick	g_kick.integer	adm_Kick	trunk/game/g_cmds.c	106	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!m | mute	g_mute.integer	adm_Mute	trunk/game/g_cmds.c	107	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!s | strip	g_strip.integer	adm_Strip	trunk/game/g_cmds.c	108	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!ff | friendlyfire	g_ff.integer	adm_friendlyFire	trunk/game/g_cmds.c	109	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!rn | rename	g_rename.integer	adm_Rename	trunk/game/g_cmds.c	110	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!swi | switch	g_forceteam.integer	adm_Switch	trunk/game/g_cmds.c	111	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!3rd | 3rd	g_3rd.integer	adm_Third	trunk/game/g_cmds.c	113	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!third | third	g_3rd.integer	adm_Third	trunk/game/g_cmds.c	114	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!wp | weapon	g_toggleweapon.integer	adm_toggleWeapon	trunk/game/g_cmds.c	116	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!aca | anticamp	g_anticamp.integer	adm_Anticamp	trunk/game/g_cmds.c	117	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!em | endmap	g_endmap.integer	adm_endMap	trunk/game/g_cmds.c	118	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!ml | maplist	g_mapswitch.integer	adm_mapList	trunk/game/g_cmds.c	119	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!p | pop	g_pop.integer	adm_Pop	trunk/game/g_cmds.c	122	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!e | explode	g_pop.integer	adm_Pop	trunk/game/g_cmds.c	124	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!u | uppercut	g_uppercut.integer	adm_Uppercut	trunk/game/g_cmds.c	127	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!uc | uppercut	g_uppercut.integer	adm_Uppercut	trunk/game/g_cmds.c	128	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	admin_command	!la | launch	g_uppercut.integer	adm_Uppercut	trunk/game/g_cmds.c	130	literal short and long names; authority variable/conditional rules, not certified
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	say	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3332	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	say_team	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3344	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	tell	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3353	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	vsay_team	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3363	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	score	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3373	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	team	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3378	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	ignore	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3384	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	drop	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3397	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	dropitem	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3399	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	give	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3401	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	god	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3403	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	notarget	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3405	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	noclip	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3407	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	kill	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3409	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	levelshot	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3411	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	follow	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3413	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	follownext	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3415	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	followprev	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3417	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	where	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3419	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	callvote	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3421	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	vote	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3423	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	setviewpos	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3425	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	motd	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3428	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	adm	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3432	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	about	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3434	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	info	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3436	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	players	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3439	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	stats	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3441	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	tokens	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3462	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	dev	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3467	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	tmi	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3474	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	verified	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3477	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	uef	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3479	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	refresh	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3482	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	ready	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3484	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	tcmd	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3486	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	ref	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3488	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	howto	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3491	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	ca_verified	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3494	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	ghost	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3627	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	addbot	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	3633	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	entitylist	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4019	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	addbot	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4027	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	botlist	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4033	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	addip	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4043	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	listip	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4058	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	gametype_restart	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4067	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	full	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4088	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	extendtime	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4093	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	sql_stats	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4100	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	clear	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4106	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	tell	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4112	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	1fxver	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4118	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	hash	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4132	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	mapcycle_s	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4138	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	exit	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4145	command-like dispatch comparison; not necessarily registered/authorized
+JannoEsko/1fxmod-sof2plus	game_dispatch_lead	say	cmd comparison	Q_stricmp	trunk/game/g_cmds.c	4153	command-like dispatch comparison; not necessarily registered/authorized
+1fx/1fxmod	sql_table	bans	CREATE TABLE		trunk/game/boe_utils.c	2556	literal creation DDL lead; not full deployed schema
+1fx/1fxmod	sql_table	subnetbans	CREATE TABLE		trunk/game/boe_utils.c	2564	literal creation DDL lead; not full deployed schema
+1fx/1fxmod	sql_table	aliases_index	CREATE TABLE		trunk/game/boe_utils.c	2630	literal creation DDL lead; not full deployed schema
+1fx/1fxmod	sql_table	aliases_names	CREATE TABLE		trunk/game/boe_utils.c	2638	literal creation DDL lead; not full deployed schema
+1fx/1fxmod	sql_table	admins	CREATE TABLE		trunk/game/boe_utils.c	2728	literal creation DDL lead; not full deployed schema
+1fx/1fxmod	sql_table	passadmins	CREATE TABLE		trunk/game/boe_utils.c	2736	literal creation DDL lead; not full deployed schema
+1fx/1fxmod	sql_table	clanmembers	CREATE TABLE		trunk/game/boe_utils.c	2743	literal creation DDL lead; not full deployed schema
+JannoEsko/1fxmod-sof2plus	sql_table	bans	CREATE TABLE		trunk/game/boe_utils.c	2554	literal creation DDL lead; not full deployed schema
+JannoEsko/1fxmod-sof2plus	sql_table	subnetbans	CREATE TABLE		trunk/game/boe_utils.c	2562	literal creation DDL lead; not full deployed schema
+JannoEsko/1fxmod-sof2plus	sql_table	aliases_index	CREATE TABLE		trunk/game/boe_utils.c	2628	literal creation DDL lead; not full deployed schema
+JannoEsko/1fxmod-sof2plus	sql_table	aliases_names	CREATE TABLE		trunk/game/boe_utils.c	2636	literal creation DDL lead; not full deployed schema
+JannoEsko/1fxmod-sof2plus	sql_table	admins	CREATE TABLE		trunk/game/boe_utils.c	2726	literal creation DDL lead; not full deployed schema
+JannoEsko/1fxmod-sof2plus	sql_table	passadmins	CREATE TABLE		trunk/game/boe_utils.c	2734	literal creation DDL lead; not full deployed schema
+JannoEsko/1fxmod-sof2plus	sql_table	clanmembers	CREATE TABLE		trunk/game/boe_utils.c	2741	literal creation DDL lead; not full deployed schema
