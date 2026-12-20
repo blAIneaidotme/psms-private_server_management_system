@@ -71,6 +71,10 @@ with tempfile.TemporaryDirectory() as d, patch.object(p, 'steam', Path(d)):
     with patch.object(p.subprocess,'Popen') as start, patch.dict(p.os.environ,PSMS_PREFIX_2=str(p.prefix)):
         p.launch(2)
         start.assert_called_once_with(['steam','steam://rungameid/'+str((456 << 32) | 0x02000000)])
+    spaced = second.replace(b'FFXI ', 'FFXI \u00a0'.encode()) + third.replace(b'FFXI 2', 'FFXI\u00a0 2'.encode())
+    path.write_bytes(first+spaced+b'\x08\x08')
+    assert p.steam_uri(loader).endswith(str(0xf012345602000000))
+    assert p.steam_uri(loader,'FFXI 2').endswith(str((456 << 32) | 0x02000000))
     for data in (first,first+second+entry(2,456,loader),b'bad file'):
         path.write_bytes(data+b'\x08\x08')
         try:
