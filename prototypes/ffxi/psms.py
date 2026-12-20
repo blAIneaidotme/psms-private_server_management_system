@@ -28,7 +28,11 @@ def clients():
 def steam_uri(loader, name="FFXI"):
     """Read binary shortcut records without printing launch options."""
     matches = set()
-    for path in steam.glob('userdata/*/config/shortcuts.vdf'):
+    paths = list(steam.glob('userdata/*/config/shortcuts.vdf'))
+    if not paths:
+        raise ValueError('No Steam shortcuts.vdf found under '+str(steam/'userdata'))
+    targets = []
+    for path in paths:
         raw = path.read_bytes()
         pos = 0
 
@@ -65,8 +69,12 @@ def steam_uri(loader, name="FFXI"):
         try:
             entries = record()[b'shortcuts']
             for entry in entries.values():
-                exe = entry.get(b'exe', b'').strip().strip(b'"')
-                if exe == os.fsencode(loader) and entry.get(b'appname', b'').strip().lower() == name.lower().encode():
+                exe = os.fsdecode(entry.get(b'exe', b'')).strip().strip('"').strip()
+                label = entry.get(b'appname', b'').decode('utf-8', 'replace').strip('\ufeff\u200b ')
+                normalized = ' '.join(label.split()).casefold()
+                if Path(exe).name.casefold() == 'xiloader.exe':
+                    targets.append(f'{ascii(label[:50])} ({"correct" if Path(exe)==loader else "different"} path)')
+                if Path(exe) == loader and normalized == name.casefold():
                     appid = entry[b'appid']
                     if not isinstance(appid, int) or not 0 < appid < 2**32:
                         raise ValueError
@@ -74,7 +82,8 @@ def steam_uri(loader, name="FFXI"):
         except (AttributeError, IndexError, KeyError, ValueError):
             raise ValueError('Cannot parse Steam shortcuts in '+str(path)) from None
     if len(matches) != 1:
-        raise ValueError('Expected one Steam shortcut named '+name+' pointing to '+str(loader)+'. Launch it manually in Steam to attach.')
+        details = ', '.join(targets) or 'none saved. Fully exit and reopen Steam, then retry'
+        raise ValueError(f'{name} has {len(matches)} matching Steam IDs. Saved xiloader shortcuts: {details}.')
     return 'steam://rungameid/'+str((matches.pop() << 32) | 0x02000000)
 
 def launch(slot):
