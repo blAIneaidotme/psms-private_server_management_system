@@ -13,3 +13,7 @@ Process detection counts current-user Linux comm names xiloader.exe, pol.exe and
 The host delta includes background processes, server work and dashboard overhead. RAM uses total minus available. RSS excludes other Proton helpers and can count shared pages twice. GPU uses the first available DRM gpu_busy_percent counter. This test does not measure frame times. Client changes or sampling gaps over 2.5 seconds invalidate an active phase.
 
 Run `python3 test_psms.py` with all games closed for a short synthetic Linux smoke test. It uses temporary sleep processes and never starts Proton.
+
+## Controller support
+
+Start Steam under the account with the working FFXI shortcut. PSMS reads local shortcuts.vdf files and asks Steam to launch the unique FFXI entry targeting the private xiloader.exe. Steam handles the first client's compatibility settings and controller layout. Confirm input in-world before recording. If lookup fails, launch FFXI manually from Steam and keep PSMS open for automatic detection. Client 2 still uses Konsole and direct Proton. Check that client 1 retains controller focus after switching back.
