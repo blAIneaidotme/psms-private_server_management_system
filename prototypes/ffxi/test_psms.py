@@ -52,3 +52,25 @@ with tempfile.TemporaryDirectory() as d, patch.object(p,'output',Path(d)):
         for j in jobs:
             j.terminate()
             j.wait()
+
+with tempfile.TemporaryDirectory() as d, patch.object(p, 'steam', Path(d)):
+    path = Path(d)/'userdata/1/config/shortcuts.vdf'
+    path.parent.mkdir(parents=True)
+    loader = p.prefix/'pfx/drive_c/Program Files (x86)/PlayOnline/SquareEnix/PlayOnlineViewer/xiloader.exe'
+    def entry(i, appid, exe):
+        return (b'\x00'+str(i).encode()+b'\0\x02appid\0'+appid.to_bytes(4,'little')
+                +b'\x01AppName\0FFXI \0\x01Exe\0"'+bytes(exe)+b'"\0\x00tags\0\x08\x08')
+    first = b'\0shortcuts\0'+entry(0, 123, loader.with_name('pol.exe'))
+    second = entry(1, 0xf0123456, loader)
+    path.write_bytes(first+second+b'\x08\x08')
+    with patch.object(p.subprocess,'Popen') as start, patch.dict(p.os.environ,PSMS_PREFIX_1=str(p.prefix)):
+        p.launch(1)
+        start.assert_called_once_with(['steam','steam://rungameid/'+str(0xf012345602000000)])
+    for data in (first,first+second+entry(2,456,loader),b'bad file'):
+        path.write_bytes(data+b'\x08\x08')
+        try:
+            p.steam_uri(loader)
+        except ValueError:
+            continue
+        raise AssertionError('Unexpected shortcut accepted')
+    print('PASS: Steam shortcut selection and invalid data handling')
