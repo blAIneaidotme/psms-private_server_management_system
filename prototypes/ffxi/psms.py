@@ -6,7 +6,6 @@ from statistics import mean
 from datetime import datetime
 
 steam = Path.home()/'.local/share/Steam'
-proton = steam/'steamapps/common/Proton 10.0/proton'
 prefix = Path('/run/media/deck/WD5T/data_archive/project_data/psms/games/final_fantasy_xi/clients/proton-private')
 output = Path.home()/'PSMS-benchmarks'
 gpu = next(iter(Path('/sys/class/drm').glob('card*/device/gpu_busy_percent')), None)
@@ -26,7 +25,7 @@ def clients():
             continue
     return found
 
-def steam_uri(loader):
+def steam_uri(loader, name="FFXI"):
     """Read binary shortcut records without printing launch options."""
     matches = set()
     for path in steam.glob('userdata/*/config/shortcuts.vdf'):
@@ -67,7 +66,7 @@ def steam_uri(loader):
             entries = record()[b'shortcuts']
             for entry in entries.values():
                 exe = entry.get(b'exe', b'').strip().strip(b'"')
-                if exe == os.fsencode(loader) and entry.get(b'appname', b'').strip().lower() == b'ffxi':
+                if exe == os.fsencode(loader) and entry.get(b'appname', b'').strip().lower() == name.lower().encode():
                     appid = entry[b'appid']
                     if not isinstance(appid, int) or not 0 < appid < 2**32:
                         raise ValueError
@@ -75,21 +74,14 @@ def steam_uri(loader):
         except (AttributeError, IndexError, KeyError, ValueError):
             raise ValueError('Cannot parse Steam shortcuts in '+str(path)) from None
     if len(matches) != 1:
-        raise ValueError('Expected one Steam shortcut named FFXI pointing to '+str(loader)+'. Launch it manually in Steam to attach.')
+        raise ValueError('Expected one Steam shortcut named '+name+' pointing to '+str(loader)+'. Launch it manually in Steam to attach.')
     return 'steam://rungameid/'+str((matches.pop() << 32) | 0x02000000)
 
 def launch(slot):
     data = Path(os.getenv('PSMS_PREFIX_'+str(slot),str(prefix)))
     loader = data/'pfx/drive_c/Program Files (x86)/PlayOnline/SquareEnix/PlayOnlineViewer/xiloader.exe'
-    if slot == 1:
-        subprocess.Popen(['steam', steam_uri(loader)])
-        return
-    for path in (loader,proton):
-        if not path.is_file():
-            raise ValueError('Missing '+str(path))
-    env = dict(os.environ, STEAM_COMPAT_CLIENT_INSTALL_PATH=str(steam), STEAM_COMPAT_DATA_PATH=str(data))
-    subprocess.Popen(['konsole','--separate','--hold','-e',str(proton),'run',str(loader),'--server','127.0.0.1'],
-                     cwd=loader.parent,env=env)
+    name = 'FFXI' if slot == 1 else 'FFXI 2'
+    subprocess.Popen(['steam', steam_uri(loader, name)])
 
 def cpu():
     ticks = list(map(int,(proc/'stat').read_text().splitlines()[0].split()[1:9]))
@@ -179,7 +171,7 @@ class Bench:
         if event=='launch' and not self.pending and (n==0 or (n==1 and self.solo and self.leader in self.games and not self.dual)):
             launch(n+1)
             self.pending = n+1
-            self.message = 'Opening FFXI through Steam.' if n==0 else 'Sign in through Konsole.'
+            self.message = 'Opening FFXI through Steam.' if n==0 else 'Opening FFXI 2 through Steam.'
             return
         if event=='solo' and n==1 and not self.solo:
             self.leader = next(iter(self.games))
@@ -252,8 +244,8 @@ async function send(action=''){
  s.pending?['retry','Clear launch wait','Waiting for the game. Only clear after a failed launch.']:
  s.n===0?['launch','Launch client 1','Start the local server and Steam. Client 1 uses your FFXI Steam shortcut.']:
  s.n===1&&!s.solo?['solo','Record solo','Confirm one character is in-world. Play a repeatable route for three minutes.']:
- s.n===1?['launch','Launch client 2','Keep client 1 online. Use a separate account for client 2.']:
- s.n===2&&s.solo?['dual','Record together','Form your party, set follow and repeat the same route with the same camera and window focus.']:
+ s.n===1?['launch','Launch client 2','Keep client 1 online. Use the FFXI 2 Steam shortcut and a separate account. Disable background gamepad input in FFXI Config.']:
+ s.n===2&&s.solo?['dual','Record together','Alt+Tab between games. Confirm only the focused character responds in both directions. Party up, set follow and repeat the route with client 1 focused.']:
  ['','','Return to one game process to start a baseline. Check for extra loaders.']
  $('phase').textContent=s.dual?'COMPLETE':s.solo?'02 / PARTY':'01 / SOLO BASELINE'
  $('guide').textContent=tip
