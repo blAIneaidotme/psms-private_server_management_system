@@ -87,6 +87,13 @@ with tempfile.TemporaryDirectory() as d, patch.object(p, 'steam', Path(d)):
     with patch.object(p.subprocess,'Popen') as start, patch.dict(p.os.environ,clear=True):
         p.launch(2)
         start.assert_called_once_with(['steam','steam://rungameid/'+str((456 << 32) | 0x02000000)])
+    numbered = second.replace(b'FFXI ', 'FFXI — Private Server 1'.encode())
+    path.write_bytes(first+numbered+renamed+b'\x08\x08')
+    with patch.object(p.subprocess,'Popen') as start, patch.dict(p.os.environ,clear=True):
+        p.launch(1)
+        start.assert_called_with(['steam','steam://rungameid/'+str(0xf012345602000000)])
+        p.launch(2)
+        start.assert_called_with(['steam','steam://rungameid/'+str((456 << 32) | 0x02000000)])
     spaced = second.replace(b'FFXI ', 'FFXI \u00a0'.encode()) + third.replace(b'FFXI 2', 'FFXI\u00a0 2'.encode())
     path.write_bytes(first+spaced+b'\x08\x08')
     assert p.steam_uri(loader).endswith(str(0xf012345602000000))
