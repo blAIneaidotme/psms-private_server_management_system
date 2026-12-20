@@ -1,6 +1,6 @@
 # PSMS · FFXI client benchmark
 
-Steam Deck Desktop Mode prototype. Requires Python 3, Konsole, a browser, Steam, Proton 10.0, and the existing local FFXI installation. Start LandSandBoat separately. Run `python3 psms.py` from this directory. Keep the terminal open. Ctrl+C stops the dashboard. No account details are stored by PSMS.
+Steam Deck Desktop Mode prototype. Requires Python 3, a browser, Steam, Proton 10.0, and the existing local FFXI installation. Start LandSandBoat separately. Run `python3 psms.py` from this directory. Keep the terminal open. Ctrl+C stops the dashboard. No account details are stored by PSMS.
 
 1. Launch client 1 or use an existing session. Log in through the loader. Verify exactly one matching process remains in-world before selecting **Record solo**. Play a repeatable three-minute route.
 2. Keep that character connected. Launch client 2 with a different account, party up and set follow manually. Wait for loading to settle. Select **Record together** and repeat the route. Keep graphics, camera, foreground window, server load and other apps consistent.
@@ -16,4 +16,9 @@ Run `python3 test_psms.py` with all games closed for a short synthetic Linux smo
 
 ## Controller support
 
-Start Steam under the account with the working FFXI shortcut. PSMS reads local shortcuts.vdf files and asks Steam to launch the unique FFXI entry targeting the private xiloader.exe. Steam handles the first client's compatibility settings and controller layout. Confirm input in-world before recording. If lookup fails, launch FFXI manually from Steam and keep PSMS open for automatic detection. Client 2 still uses Konsole and direct Proton. Check that client 1 retains controller focus after switching back.
+Start Steam under the account with the working FFXI shortcut. PSMS reads local shortcuts.vdf files and asks Steam to launch the unique FFXI entry targeting the private xiloader.exe. Steam handles the first client's compatibility settings and controller layout. Confirm input in-world before recording. If lookup fails, launch FFXI manually from Steam and keep PSMS open for automatic detection. 
+### Second controller session
+
+Add the same private xiloader.exe as a separate non-Steam game named **FFXI 2** with a distinct shortcut ID. Match the original Start In, launch options, Proton 10.0 compatibility and controller layout. Keep the original **FFXI** shortcut intact. PSMS never edits Steam settings. If Steam has not saved the shortcut yet, exit and restart Steam before testing.
+
+In FFXI Config for the private prefix, enable the gamepad and disable gamepad input while inactive. Use windowed mode. PSMS relies on Steam and game focus handling and does not intercept controller events. Before recording, sign in to separate accounts, select both characters, then switch windows in both directions. Move the cursor in a menu and verify only the focused session responds. Also check that neither responds when PSMS has focus. If both respond or the second session is blocked, skip recording until input and concurrency have been resolved.
