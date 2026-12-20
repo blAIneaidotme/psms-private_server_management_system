@@ -27,6 +27,9 @@ def clients():
 
 def steam_uri(loader, name="FFXI"):
     """Read binary shortcut records without printing launch options."""
+    names = {name.casefold()}
+    if name == 'FFXI':
+        names.add('FFXI — Private Server'.casefold())
     matches = set()
     paths = list(steam.glob('userdata/*/config/shortcuts.vdf'))
     if not paths:
@@ -74,7 +77,7 @@ def steam_uri(loader, name="FFXI"):
                 normalized = ' '.join(label.split()).casefold()
                 if Path(exe).name.casefold() == 'xiloader.exe':
                     targets.append(f'{ascii(label[:50])} ({"correct" if Path(exe)==loader else "different"} path)')
-                if Path(exe) == loader and normalized == name.casefold():
+                if Path(exe) == loader and normalized in names:
                     appid = entry[b'appid']
                     if not isinstance(appid, int) or not 0 < appid < 2**32:
                         raise ValueError
