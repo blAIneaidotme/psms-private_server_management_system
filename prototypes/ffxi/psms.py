@@ -90,7 +90,8 @@ def steam_uri(loader, name="FFXI"):
     return 'steam://rungameid/'+str((matches.pop() << 32) | 0x02000000)
 
 def launch(slot):
-    data = Path(os.getenv('PSMS_PREFIX_'+str(slot),str(prefix)))
+    default = prefix if slot == 1 else prefix.with_name('proton-private-2')
+    data = Path(os.getenv('PSMS_PREFIX_'+str(slot), str(default)))
     loader = data/'pfx/drive_c/Program Files (x86)/PlayOnline/SquareEnix/PlayOnlineViewer/xiloader.exe'
     name = 'FFXI' if slot == 1 else 'FFXI 2'
     subprocess.Popen(['steam', steam_uri(loader, name)])
