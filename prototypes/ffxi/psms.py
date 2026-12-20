@@ -26,9 +26,64 @@ def clients():
             continue
     return found
 
+def steam_uri(loader):
+    """Read binary shortcut records without printing launch options."""
+    matches = set()
+    for path in steam.glob('userdata/*/config/shortcuts.vdf'):
+        raw = path.read_bytes()
+        pos = 0
+
+        def string():
+            nonlocal pos
+            end = raw.index(b'\0', pos)
+            value = raw[pos:end]
+            pos = end + 1
+            return value
+
+        def record(depth=0):
+            nonlocal pos
+            if depth > 8:
+                raise ValueError
+            fields = {}
+            while True:
+                kind = raw[pos]
+                pos += 1
+                if kind == 8:
+                    return fields
+                key = string().lower()
+                if kind == 0:
+                    value = record(depth+1)
+                elif kind == 1:
+                    value = string()
+                elif kind in (2, 3, 7):
+                    size = 8 if kind == 7 else 4
+                    value = int.from_bytes(raw[pos:pos+size], 'little')
+                    pos += size
+                else:
+                    raise ValueError
+                fields[key] = value
+
+        try:
+            entries = record()[b'shortcuts']
+            for entry in entries.values():
+                exe = entry.get(b'exe', b'').strip().strip(b'"')
+                if exe == os.fsencode(loader) and entry.get(b'appname', b'').strip().lower() == b'ffxi':
+                    appid = entry[b'appid']
+                    if not isinstance(appid, int) or not 0 < appid < 2**32:
+                        raise ValueError
+                    matches.add(appid)
+        except (AttributeError, IndexError, KeyError, ValueError):
+            raise ValueError('Cannot parse Steam shortcuts in '+str(path)) from None
+    if len(matches) != 1:
+        raise ValueError('Expected one Steam shortcut named FFXI pointing to '+str(loader)+'. Launch it manually in Steam to attach.')
+    return 'steam://rungameid/'+str((matches.pop() << 32) | 0x02000000)
+
 def launch(slot):
     data = Path(os.getenv('PSMS_PREFIX_'+str(slot),str(prefix)))
     loader = data/'pfx/drive_c/Program Files (x86)/PlayOnline/SquareEnix/PlayOnlineViewer/xiloader.exe'
+    if slot == 1:
+        subprocess.Popen(['steam', steam_uri(loader)])
+        return
     for path in (loader,proton):
         if not path.is_file():
             raise ValueError('Missing '+str(path))
@@ -77,7 +132,8 @@ class Bench:
         self.live = metrics(self.old,new,self.games)
         self.old,self.last = new,now
         self.history = (self.history+[self.live[0]])[-90:]
-        if len(self.games)>=self.pending:
+        if self.pending and len(self.games)>=self.pending:
+            self.message = ''
             self.pending = 0
         if self.solo and self.leader not in self.games and not self.dual:
             self.solo = None
@@ -123,7 +179,7 @@ class Bench:
         if event=='launch' and not self.pending and (n==0 or (n==1 and self.solo and self.leader in self.games and not self.dual)):
             launch(n+1)
             self.pending = n+1
-            self.message = 'Sign in through Konsole. Check the terminal if no process appears.'
+            self.message = 'Opening FFXI through Steam.' if n==0 else 'Sign in through Konsole.'
             return
         if event=='solo' and n==1 and not self.solo:
             self.leader = next(iter(self.games))
@@ -190,11 +246,11 @@ async function send(action=''){
  let r=await fetch('/TOKEN/'+action,{method:'POST'})
  let s=await r.json()
  $('warn').textContent=s.message
- $('status').textContent=s.n+' matching processes'+(s.n?' · PID '+s.pids.join(', '):'')
+ $('status').textContent=s.n+' matching process'+(s.n===1?'':'es')+(s.n?' · PID '+s.pids.join(', '):'')
  let [key,label,tip]=s.active?['cancel','Cancel capture','Recording '+s.active+' · '+s.elapsed+' / '+s.duration+' s. Keep playing.']:
  s.dual?['','', 'Comparison ready. Review changes below.']:
  s.pending?['retry','Clear launch wait','Waiting for the game. Only clear after a failed launch.']:
- s.n===0?['launch','Launch client 1','Start the local server first. Sign in and enter the world.']:
+ s.n===0?['launch','Launch client 1','Start the local server and Steam. Client 1 uses your FFXI Steam shortcut.']:
  s.n===1&&!s.solo?['solo','Record solo','Confirm one character is in-world. Play a repeatable route for three minutes.']:
  s.n===1?['launch','Launch client 2','Keep client 1 online. Use a separate account for client 2.']:
  s.n===2&&s.solo?['dual','Record together','Form your party, set follow and repeat the same route with the same camera and window focus.']:
