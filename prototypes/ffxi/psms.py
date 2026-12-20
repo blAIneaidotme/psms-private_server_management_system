@@ -30,6 +30,8 @@ def steam_uri(loader, name="FFXI"):
     names = {name.casefold()}
     if name == 'FFXI':
         names.add('FFXI — Private Server'.casefold())
+    if name in ('FFXI 2', 'FFXI — Private Server 2'):
+        names.update(('ffxi 2', 'ffxi — private server 2'))
     matches = set()
     paths = list(steam.glob('userdata/*/config/shortcuts.vdf'))
     if not paths:
@@ -93,7 +95,7 @@ def launch(slot):
     default = prefix if slot == 1 else prefix.with_name('proton-private-2')
     data = Path(os.getenv('PSMS_PREFIX_'+str(slot), str(default)))
     loader = data/'pfx/drive_c/Program Files (x86)/PlayOnline/SquareEnix/PlayOnlineViewer/xiloader.exe'
-    name = 'FFXI' if slot == 1 else 'FFXI 2'
+    name = 'FFXI' if slot == 1 else 'FFXI — Private Server 2'
     subprocess.Popen(['steam', steam_uri(loader, name)])
 
 def cpu():
@@ -184,7 +186,7 @@ class Bench:
         if event=='launch' and not self.pending and (n==0 or (n==1 and self.solo and self.leader in self.games and not self.dual)):
             launch(n+1)
             self.pending = n+1
-            self.message = 'Opening FFXI through Steam.' if n==0 else 'Opening FFXI 2 through Steam.'
+            self.message = 'Opening FFXI — Private Server through Steam.' if n==0 else 'Opening FFXI — Private Server 2 through Steam.'
             return
         if event=='solo' and n==1 and not self.solo:
             self.leader = next(iter(self.games))
@@ -255,9 +257,9 @@ async function send(action=''){
  let [key,label,tip]=s.active?['cancel','Cancel capture','Recording '+s.active+' · '+s.elapsed+' / '+s.duration+' s. Keep playing.']:
  s.dual?['','', 'Comparison ready. Review changes below.']:
  s.pending?['retry','Clear launch wait','Waiting for the game. Only clear after a failed launch.']:
- s.n===0?['launch','Launch client 1','Start the local server and Steam. Client 1 uses your FFXI Steam shortcut.']:
+ s.n===0?['launch','Launch client 1','Start the local server and Steam. Client 1 uses your FFXI — Private Server Steam shortcut.']:
  s.n===1&&!s.solo?['solo','Record solo','Confirm one character is in-world. Play a repeatable route for three minutes.']:
- s.n===1?['launch','Launch client 2','Keep client 1 online. Use the FFXI 2 Steam shortcut and a separate account. Disable background gamepad input in FFXI Config.']:
+ s.n===1?['launch','Launch client 2','Keep client 1 online. Use the FFXI — Private Server 2 Steam shortcut and a separate account. Disable background gamepad input in FFXI Config.']:
  s.n===2&&s.solo?['dual','Record together','Alt+Tab between games. Confirm only the focused character responds in both directions. Party up, set follow and repeat the route with client 1 focused.']:
  ['','','Return to one game process to start a baseline. Check for extra loaders.']
  $('phase').textContent=s.dual?'COMPLETE':s.solo?'02 / PARTY':'01 / SOLO BASELINE'
